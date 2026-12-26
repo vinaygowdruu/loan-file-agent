@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Loan files</title>
+<style>
+:root{--bg:#eef1f0;--card:#fff;--ink:#14211c;--soft:#54635d;--line:#d5dcd9;--act:#0b5d4b;--ok:#1d6b45;--ask:#8a5200;--askbg:#fdf1dc;--bad:#a3261d;--badbg:#fbe7e4;--okbg:#e1f1e8;--mark:#ffc93c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 "Segoe UI",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer;border:1px solid var(--line);background:var(--card);border-radius:6px;padding:7px 13px}
+button.main{background:var(--act);border-color:var(--act);color:#fff;font-weight:600}
+button:disabled{opacity:.45;cursor:not-allowed}
+:focus-visible{outline:3px solid var(--mark);outline-offset:1px}
+input,textarea{border:1px solid #aab6b1;border-radius:6px;padding:6px 9px;background:#fff;width:100%}
+h1{font-size:22px;margin:0;line-height:1.2}h2{font-size:15px;margin:0 0 8px}p{margin:0}
+#login{max-width:340px;margin:16vh auto;display:grid;gap:12px}
+#app{display:grid;grid-template-columns:250px minmax(420px,1fr) minmax(380px,46%);grid-template-rows:minmax(0,1fr);height:100vh;overflow:hidden}
+#list{border-right:1px solid var(--line);overflow:auto;padding:14px 0;display:flex;flex-direction:column}
+#list header{padding:0 14px 12px;display:grid;gap:10px}
+.file{display:block;width:100%;text-align:left;border:0;border-radius:0;background:none;padding:9px 14px;border-top:1px solid var(--line)}
+.file[aria-current=true]{background:var(--card);box-shadow:inset 4px 0 var(--act)}
+.file b{display:block;font-weight:600}.file span{font-size:13px}.file span:last-child{color:var(--soft)}
+#case{overflow:auto;padding:20px 22px 60px;background:var(--card)}
+#doc{border-left:1px solid var(--line);display:flex;flex-direction:column;min-width:0}
+#tabs{display:flex;flex-wrap:wrap;gap:4px;padding:10px 12px;border-bottom:1px solid var(--line)}
+#tabs button{padding:4px 9px;font-size:13px}#tabs button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+#pages{overflow:auto;flex:1;padding:12px}
+.page{position:relative;margin:0 auto 12px;background:#fff;border:1px solid var(--line);min-height:200px}
+.page img{display:block;width:100%}
+.hl{position:absolute;background:var(--mark);mix-blend-mode:multiply;border-radius:2px;outline:2px solid #b57f00}
+.state{font-weight:700;white-space:nowrap}
+.within_policy,.pass{color:var(--ok)}.needs_information,.confirm_values,.query{color:var(--ask)}.outside_policy,.fail{color:var(--bad)}
+.banner{margin:14px 0 18px;padding:12px 14px;border-radius:8px}
+.banner.within_policy{background:var(--okbg)}.banner.needs_information,.banner.confirm_values{background:var(--askbg)}.banner.outside_policy{background:var(--badbg)}
+.banner b{font-size:17px;display:block}.banner p{color:var(--ink)}
+.figs{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:8px;margin-bottom:22px}
+.figs div{padding:9px 12px;border-left:1px solid var(--line)}.figs div:first-child{border:0}
+.figs span{display:block;font-size:13px;color:var(--soft)}.figs b{font-size:17px;font-weight:600}
+section{margin-bottom:26px}section>p+p{margin-top:8px}
+.check{display:grid;grid-template-columns:62px 1fr;gap:10px;width:100%;text-align:left;border:0;border-top:1px solid var(--line);border-radius:0;padding:9px 4px}
+.check:hover{background:var(--bg)}.check small{display:block;font-size:14px;color:var(--soft)}
+details summary{cursor:pointer;padding:9px 4px;border-top:1px solid var(--line);color:var(--act);font-weight:600}
+.val{display:grid;grid-template-columns:150px 1fr auto;gap:10px;align-items:center;padding:5px 0}
+.val label{font-size:14px}.val button{padding:5px 9px;font-size:13px}.val small{grid-column:2/4;color:var(--bad)}
+.group{border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin-bottom:10px}
+.group .row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.outcomes{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.muted{color:var(--soft);font-size:14px}.err{color:var(--bad);font-weight:600;min-height:1.4em}
+ol{margin:8px 0 0;padding-left:20px}
+@media(max-width:1000px){#app{display:block;height:auto;overflow:visible}#list,#doc{border:0}#pages{max-height:80vh}.figs{grid-template-columns:1fr 1fr}.figs div:nth-child(3){border-left:0}}
+</style>
+</head>
+<body>
+<form id="login"><h1>Loan files</h1><label>Officer key<input id="key" autocomplete="off"></label><button class="main">Open</button><p class="err" id="loginErr" role="alert"></p></form>
+<div id="app" hidden>
+  <nav id="list" aria-label="Loan files"><header><h1>Loan files</h1><button id="add">Add a loan file</button><input type="file" id="pick" accept="application/pdf" multiple hidden><p class="err" id="upErr" role="status"></p></header><div id="files"></div></nav>
+  <main id="case"><p class="muted">Choose a file on the left.</p></main>
+  <aside id="doc" aria-label="Document"><div id="tabs"></div><div id="pages"></div></aside>
+</div>
+<script>
+const $=s=>document.querySelector(s);let key="",cur=null,shown=null;
+const DOC={application:"Application",bank_statement:"Bank statement",gst_summary:"GST summary",financials:"Profit and loss",credit_report:"Credit report"};
+const SAY={within_policy:["Within policy","Every check passed. The decision is yours."],needs_information:["Needs information","Some points must be settled before this file can be judged."],outside_policy:["Outside policy","The figures are settled, and at least one limit is not met."]};
+SAY.confirm_values=["Confirm values first","The checks pass only if the values below are right. Compare them with the documents."];
+const view=(s,n)=>s==="within_policy"&&n?"confirm_values":s;
+const RES={pass:"OK",query:"Ask",fail:"Fails"},OUT={sanction:"Sanctioned",decline:"Declined",ask_customer:"Sent back to customer"};
+const LABEL={pan:"PAN",gstin:"GSTIN",declared_emi:"Declared EMI",active_emi:"Active EMI",score:"Credit score"};
+const nice=s=>LABEL[s]||(s[0].toUpperCase()+s.slice(1)).replaceAll("_"," ");
+const rs=n=>n==null?"–":"Rs "+Math.round(n).toLocaleString("en-IN");
+function el(tag,props={},...kids){const e=document.createElement(tag);for(const[k,v]of Object.entries(props))k.startsWith("on")?e.addEventListener(k.slice(2),v):k==="class"?e.className=v:k in e?e[k]=v:e.setAttribute(k,v);e.append(...kids.filter(x=>x!=null));return e}
+async function api(path,opt={}){const r=await fetch(path,{...opt,headers:{"X-API-Key":key,...(opt.headers||{})}});if(!r.ok){let m=r.statusText;try{const d=(await r.json()).detail;m=typeof d==="string"?d:"Please check what you entered"}catch{}throw Error(m)}return r}
+const send=(p,b)=>api(p,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(b)});
+async function list(){const fs=await(await api("/files")).json();$("#files").replaceChildren(...fs.map(f=>el("button",{class:"file","aria-current":cur?.id===f.id,onclick:()=>open_(f.id)},el("b",{},f.label),el("span",{class:"state "+(f.decision?"":view(f.suggestion,f.confirm))},f.decision?OUT[f.decision.outcome]:SAY[view(f.suggestion,f.confirm)][0]),el("span",{},f.loan?"  "+rs(f.loan):""))));return fs}
+async function open_(id){cur=await(await api("/files/"+id)).json();shown=null;draw();const f=cur.checks.find(c=>c.result!=="pass"&&(c.evidence.length||c.fields.length));f?source(f):show(Object.keys(cur.docs)[0],[]);list();$("#case").scrollTop=0}
+function marks(c){const m=c.evidence.filter(e=>e.box).map(e=>({doc:e.doc,page:e.page,box:e.box}));for(const r of c.fields){const[d,n]=r.split("."),f=cur.docs[d]?.fields[n];if(f?.box)m.push({doc:d,page:f.page,box:f.box})}return m}
+function source(c){const m=marks(c);const d=m[0]?.doc||c.evidence[0]?.doc||c.fields.map(f=>f.split(".")[0]).find(x=>cur.docs[x]);if(d)show(d,m)}
+async function show(kind,m){const d=cur.docs[kind];if(!d)return;const has=new Set(m.map(x=>x.doc));
+ $("#tabs").replaceChildren(...Object.keys(cur.docs).map(k=>el("button",{"aria-pressed":k===kind,onclick:()=>show(k,m)},DOC[k]+(has.has(k)&&k!==kind?" •":"")+(cur.docs[k].scanned?" (scan)":""))));
+ const id=cur.id;if(shown!==id+kind){shown=id+kind;$("#pages").replaceChildren();for(let p=1;p<=d.pages;p++){const box=el("div",{class:"page","data-p":p}),img=el("img",{alt:`${DOC[kind]}, page ${p}`});box.append(img);$("#pages").append(box);const load=api(`/files/${id}/documents/${d.position}/pages/${p}`).then(r=>r.blob()).then(b=>{img.src=URL.createObjectURL(b);return img.decode()}).catch(()=>{});box.ready=load}}
+ document.querySelectorAll(".hl").forEach(x=>x.remove());let first;
+ for(const x of m.filter(x=>x.doc===kind)){const pg=$(`.page[data-p="${x.page}"]`);if(!pg)continue;const[a,b,c,e]=x.box,h=el("div",{class:"hl"});h.style.cssText=`left:${a*100-.4}%;top:${b*100-.2}%;width:${(c-a)*100+.8}%;height:${(e-b)*100+.4}%`;pg.append(h);first??=h}
+ if(first){await Promise.all([...document.querySelectorAll(".page")].map(p=>p.ready));first.scrollIntoView({block:"center"})}}
+function check(c){return el("button",{class:"check",onclick:()=>source(c)},el("span",{class:"state "+c.result},RES[c.result]),el("span",{},el("b",{},c.title),el("small",{},c.detail)))}
+function confirmBox(){if(!cur.confirm.length||cur.decision)return null;const by={};for(const r of cur.confirm){const[d,n]=r.split(".");(by[d]??=[]).push(n)}
+ return el("section",{},el("h2",{},`${cur.confirm.length} ${cur.confirm.length>1?"values":"value"} to confirm`),el("p",{class:"muted"},"Only one reader found these, or the two readers disagreed. Compare each with the document."),el("br"),
+ ...Object.entries(by).map(([d,ns])=>{const err=el("p",{class:"err",role:"alert"}),ins={};
+  const rows=ns.map(n=>{const f=cur.docs[d].fields[n],k=cur.kinds[d][n].kind,i=ins[n]=el("input",{id:d+n,value:f.value==null?"":k==="money"?rs(f.value):f.value});
+   const why=f.status==="conflict"?"Readers disagree: "+f.options.map(o=>o.printed).join(" or "):f.status==="missing"?(f.invented?"The model gave a value that is not in the document":"Not found"):null;
+   return el("div",{class:"val"},el("label",{htmlFor:d+n},nice(n)),i,el("button",{type:"button",onclick:()=>show(d,f.options.length?f.options.map(o=>({doc:d,page:o.page,box:o.box})):[])},"Show"),why?el("small",{},why):null)});
+  return el("form",{class:"group",onsubmit:async e=>{e.preventDefault();try{const values={};for(const n of ns)if(ins[n].value.trim())values[d+"."+n]=ins[n].value;await send(`/files/${cur.id}/values`,{values});const y=$("#case").scrollTop;cur=await(await api("/files/"+cur.id)).json();draw();$("#case").scrollTop=y;list()}catch(x){err.textContent=x.message}}},
+   el("div",{class:"row"},el("b",{},DOC[d]),el("button",{class:"main"},"These are correct")),...rows,err)}))}
+function decisionBox(){if(cur.decision){const d=cur.decision;return el("section",{},el("h2",{},"Decision"),el("p",{},el("b",{},OUT[d.outcome])," by "+d.by+". "+d.reason),d.against_suggestion?el("p",{class:"muted"},"This goes against the suggestion, and the log says so."):null)}
+ const why=el("textarea",{rows:2,id:"why"}),err=el("p",{class:"err",role:"alert"}),block=cur.confirm.length||cur.checks.some(c=>c.result==="query");
+ const go=o=>async()=>{try{await send(`/files/${cur.id}/decision`,{outcome:o,reason:why.value.trim()});await open_(cur.id)}catch(x){err.textContent=why.value.trim().length<10?"Write a reason of at least 10 characters":x.message}};
+ return el("section",{},el("h2",{},"Your decision"),el("label",{htmlFor:"why",class:"muted"},"Reason"),why,el("div",{class:"outcomes"},el("button",{class:"main",disabled:!!block,onclick:go("sanction")},"Sanction"),el("button",{onclick:go("decline")},"Decline"),el("button",{onclick:go("ask_customer")},"Send back to customer")),block?el("p",{class:"muted"},"Sanction opens once every value is confirmed and every question is settled."):null,err)}
+function draw(){const c=cur,a=c.docs.application?.fields||{},bad=c.checks.filter(x=>x.result!=="pass").sort((x,y)=>(x.result==="fail"?0:1)-(y.result==="fail"?0:1)),ok=c.checks.filter(x=>x.result==="pass"),f=c.figures;
+ const tok=c.steps.reduce((s,x)=>s+(x.tokens_in||0)+(x.tokens_out||0),0),mod=c.steps.find(s=>s.model)?.model;
+ $("#case").replaceChildren(...[el("h1",{},a.business_name?.value||"Unknown business"),el("p",{class:"muted"},`${rs(a.loan_amount?.value)} over ${a.tenure_months?.value??"–"} months. File ${c.id}`),
+ (()=>{const v=c.decision?c.suggestion:view(c.suggestion,c.confirm.length),n=c.confirm.length;return el("div",{class:"banner "+v},el("b",{},SAY[v][0]),el("p",{},SAY[v][1]+(n&&v!=="confirm_values"&&!c.decision?` ${n} ${n>1?"values":"value"} below also need${n>1?"":"s"} your confirmation.`:"")))})(),
+ el("div",{class:"figs"},...[["New EMI",rs(f.new_emi)],["Existing EMI",rs(f.existing_emi)],["EMI cover",f.dscr??"–"],["Loan to turnover",f.loan_share!=null?f.loan_share+"%":"–"]].map(([l,v])=>el("div",{},el("span",{},l),el("b",{},v)))),
+ el("section",{},el("h2",{},"Checks"),...bad.map(check),el("details",{open:!bad.length},el("summary",{},`${ok.length} checks passed`),...ok.map(check))),
+ el("section",{},el("h2",{},"Credit note"),...c.note.paragraphs.map(t=>el("p",{},t)),c.note.questions.length?el("p",{},el("b",{},"Ask the customer")):null,c.note.questions.length?el("ol",{},...c.note.questions.map(q=>el("li",{},q))):null),
+ confirmBox(),decisionBox(),
+ el("details",{},el("summary",{},"History"),...c.audit.map(x=>el("p",{class:"muted"},`${new Date(x.at).toLocaleString("en-IN")}: ${x.who} ${x.action}`+(x.action==="confirmed values"?" ("+Object.keys(x.detail).length+")":""))),el("p",{class:"muted"},`Model: ${mod||"none"}. ${tok.toLocaleString("en-IN")} tokens.`))].filter(Boolean))}
+async function enter(){try{const fs=await list();$("#login").hidden=true;$("#login").style.display="none";$("#app").hidden=false;if(fs.length)open_(fs[0].id)}catch(e){$("#loginErr").textContent=e.message}}
+$("#login").onsubmit=e=>{e.preventDefault();key=$("#key").value.trim();enter()};
+$("#add").onclick=()=>$("#pick").click();
+$("#pick").onchange=async e=>{const fs=[...e.target.files];if(!fs.length)return;const b=new FormData;fs.forEach(f=>b.append("documents",f));$("#upErr").textContent="Reading…";$("#add").disabled=true;try{const r=await(await api("/files",{method:"POST",body:b})).json();$("#upErr").textContent="";await open_(r.id)}catch(x){$("#upErr").textContent=x.message}$("#add").disabled=false;e.target.value=""};
+if(location.hash.length>1){key=decodeURIComponent(location.hash.slice(1));history.replaceState(null,"","/");enter()}
+</script>
+</body>
+</html>

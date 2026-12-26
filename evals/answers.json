@@ -1,0 +1,1079 @@
+{
+"answers": {
+"0045f91b1b921a80a676bfd1": [
+"{\"business_name\": \"Nandini Engineering Works LLP\", \"sales\": \"2,04,65,000/-\", \"net_profit\": \"13,06,100/-\", \"depreciation\": \"1,70,900/-\", \"interest\": \"1,54,800/-\"}",
+286,
+75,
+13.84
+],
+"0235b1d6bf052d9295bb1c4b": [
+"{\"business_name\": \"Sahyadri Auto Parts Pvt Ltd\", \"score\": \"759\", \"active_emi\": \"63,500\", \"overdue\": \"0\"}",
+224,
+43,
+7.84
+],
+"03bd4b7a663d4158f2bf28ab": [
+"{\"business_name\": \"Lotus Packaging Pvt Ltd\", \"gstin\": \"29KHZCD6398C1Z9\", \"turnover\": \"3,59,49,400\"}",
+293,
+47,
+9.87
+],
+"05b18861f1d0caccdd36c3f2": [
+"{\"business_name\": \"Malnad Packaging Enterprises\", \"period_from\": \"01-Jun-2026\", \"period_to\": \"30-Nov-2026\"}",
+517,
+38,
+10.33
+],
+"064965b567e450886a79aaed": [
+"{\"business_name\": \"Kaveri Traders\", \"gstin\": \"29LYWCV5256K1Z8\", \"turnover\": \"1,93,35,800.00\"}",
+290,
+50,
+8.98
+],
+"066597e72bac7c1ceea62988": [
+"{\"business_name\": \"Tunga Printers Enterprises\", \"period_from\": \"01/06/2026\", \"period_to\": \"30/11/2026\"}",
+610,
+43,
+15.11
+],
+"0a4c3037cab1e1bd8527d2c7": [
+"{\"business_name\": \"ChamundiHardwareLLP\", \"score\": \"724\", \"active_emi\": \"Rs.20,000.00\", \"overdue\": \"Rs.0.00\"}",
+226,
+50,
+11.07
+],
+"0afa367168f7ba19f492f6e3": [
+"{\"business_name\": \"Hemavati Auto Parts Enterprises\", \"gstin\": \"29VXMPN5792U1Z4\", \"turnover\": \"3,91,19,200\"}",
+266,
+50,
+10.08
+],
+"0e826f35248432d8460f5b23": [
+"{\"business_name\": \"Sahyadri Hardware Pvt Ltd\", \"gstin\": \"29WCMFZ1168B1Z1\", \"turnover\": \"4,17,78,600\"}",
+267,
+51,
+17.7
+],
+"1036c91004e8f577ba8dd90c": [
+"{\"business_name\": \"Vistara Agro Foods Enterprises\", \"period_from\": \"01/06/2026\", \"period_to\": \"30/11/2026\"}",
+553,
+45,
+11.74
+],
+"1628e492ab2d703a758180ad": [
+"{\"business_name\": \"Suvarna Textiles Enterprises\", \"score\": \"779\", \"active_emi\": \"49,400.00\", \"overdue\": \"0.00\"}",
+227,
+46,
+9.92
+],
+"18d387233f2d4a4663423bbe": [
+"{\"business_name\": \"Bluebell Hardware LLP\", \"sales\": \"90,76,000\", \"net_profit\": \"8,44,600\", \"depreciation\": \"1,19,800\", \"interest\": \"1,52,800\"}",
+269,
+66,
+13.77
+],
+"193c89f7b9cc84401e3608af": [
+"{\"business_name\": \"Chamundi Plastics Enterprises\", \"period_from\": \"01-Jun-2026\", \"period_to\": \"30-Nov-2026\"}",
+512,
+40,
+12.15
+],
+"1a935586c7477a282b91ad63": [
+"{\"business_name\": \"Hemavati Auto Parts Pvt Ltd\", \"score\": \"750\", \"active_emi\": \"63,400\", \"overdue\": \"0\"}",
+223,
+42,
+8.13
+],
+"1b29d7b384184afb846fcb26": [
+"{\"business_name\": \"Hemavati Agro Foods LLP\", \"gstin\": \"29GFZFF8287Y1Z3\", \"turnover\": \"1,28,09,400.00\"}",
+286,
+53,
+11.4
+],
+"1bae37b85f57af5f1343c3c9": [
+"{\"business_name\": \"Sahyadri Auto Parts Pvt Ltd\", \"period_from\": \"01/03/2026\", \"period_to\": \"31/08/2026\"}",
+602,
+47,
+12.57
+],
+"1c2342ba67d138c8dfb1624f": [
+"{\"business_name\": \"Hemavati Agro Foods LLP\", \"sales\": \"Rs. 2,64,74,700.00\", \"net_profit\": \"Rs. 24,60,700.00\", \"depreciation\": \"Rs. 5,21,000.00\", \"interest\": \"Rs. 2,63,000.00\"}",
+312,
+97,
+27.83
+],
+"1c7ee3487396fe32519c0ae3": [
+"{\"business_name\": \"Bluebell Textiles Pvt Ltd\", \"period_from\": \"01/06/2026\", \"period_to\": \"30/11/2026\"}",
+554,
+44,
+15.69
+],
+"1d6f7a0cb2c6ca238ea9200a": [
+"{\"business_name\": \"DeccanAgroFoodsPvt Ltd\", \"gstin\": \"29XVHCX9753D1Z8\", \"turnover\": \"2,03, 1,600\"}",
+268,
+53,
+9.9
+],
+"1dd7349ce8aaffb6a3241b8d": [
+"{\"business_name\": \"Suvarna Textiles Enterprises\", \"pan\": \"BWGPX2553A\", \"gstin\": \"29BWGPX2553A1Z6\", \"application_date\": \"14/12/2026\", \"loan_amount\": \"Rs. 43,00,000.00\", \"tenure_months\": \"But\", \"declared_emi\": \"Rs. 49,400.00\", \"years_in_business\": \"5\"}",
+355,
+117,
+21.42
+],
+"1e1237fde32c23592e1d9d8c": [
+"{\"business_name\":\"Demo Lending Co\",\"pan\":\"GFTCP5999T\",\"gstin\":\"29GFTCP5999T1Z3\",\"application_date\":\"06-Dec-2026\",\"loan_amount\":null,\"tenure_months\":null,\"declared_emi\":null,\"years_in_business\":null}",
+339,
+73,
+32.29
+],
+"20e3e3a0e775a3fc54021299": [
+"{\"business_name\": \"Tunga Printers LLP\", \"score\": \"783\", \"active_emi\": \"24,400/-\", \"overdue\": \"0/-\"}",
+232,
+41,
+7.11
+],
+"222524484833f8ea8a2fc514": [
+"{\"business_name\": \"Bluebell Printers LLP\", \"sales\": \"1,67,77,900\", \"net_profit\": \"17,92,000\", \"depreciation\": \"4,78,700\", \"interest\": \"1,34,900\"}",
+275,
+70,
+15.25
+],
+"232c82be74665d2a7fb2b14b": [
+"{\"business_name\": \"Bluebell Textiles Pvt Ltd\", \"pan\": \"LYWCV5256K\", \"gstin\": \"29LYWCV5256K1Z8\", \"application_date\": \"18/12/2026\", \"loan_amount\": \"Rs. 22,50,000.00\", \"tenure_months\": \"But\", \"declared_emi\": \"Rs. 25,700.00\", \"years_in_business\": \"14\"}",
+356,
+118,
+24.57
+],
+"234533eb6930b3765f44b800": [
+"{\"business_name\": \"Malnad Packaging Enterprises\", \"sales\": \"1,90,60,200\", \"net_profit\": \"19,24,500\", \"depreciation\": \"3,98,500\", \"interest\": \"1,91,700\"}",
+274,
+69,
+13.55
+],
+"2584fb869e28860d8a88f9f7": [
+"{\"business_name\": \"Hemavati Auto Parts Enterprises\", \"sales\": \"3,88,67,700\", \"net_profit\": \"42,96,500\", \"depreciation\": \"7,85,200\", \"interest\": \"4,50,700\"}",
+276,
+72,
+12.42
+],
+"29549f29325de0db3fb56da6": [
+"{\"business_name\": \"Nandini Engineering Works LLP\", \"score\": \"779\", \"active_emi\": \"22,100/-\", \"overdue\": \"0/-\"}",
+235,
+42,
+7.73
+],
+"29819ebfb895e773d723136e": [
+"{\"business_name\": \"Malnad Auto Parts LLP\", \"gstin\": \"29GFTCP5999T1Z3\", \"turnover\": \"1,54,97,100\"}",
+264,
+47,
+10.85
+],
+"2b894257ce3a07aad58477b9": [
+"{\"business_name\": \"Tunga Printers LLP\", \"sales\": \"1,77,31,500/-\", \"net_profit\": \"18,07,200/-\", \"depreciation\": \"4,62,500/-\", \"interest\": \"2,47,900/-\"}",
+285,
+74,
+16.19
+],
+"2c82cff6e8b40b66f9036a96": [
+"{\"business_name\": \"Malnad Auto Parts LLP\", \"sales\": \"1,56,94,200\", \"net_profit\": \"1,95,00,000.00\", \"depreciation\": \"1,10,500\", \"interest\": \"1,06,500\"}",
+306,
+75,
+13.78
+],
+"2e0c457d040940436a44af1f": [
+"{\"business_name\": \"HemavatiAgroFoods LLP\", \"score\": \"743\", \"active_emi\": \"Rs.22,700.00\", \"overdue\": \"Rs.0.00\"}",
+229,
+53,
+14.0
+],
+"2f0ca104bff19d4559b737c1": [
+"{\"business_name\": \"Tunga Printers Enterprises\", \"gstin\": \"29CARPD9276H1Z4\", \"turnover\": \"1,20,73,500\"}",
+293,
+46,
+12.21
+],
+"300d9f12eb6b1d66ff7a1823": [
+"{\"business_name\": \"Bluebell Textiles Pvt Ltd\", \"gstin\": \"29LYWCV5256K1Z8\", \"turnover\": \"1,93,35,800.00\"}",
+285,
+51,
+11.54
+],
+"30d1916120395d36baa965be": [
+"{\"business_name\": \"Tunga Agro Foods Pvt Ltd\", \"pan\": \"LNBPT3886T\", \"gstin\": \"29LNBPT3886T1Z7\", \"application_date\": \"04-12-2026\", \"loan_amount\": \"38.5 lakh\", \"tenure_months\": \"48\", \"declared_emi\": \"52,100\", \"years_in_business\": \"4\"}",
+343,
+103,
+21.45
+],
+"3110d40b5f8fa36091ebaf9c": [
+"{\"business_name\": \"Malnad Ceramics Enterprises\", \"period_from\": \"01/06/2026\", \"period_to\": \"30/11/2026\"}",
+618,
+43,
+11.73
+],
+"31a391d99040f021865e89e0": [
+"{\"business_name\": \"Sahyadri Hardware Pvt Ltd\", \"period_from\": \"01-Jun-2026\", \"period_to\": \"30-Nov-2026\"}",
+530,
+42,
+12.62
+],
+"3216e584d3241cf22f2ab3a3": [
+"{\"business_name\": \"ChamundiPlasticsEnterprises\", \"gstin\": \"29GFAFD1898X1Z1Z1\", \"turnover\": \"1,12, 88,700\"}",
+265,
+52,
+9.38
+],
+"327e6bf30e8b3fc5a66e0782": [
+"{\"business_name\": \"Hemavati Auto Parts Pvt Ltd\", \"pan\": \"NGXCU5185F\", \"gstin\": \"29NGXCU5185F1Z9\", \"application_date\": \"05-12-2026\", \"loan_amount\": \"35.5 lakh\", \"tenure_months\": \"24\", \"declared_emi\": \"63,400\", \"years_in_business\": \"8\"}",
+342,
+104,
+21.89
+],
+"32e2dcc204aef9ecb03c26d2": [
+"{\"business_name\": \"Sahyadri Hardware Pvt Ltd\", \"pan\": \"WCMFZ1168B\", \"gstin\": \"29WCMFZ1168B1Z1\", \"application_date\": \"12-Dec-2026\", \"loan_amount\": \"1,11,00,000\", \"tenure_months\": \"48\", \"declared_emi\": \"65,700\", \"years_in_business\": \"9\"}",
+344,
+110,
+22.62
+],
+"3531590e7fc0782866d9ee83": [
+"{\"business_name\": \"Chamundi Agro Foods Pvt Ltd\", \"gstin\": \"29RRZPS4020A1Z3\", \"turnover\": \"3,30,10,028/-\"}",
+297,
+51,
+9.16
+],
+"3a157e0f5678ba755a34c744": [
+"{\"business_name\": \"ChamundiHardwareLLP\", \"gstin\": \"29EWGPF4641X1Z9\", \"turnover\": \"Rs.1,12,22,300.00\"}",
+281,
+53,
+24.82
+],
+"3b7c67f5f3baf7225552516c": [
+"{\"business_name\": \"Chamundi Agro Foods Pvt Ltd\", \"period_from\": \"01/08/2026\", \"period_to\": \"30/11/2026\"}",
+640,
+46,
+13.6
+],
+"3d4a9bcdc49593a6823155cf": [
+"{\"business_name\": \"Malnad Ceramics Enterprises\", \"gstin\": \"29ATUPZ4613M1Z5\", \"turnover\": \"85,21,300\"}",
+293,
+45,
+8.86
+],
+"41bf4cea5a235fceb5ef5a09": [
+"{\"business_name\": \"Bluebell Textiles Pvt Ltd\", \"sales\": \"Rs. 1,94,02,400.00\", \"net_profit\": \"Rs. 16,91,800.00\", \"depreciation\": \"Rs. 5,77,200.00\", \"interest\": \"Rs. 1,95,900.00\"}",
+311,
+95,
+19.65
+],
+"42a0d33fd10ccefc38920f99": [
+"{\"business_name\":\"Demo Gramin Bank\",\"period_from\":\"01/06/2026\",\"period_to\":\"30/11/2026\"}",
+640,
+37,
+13.29
+],
+"42e09be6bc1d5ca2eaaaea71": [
+"{\"business_name\": \"Sahyadri Hardware Enterprises\", \"pan\": \"RYYFK8671S\", \"gstin\": \"29RYYFK8671S1Z3\", \"application_date\": \"12 December 2026\", \"loan_amount\": \"1,00,00,000/-\", \"tenure_months\": \"48\", \"declared_emi\": \"37,300/-\", \"years_in_business\": \"9\"}",
+347,
+109,
+21.54
+],
+"43ff1ec48623a66aa079b854": [
+"{\"business_name\": \"Lotus Packaging Pvt Ltd\", \"score\": \"748\", \"active_emi\": \"54400\", \"overdue\": \"0\"}",
+234,
+38,
+7.78
+],
+"460d81dd73f7100b2cd48fa0": [
+"{\"business_name\": \"Kaveri Agro Foods Pvt Ltd\", \"sales\": \"81.93\", \"net_profit\": \"8.04\", \"depreciation\": \"2.12\", \"interest\": \"1.31\"}",
+295,
+54,
+10.0
+],
+"4781998485eb88108ea2fbdb": [
+"{\"business_name\": \"Tunga Agro Foods Pvt Ltd\", \"score\": \"793\", \"active_emi\": \"52,100\", \"overdue\": \"31,600\"}",
+228,
+46,
+9.97
+],
+"47b69625361b8547117c5017": [
+"{\"business_name\": \"Chamundi Agro Foods Pvt Ltd\", \"score\": \"776\", \"active_emi\": \"32,300/-\", \"overdue\": \"0/-\"}",
+237,
+44,
+7.4
+],
+"48dca10e2775631211a58437": [
+"{\"business_name\": \"Hemavati Auto Parts Pvt Ltd\", \"sales\": \"385.07\", \"net_profit\": \"39.13\", \"depreciation\": \"8.90\", \"interest\": \"7.10\"}",
+299,
+56,
+11.49
+],
+"4b7e9eb7139123b00a33dcbf": [
+"{\"business_name\":\"Kaveri Agro Foods Pvt Ltd\",\"period_from\":\"01/06/2026\",\"period_to\":\"30/11/2026\"}",
+550,
+41,
+11.74
+],
+"4c8c0d54e892f07f338edcc1": [
+"{\"business_name\": \"Vistara Hardware LLP\", \"score\": \"659\", \"active_emi\": \"24,400/-\", \"overdue\": \"0/-\"}",
+232,
+41,
+8.31
+],
+"4e97c46ef84d1405c5aec4a3": [
+"{\"business_name\": \"Vistara Agro Foods LLP\", \"gstin\": \"29LAUPL5723Z1Z8\", \"turnover\": \"25333600\"}",
+269,
+46,
+9.85
+],
+"4ed1b9cd223f2da758956a8a": [
+"{\"business_name\": \"Tunga Printers Enterprises\", \"score\": \"800\", \"active_emi\": \"17500\", \"overdue\": \"0\"}",
+234,
+38,
+9.0
+],
+"4f14059db038634ec2b7bcd0": [
+"{\"business_name\":\"Hemavati Agro Foods LLP\",\"period_from\":\"01/06/2026\",\"period_to\":\"30/11/2026\"}",
+542,
+41,
+13.23
+],
+"4f485cb0d49f5d826b7b87f0": [
+"{\"business_name\": \"Kaveri Traders\", \"pan\": \"LYWCV5256K\", \"gstin\": \"29LYWCV5256K1Z8\", \"application_date\": \"18/12/2026\", \"loan_amount\": \"Rs. 22,50,000.00\", \"tenure_months\": \"36\", \"declared_emi\": \"Rs. 25,700.00\", \"years_in_business\": \"14\"}",
+361,
+118,
+20.88
+],
+"4f70361fb1078363e00abf8f": [
+"{\"business_name\": \"Tunga Agro Foods Pvt Ltd\", \"period_from\": \"01/06/2026\", \"period_to\": \"30/11/2026\"}",
+598,
+45,
+14.83
+],
+"50d1c0ffe6a90bf26c68c177": [
+"{\"business_name\": \"Malnad Furniture Pvt Ltd\", \"period_from\": \"01/06/2026\", \"period_to\": \"30/11/2026\"}",
+594,
+43,
+13.29
+],
+"539d5fd2fd540bb4dc8ea839": [
+"{\"business_name\": \"Bluebell Hardware LLP\", \"gstin\": \"29FHGFL5179E1Z5\", \"turnover\": \"89,00,100\"}",
+261,
+44,
+10.86
+],
+"543cc543de31ba74f12e7304": [
+"{\"business_name\": \"Malnad Furniture Pvt Ltd\", \"sales\": \"132.40\", \"net_profit\": \"9.81\", \"depreciation\": \"3.32\", \"interest\": \"1.92\"}",
+294,
+52,
+12.36
+],
+"5459de937db778203fdf5606": [
+"{\"business_name\": \"Kaveri Agro Foods Pvt Ltd\", \"pan\": \"VKRCK8720W\", \"gstin\": \"29VKRCK8720W1Z1\", \"application_date\": \"10/12/2026\", \"loan_amount\": \"Rs. 19,00,000.00\", \"tenure_months\": \"48\", \"declared_emi\": \"Rs. 0.00\", \"years_in_business\": \"18\"}",
+353,
+116,
+22.83
+],
+"561b17a982a909e184727849": [
+"{\"business_name\": \"Sahyadri Hardware Enterprises\", \"sales\": \"3,96,46,100/-\", \"net_profit\": \"54,39,800/-\", \"depreciation\": \"7,29,100/-\", \"interest\": \"4,14,900/-\"}",
+287,
+76,
+13.95
+],
+"59ee3453e1add809503ed627": [
+"{\"business_name\": \"Lotus Auto Parts Traders\", \"period_from\": \"01-Jun-2026\", \"period_to\": \"30-Nov-2026\"}",
+523,
+40,
+11.2
+],
+"5a456d7e82636259e9e6032e": [
+"{\"business_name\":\"Hemavati Agro Foods LLP\",\"period_from\":\"01/06/2026\",\"period_to\":\"30/11/2026\"}",
+541,
+41,
+11.66
+],
+"5a5b02f62595229f182db19c": [
+"{\"business_name\": \"Deccan Agro Foods Pvt Ltd\", \"pan\": \"XVHCX9753D\", \"gstin\": \"29XVHCX9753D1Z8\", \"application_date\": \"15-Dec-2026\", \"loan_amount\": \"22,00,000\", \"tenure_months\": \"36\", \"declared_emi\": \"25,800\", \"years_in_business\": \"8\"}",
+342,
+108,
+19.76
+],
+"5dbdaaf98741069f3de79d0c": [
+"{\"business_name\": \"Nandini Engineering Works LLP\", \"pan\": \"ADLPV4611Z\", \"gstin\": \"29ADLPV4611Z1Z9\", \"application_date\": \"17 December 2026\", \"loan_amount\": \"14,50,000/-\", \"tenure_months\": \"24\", \"declared_emi\": \"22,100/-\", \"years_in_business\": \"8\"}",
+345,
+106,
+21.39
+],
+"5eade64c5bb738183d86881a": [
+"{\"business_name\": \"Malnad Ceramics Enterprises\", \"pan\": \"ATUPZ4613M\", \"gstin\": \"29ATUPZ4613M1Z5\", \"application_date\": \"13 December 2026\", \"loan_amount\": \"7,00,000/-\", \"tenure_months\": \"48\", \"declared_emi\": \"8,800/-\", \"years_in_business\": \"11\"}",
+343,
+104,
+18.97
+],
+"5efd5175115c6ea89d0f2733": [
+"{\"business_name\": \"Chamundi Hardware LLP\", \"pan\": \"EWGPF4641X\", \"gstin\": \"29EWGPF4641X1Z9\", \"application_date\": \"04/12/2026\", \"loan_amount\": \"Rs. 12,00,000.00\", \"tenure_months\": \"36\", \"declared_emi\": \"Rs. 20,000.00\", \"years_in_business\": \"5\"}",
+353,
+117,
+22.21
+],
+"6027fdf465257e9bdfbf3c99": [
+"{\"business_name\": \"Lotus Packaging Pvt Ltd\", \"sales\": \"3,66,89,700/-\", \"net_profit\": \"1,95,00,00,00\", \"depreciation\": \"2,95,200/-\", \"interest\": \"2,33,600/-\"}",
+317,
+77,
+11.95
+],
+"62e3601bfab6602135a9039d": [
+"{\"business_name\": \"Chamundi Hardware LLP\", \"period_from\": \"01/06/2026\", \"period_to\": \"30/11/2026\"}",
+545,
+43,
+13.33
+],
+"65ac70760cb9bc3ddd9c7a0f": [
+"{\"business_name\": \"Demo Lending Co\", \"pan\": \"MHLPP9189A\", \"gstin\": \"29MHLPP9189A1Z3\", \"application_date\": \"15 December 2026\", \"loan_amount\": \"39,50,000\", \"tenure_months\": \"36\", \"declared_emi\": \"24,400\", \"years_in_business\": \"20\"}",
+345,
+103,
+20.98
+],
+"65f7fbc5eb195f0462eff358": [
+"{\"business_name\":\"Bluebell Printers LLP\",\"pan\":\"SARFS8340Y\",\"gstin\":\"29SARFS8340Y1Z9\",\"application_date\":\"09-Dec-2026\",\"loan_amount\":null,\"tenure_months\":null,\"declared_emi\":null,\"years_in_business\":null}",
+338,
+74,
+15.37
+],
+"662c3b870e9a425aa8a49656": [
+"{\"business_name\": \"Kaveri Textiles Pvt Ltd\", \"pan\": \"SZUFC2130P\", \"gstin\": \"29SZUFC3919P1Z5\", \"application_date\": \"10/12/2026\", \"loan_amount\": \"Rs. 16,50,000.00\", \"tenure_months\": \"But\", \"declared_emi\": \"Rs. 15,000.00\", \"years_in_business\": \"17\"}",
+357,
+119,
+22.98
+],
+"69127981cb508717856bbdf7": [
+"{\"business_name\": \"Vistara Agro Foods LLP\", \"period_from\": \"01/06/2026\", \"period_to\": \"30/11/2026\"}",
+598,
+45,
+14.6
+],
+"6c451bfccd544c9ae7ead2bb": [
+"{\"business_name\": \"Chamundi Plastics Enterprises\", \"sales\": \"1,67,16,500\", \"net_profit\": \"12,26,000\", \"depreciation\": \"2,32,700\", \"interest\": \"2,11,400\"}",
+275,
+71,
+13.68
+],
+"6da0819284a1682e3aee23da": [
+"{\"business_name\": \"Malnad Furniture Pvt Ltd\", \"pan\": \"ESCFE5120M\", \"gstin\": \"29ESCFE5120M1Z9\", \"application_date\": \"15-12-2026\", \"loan_amount\": \"11 lakh\", \"tenure_months\": \"24\", \"declared_emi\": \"0\", \"years_in_business\": \"19\"}",
+334,
+94,
+16.9
+],
+"6f2b2738f796ac1635c58f45": [
+"{\"business_name\": \"Vistara Plastics LLP\", \"pan\": \"CXTFS3725A\", \"gstin\": \"29CXTFS3725A1Z2\", \"application_date\": \"09-12-2026\", \"loan_amount\": \"29 lakh\", \"tenure_months\": \"36\", \"declared_emi\": \"49,600\", \"years_in_business\": \"6\"}",
+340,
+100,
+15.39
+],
+"704ea8e5a6c6f535b58ab876": [
+"{\"business_name\": \"MalnadPackagingEnterprises\", \"score\": \"671\", \"active_emi\": \"19,900\", \"overdue\": \"0\"}",
+208,
+40,
+8.93
+],
+"746cf69d7f41e49a16421973": [
+"{\"business_name\": \"Chamundi Agro Foods Pvt Ltd\", \"sales\": \"2,76,38,400/-\", \"net_profit\": \"24,57,700/-\", \"depreciation\": \"3,46,500/-\", \"interest\": \"2,26,900/-\"}",
+288,
+77,
+12.9
+],
+"76698bc5d357bfa11569da0a": [
+"{\"business_name\": \"Bluebell Textiles Pvt Ltd\", \"score\": \"743\", \"active_emi\": \"25700.00\", \"overdue\": \"45700.00\"}",
+254,
+49,
+10.4
+],
+"780a81f451125020f9c0f4ec": [
+"{\"business_name\": \"VistaraAgroFoodsEnterprises\", \"gstin\": \"29GJVPV2218W1Z9\", \"turnover\": \"Rs.2,37,38,200.00\"}",
+286,
+57,
+10.6
+],
+"786ef2b4d10083610b8ed66f": [
+"{\"business_name\": \"Sahyadri Auto Parts Pvt Ltd\", \"pan\": \"DMVPH5003W\", \"gstin\": \"29DMVPH5003W1Z8\", \"application_date\": \"05-12-2026\", \"loan_amount\": \"65.5 lakh\", \"tenure_months\": \"48\", \"declared_emi\": \"63,500\", \"years_in_business\": \"8\"}",
+344,
+105,
+19.02
+],
+"7937b0743a58ef065c9fa388": [
+"{\"business_name\": \"Malnad Packaging Enterprises\", \"score\": \"671\", \"active_emi\": \"19,900\", \"overdue\": \"0\"}",
+214,
+38,
+5.59
+],
+"796be82339de29985840bc9e": [
+"{\"business_name\": \"Vistara Plastics LLP\", \"score\": \"786\", \"active_emi\": \"49,600\", \"overdue\": \"0\"}",
+222,
+40,
+7.18
+],
+"79eea764efd405bb9dcfeac7": [
+"{\"business_name\": \"Malnad Auto Parts LLP\", \"score\": \"736\", \"active_emi\": \"13,900\", \"overdue\": \"0\"}",
+206,
+39,
+7.48
+],
+"7a71ed8c9424d3c50c5f0e09": [
+"{\"business_name\": \"Sahyadri Hardware Pvt Ltd\", \"score\": \"744\", \"active_emi\": \"65,700\", \"overdue\": \"0\"}",
+208,
+42,
+7.97
+],
+"7d481c8a4e51969fc7a554aa": [
+"{\"business_name\": \"Demo Co-operative Bank\", \"period_from\": \"01/06/2026\", \"period_to\": \"30/11/2026\"}",
+602,
+42,
+24.81
+],
+"7ddfdec959403006879f619e": [
+"{\"business_name\": \"Kaveri Traders\", \"pan\": \"LNBPT3886T\", \"gstin\": \"29LNBPT3886T1Z7\", \"application_date\": \"04-12-2026\", \"loan_amount\": \"38.5 lakh\", \"tenure_months\": \"48\", \"declared_emi\": \"52,100\", \"years_in_business\": \"4\"}",
+347,
+101,
+17.92
+],
+"7f473a3f73e75655025fcec3": [
+"{\"business_name\": \"Vistara Agro Foods LLP\", \"score\": \"803\", \"active_emi\": \"27,000\", \"overdue\": \"0\"}",
+223,
+41,
+7.74
+],
+"810134b37e83d6feea764fae": [
+"{\"business_name\": \"Chamundi Packaging Traders\", \"period_from\": \"01/06/2026\", \"period_to\": \"30/11/2026\"}",
+636,
+44,
+12.55
+],
+"8155c0847130e1a3c0dc717c": [
+"{\"business_name\": \"Malnad Furniture Pvt Ltd\", \"gstin\": \"29ESCFE5120M1Z9\", \"turnover\": \"1,52,51,854\"}",
+267,
+47,
+10.17
+],
+"844adf825cd93d5428b686ec": [
+"{\"business_name\": \"Tunga Agro Foods Pvt Ltd\", \"score\": \"793\", \"active_emi\": \"52,100\", \"overdue\": \"0.00\"}",
+250,
+44,
+8.99
+],
+"85f8705113e2c30081b541d0": [
+"{\"business_name\":\"Kaveri Traders\",\"period_from\":\"01/06/2026\",\"period_to\":\"30/11/2026\"}",
+559,
+38,
+12.23
+],
+"8609f58e1b9a2be2bdf16789": [
+"{\"business_name\": \"Kaveri Textiles Pvt Ltd\", \"score\": \"801\", \"active_emi\": \"15,000.00\", \"overdue\": \"0.00\"}",
+228,
+47,
+8.53
+],
+"87ab136d7a362cd07eaa6782": [
+"{\"business_name\": \"Sahyadri Auto Parts Pvt Ltd\", \"gstin\": \"29DMVPH5003W1Z8\", \"turnover\": \"3,92,68,900\"}",
+270,
+51,
+9.17
+],
+"8987a8021b5cd954f59dd3eb": [
+"{\"business_name\": \"Vistara Plastics LLP\", \"period_from\": \"01/06/2026\", \"period_to\": \"30/11/2026\"}",
+594,
+44,
+12.66
+],
+"8e2cd663bf47d8eefe7d496e": [
+"{\"business_name\": \"Hemavati Auto Parts Enterprises\", \"pan\": \"VXMPN5792U\", \"gstin\": \"29VXMPN5792U1Z4\", \"application_date\": \"06-Dec-2026\", \"loan_amount\": \"35,50,000\", \"tenure_months\": \"24\", \"declared_emi\": \"61,000\", \"years_in_business\": \"15\"}",
+341,
+108,
+18.18
+],
+"900f54d667df8c521d8d7306": [
+"{\"business_name\":\"Malnad Packaging Enterprises\",\"pan\":\"JCMPL2659U\",\"gstin\":\"29JCMPL2659U1Z4\",\"application_date\":\"16-Dec-2026\",\"loan_amount\":null,\"tenure_months\":null,\"declared_emi\":null,\"years_in_business\":null}",
+338,
+73,
+17.97
+],
+"9207d490a66e547449076655": [
+"{\"business_name\": \"Kaveri Textiles Pvt Ltd\", \"sales\": \"Rs. 1,17,39,100.00\", \"net_profit\": \"Rs. 12,13,400.00\", \"depreciation\": \"Rs. 1,84,800.00\", \"interest\": \"Rs. 1,10,900.00\"}",
+312,
+96,
+17.06
+],
+"9236b137c6dcd7c32fa8fc74": [
+"{\"business_name\": \"Sahyadri Hardware Enterprises\", \"gstin\": \"29RYYFK8671S1Z3\", \"turnover\": \"4,02,01,000\"}",
+296,
+49,
+10.88
+],
+"92eaf42acb2a75be7be48880": [
+"{\"business_name\": \"Hemavati Auto Parts Enterprises\", \"period_from\": \"01-Aug-2026\", \"period_to\": \"30-Nov-2026\"}",
+520,
+41,
+12.48
+],
+"93e3b6cd3c6c4cf79eb39ba5": [
+"{\"business_name\": \"Kaveri Traders\", \"score\": \"743\", \"active_emi\": \"25,700.00\", \"overdue\": \"45,700.00\"}",
+237,
+50,
+9.48
+],
+"94998768d6ed18d32104cc3b": [
+"{\"business_name\": \"Hemavati Auto Parts Pvt Ltd\", \"period_from\": \"01/06/2026\", \"period_to\": \"30/11/2026\"}",
+591,
+46,
+14.84
+],
+"94be1195e861eb6a9c663e84": [
+"{\"business_name\": \"Kaveri Agro Foods Pvt Ltd\", \"score\": \"733\", \"active_emi\": \"13,000\", \"overdue\": \"0\"}",
+224,
+42,
+7.53
+],
+"96706241df6977e16b03b98c": [
+"{\"business_name\": \"Bluebell Textiles Pvt Ltd\", \"score\": \"743\", \"active_emi\": \"25,700.00\", \"overdue\": \"0.00\"}",
+253,
+46,
+8.16
+],
+"974ca8d6a9fe991b96e19fc5": [
+"{\"business_name\": \"Vistara Agro Foods Enterprises\", \"pan\": \"GJVPV2218W\", \"gstin\": \"29GJVPV2218W1Z9\", \"application_date\": \"10/12/2026\", \"loan_amount\": \"Rs. 29,50,000.00\", \"tenure_months\": \"48\", \"declared_emi\": \"Rs. 27,000.00\", \"years_in_business\": \"16\"}",
+359,
+122,
+21.76
+],
+"97e1b842891b0c62c7e02d49": [
+"{\"business_name\": \"Sahyadri Hardware Pvt Ltd\", \"sales\": \"4,11,19,700\", \"net_profit\": \"62,98,100\", \"depreciation\": \"7,97,000\", \"interest\": \"4,42,600\"}",
+277,
+73,
+16.32
+],
+"985e7781276169564972d65b": [
+"{\"business_name\": \"Vistara Agro Foods LLP\", \"sales\": \"255.21\", \"net_profit\": \"26.51\", \"depreciation\": \"6.43\", \"interest\": \"4.37\"}",
+298,
+55,
+12.35
+],
+"98774b6d55907d42781421b2": [
+"{\"business_name\": \"Sahyadri Auto Parts Pvt Ltd\", \"sales\": \"388.07\", \"net_profit\": \"41.52\", \"depreciation\": \"11.25\", \"interest\": \"6.17\"}",
+301,
+58,
+11.34
+],
+"9b7c29f0b5b600f8302b3bab": [
+"{\"business_name\": \"Kaveri Textiles Pvt Ltd\", \"period_from\": \"01/06/2026\", \"period_to\": \"30/11/2026\"}",
+551,
+45,
+12.41
+],
+"9c12b63a63c65adce5fb01d5": [
+"{\"business_name\": \"Hemavati Agro Foods LLP\", \"pan\": \"GFZFF8287Y\", \"gstin\": \"29GFZFF8287Y1Z3\", \"application_date\": \"09/12/2026\", \"loan_amount\": \"Rs. 13,00,000.00\", \"tenure_months\": \"use\", \"declared_emi\": \"Rs. 14,700.00\", \"years_in_business\": \"use\"}",
+357,
+119,
+24.06
+],
+"9e3e4a206d73ecdb743969cd": [
+"{\"business_name\": \"Chamundi Agro Foods Pvt Ltd\", \"pan\": \"RRZPS4020A\", \"gstin\": \"29RRZPS4020A1Z3\", \"application_date\": \"05 December 2026\", \"loan_amount\": \"22,50,000\", \"tenure_months\": \"24\", \"declared_emi\": \"32,300\", \"years_in_business\": \"11\"}",
+347,
+107,
+18.99
+],
+"9e3f6a9521ed3aab05de7d60": [
+"{\"business_name\": \"Tunga Agro Foods Pvt Ltd\", \"sales\": \"338.48\", \"net_profit\": \"31.98\", \"depreciation\": \"8.72\", \"interest\": \"5.15\"}",
+298,
+55,
+12.39
+],
+"a08217699580e7892fe06eb7": [
+"{\"business_name\": \"Tunga Printers Enterprises\", \"pan\": \"CARPD9276H\", \"gstin\": \"29CARPD9276H1Z4\", \"application_date\": \"09 December 2026\", \"loan_amount\": \"16,50,000/-\", \"tenure_months\": \"48\", \"declared_emi\": \"17,500/-\", \"years_in_business\": \"8\"}",
+342,
+103,
+22.37
+],
+"a1128268c293a04a4f78989d": [
+"{\"business_name\": \"Tunga Printers LLP\", \"gstin\": \"29XDLFS3557L1Z4\", \"turnover\": \"1,80,29,600\"}",
+294,
+47,
+9.96
+],
+"a243a2b6982b34023d42f2ff": [
+"{\"business_name\": \"Vistara Hardware LLP\", \"gstin\": \"29MHLPP9189A1Z3\", \"turnover\": \"25678000\"}",
+294,
+44,
+9.19
+],
+"a2ee46060d4e451b7da45752": [
+"{\"business_name\": \"Chamundi Hardware LLP\", \"sales\": \"Rs. 1,10,40,500.00\", \"net_profit\": \"Rs. 10,49,000.00\", \"depreciation\": \"Rs. 1,53,800.00\", \"interest\": \"Rs. 1,03,300.00\"}",
+307,
+94,
+20.15
+],
+"a4340fd76690a70081fa2837": [
+"{\"business_name\": \"Kaveri Agro Foods Pvt Ltd\", \"sales\": \"Rs. 1,56,50,000.00\", \"net_profit\": \"Rs. 13,69,800.00\", \"depreciation\": \"Rs. 3,81,900.00\", \"interest\": \"Rs. 1,84,500.00\"}",
+313,
+97,
+19.81
+],
+"a4acda790e6960a24277ce2e": [
+"{\"business_name\": \"Vistara Hardware LLP\", \"sales\": \"2,51,80,500/-\", \"net_profit\": \"21,15,300/-\", \"depreciation\": \"5,90,200/-\", \"interest\": \"2,13,500/-\"}",
+285,
+74,
+14.0
+],
+"a664127eb64e8eb0efcb75b8": [
+"{\"business_name\": \"Bluebell Hardware LLP\", \"score\": \"731\", \"active_emi\": \"12,300\", \"overdue\": \"0\"}",
+205,
+38,
+7.11
+],
+"a75b5d5364b300295e8a75c6": [
+"{\"business_name\": \"Vistara Hardware LLP\", \"period_from\": \"01/06/2026\", \"period_to\": \"30/11/2026\"}",
+640,
+43,
+16.14
+],
+"a8e72e69d1f7ce2aca8e59f1": [
+"{\"business_name\": \"Chamundi Plastics Enterprises\", \"pan\": \"GFAFD1898X\", \"gstin\": \"29GFAFD1898X1Z1\", \"application_date\": \"09-Dec-2026\", \"loan_amount\": \"9,50,000\", \"tenure_months\": \"24\", \"declared_emi\": \"14,200\", \"years_in_business\": \"7\"}",
+337,
+103,
+18.69
+],
+"a9596a24aa96d187e60f6114": [
+"{\"business_name\": \"Bluebell Hardware LLP\", \"period_from\": \"01-Jun-2026\", \"period_to\": \"30-Nov-2026\"}",
+504,
+38,
+11.16
+],
+"a9d092cfe995f32d6f6ff380": [
+"{\"business_name\": \"Kaveri Traders\", \"sales\": \"Rs. 1,94,02,400.00\", \"net_profit\": \"Rs. 16,91,800.00\", \"depreciation\": \"Rs. 5,77,200.00\", \"interest\": \"Rs. 1,95,900.00\"}",
+316,
+94,
+16.17
+],
+"ac8f2339ee9cb6328ff692bd": [
+"{\"business_name\": \"Bluebell Printers Pvt Ltd\", \"gstin\": \"29TEYPT5587H1Z1\", \"turnover\": \"3,27,63,900\"}",
+268,
+48,
+10.14
+],
+"ac97771bdd0425533d6c7270": [
+"{\"business_name\": \"DeccanAgroFoodsPvt Ltd\", \"score\": \"736\", \"active_emi\": \"25,800\", \"overdue\": \"0\"}",
+211,
+44,
+7.02
+],
+"af26903f082b9788a652048d": [
+"{\"business_name\": \"Kaveri Agro Foods Pvt Ltd\", \"period_from\": \"01/06/2026\", \"period_to\": \"30/11/2026\"}",
+592,
+46,
+14.05
+],
+"b203d416bfab6c56ef303e71": [
+"{\"business_name\": \"MalnadPackagingEnterprises\", \"gstin\": \"29JCMPL2659U1Z4\", \"turnover\": \"1,87 92 2,300\"}",
+265,
+50,
+9.93
+],
+"b385f667fdcdba13ad3c17c6": [
+"{\"business_name\": \"Kaveri Traders\", \"gstin\": \"29LNBPT3886T1Z7\", \"turnover\": \"3,30,87,600\"}",
+273,
+47,
+56.07
+],
+"b5169af28c3aae9d11a2a87a": [
+"{\"business_name\": \"HemavatiAgroFoodsLLP\", \"gstin\": \"29ZGNCB1773B1Z4\", \"turnover\": \"Rs.2,68,26,400.00\"}",
+286,
+58,
+10.97
+],
+"b7d8a0a074fa2a69aab7d460": [
+"{\"business_name\": \"Bluebell Printers Pvt Ltd\", \"period_from\": \"01/06/2026\", \"period_to\": \"30/11/2026\"}",
+595,
+44,
+13.56
+],
+"b961ec7cd5cb0ba95f9a21ab": [
+"{\"business_name\": \"Kaveri Agro Foods Pvt Ltd\", \"score\": \"747\", \"active_emi\": \"18,300.00\", \"overdue\": \"0.00\"}",
+229,
+48,
+9.68
+],
+"bbcffa2a0800818f7769d0a2": [
+"{\"business_name\": \"Lotus Packaging Pvt Ltd\", \"sales\": \"3,66,89,700/-\", \"net_profit\": \"1,95,00,000.00\", \"depreciation\": \"2,95,200/-\", \"interest\": \"2,33,600/-\"}",
+311,
+78,
+14.34
+],
+"bbebf1f76b95a8faa90b35ba": [
+"{\"business_name\": \"Kaveri Traders\", \"sales\": \"338.48\", \"net_profit\": \"31.98\", \"depreciation\": \"8.72\", \"interest\": \"5.15\"}",
+302,
+53,
+17.18
+],
+"bd559c2f4feb4fb9ee673ec5": [
+"{\"business_name\": \"Demo Lending Co\", \"pan\": \"PKHZCD6398C\", \"gstin\": \"29KHZCD6398C1Z9\", \"application_date\": \"08 December 2026\", \"loan_amount\": \"53,00,000\", \"tenure_months\": \"36\", \"declared_emi\": \"54,400\", \"years_in_business\": \"4\"}",
+343,
+102,
+22.42
+],
+"be4d2498feb72eed22532da8": [
+"{\"business_name\": \"Suvarna Textiles Enterprises\", \"sales\": \"Rs. 3,07,47,400.00\", \"net_profit\": \"Rs. 31,48,600.00\", \"depreciation\": \"Rs. 5,05,400.00\", \"interest\": \"Rs. 5,80,600.00\"}",
+311,
+95,
+18.17
+],
+"c19a758ba9da44507248291d": [
+"{\"business_name\": \"Malnad Ceramics Enterprises\", \"score\": \"773\", \"active_emi\": \"8800.00\", \"overdue\": \"0.00\"}",
+233,
+43,
+10.28
+],
+"c29e9853a01c1df6b765472e": [
+"{\"business_name\":\"VistaraAgroFoodsEnterprises\",\"score\": \"804\",\"active_emi\": \"Rs.27,000.00\",\"overdue\": \"Rs.0.00\"}",
+230,
+49,
+8.35
+],
+"c37ced7be6134d4de9e4e8c5": [
+"{\"business_name\": \"Kaveri Agro Foods Pvt Ltd\", \"pan\": \"WUYPT7463F\", \"gstin\": \"29WUYPT6862F1Z4\", \"application_date\": \"14-12-2026\", \"loan_amount\": \"12.5 lakh\", \"tenure_months\": \"48\", \"declared_emi\": \"13,000\", \"years_in_business\": \"15\"}",
+345,
+105,
+18.39
+],
+"c612dd075432bcea7d26c416": [
+"{\"business_name\": \"Bluebell Printers LLP\", \"score\": \"770\", \"active_emi\": \"29,800\", \"overdue\": \"0\"}",
+206,
+39,
+7.55
+],
+"c6e3383f6161a6669b1d411c": [
+"{\"business_name\": \"Bluebell Printers LLP\", \"gstin\": \"29SARFS8340Y1Z9\", \"turnover\": \"1,66,39,000\"}",
+264,
+47,
+9.76
+],
+"c8fdbad96e7f8231eac69c95": [
+"{\"business_name\": \"Malnad Packaging Enterprises\", \"gstin\": \"29JCMPL2659U1Z4\", \"turnover\": \"1,87,92,300\"}",
+263,
+46,
+9.13
+],
+"cb45fc0ef29b2a980280d891": [
+"{\"business_name\": \"Malnad Auto Parts LLP\", \"sales\": \"1,56,94,200\", \"net_profit\": \"5,33,200\", \"depreciation\": \"1,10,500\", \"interest\": \"1,06,500\"}",
+274,
+69,
+15.36
+],
+"ceae142eb7c808d9349974bc": [
+"{\"business_name\": \"Suvarna Textiles Enterprises\", \"gstin\": \"29BWGPX2553A1Z6\", \"turnover\": \"3,09,16,400.00\"}",
+285,
+51,
+10.03
+],
+"d0036b1c842a811e346427b2": [
+"{\"business_name\": \"Bluebell Printers Pvt Ltd\", \"sales\": \"332.27\", \"net_profit\": \"34.27\", \"depreciation\": \"6.80\", \"interest\": \"6.18\"}",
+297,
+54,
+12.42
+],
+"d0814f47b5b9150f865acdee": [
+"{\"business_name\": \"Nandini Engineering Works LLP\", \"gstin\": \"29ADLPV4611Z1Z9\", \"turnover\": \"1,35,78,900\"}",
+296,
+48,
+10.7
+],
+"d0f464b2ae2b5686b28dc57b": [
+"{\"business_name\":\"Suvarna Textiles Enterprises\",\"period_from\":\"01/03/2026\",\"period_to\":\"31/08/2026\"}",
+550,
+39,
+12.87
+],
+"d2c004edc2f69c69f5f1cc4d": [
+"{\"business_name\": \"Hemavati Agro Foods LLP\", \"pan\": \"ZGNCB1773B\", \"gstin\": \"29ZGNCB1773B1Z4\", \"application_date\": \"09/12/2026\", \"loan_amount\": \"Rs. 42,50,000.00\", \"tenure_months\": \"48\", \"declared_emi\": \"Rs. 22,700.00\", \"years_in_business\": \"1\"}",
+358,
+122,
+23.47
+],
+"d432d6ea91a2652817f6689d": [
+"{\"business_name\": \"Lotus Packaging Pvt Ltd\", \"period_from\": \"01/06/2026\", \"period_to\": \"30/11/2026\"}",
+637,
+43,
+15.07
+],
+"d5b470dd1eac98de4094d0e7": [
+"{\"business_name\": \"Tunga Printers LLP\", \"pan\": \"XDLFS3557L\", \"gstin\": \"29XDLFS3557L1Z4\", \"application_date\": \"18 December 2026\", \"loan_amount\": \"22,50,000/-\", \"tenure_months\": \"36\", \"declared_emi\": \"24,400/-\", \"years_in_business\": \"12\"}",
+344,
+106,
+20.43
+],
+"d63acd417b04f52a00ed117c": [
+"{\"business_name\": \"Tunga Printers Enterprises\", \"sales\": \"1,19,48,700/-\", \"net_profit\": \"8,56,400/-\", \"depreciation\": \"3,25,200/-\", \"interest\": \"1,92,700/-\"}",
+284,
+73,
+16.8
+],
+"d7679a8306bea2fa01a71a3f": [
+"{\"business_name\": \"Malnad Auto Parts LLP\", \"sales\": \"1,56,94,200\", \"net_profit\": \"5,33,200\", \"depreciation\": \"1,10,500\", \"interest\": \"1,06,500\"}",
+300,
+69,
+12.14
+],
+"d78cccabffe43247af2f1191": [
+"{\"business_name\": \"Malnad Furniture Pvt Ltd\", \"score\": \"730\", \"active_emi\": \"12,100\", \"overdue\": \"0\"}",
+221,
+39,
+7.75
+],
+"d79959f446b23d3ea28f2207": [
+"{\"business_name\": \"Bluebell Printers Pvt Ltd\", \"pan\": \"TEYPT5587H\", \"gstin\": \"29TEYPT5587H1Z1\", \"application_date\": \"17-12-2026\", \"loan_amount\": \"49.5 lakh\", \"tenure_months\": \"36\", \"declared_emi\": \"49,900\", \"years_in_business\": \"18\"}",
+343,
+103,
+22.88
+],
+"d7d650df3885fb56107fbc8e": [
+"{\"business_name\": \"Hemavati Auto Parts Pvt Ltd\", \"gstin\": \"29NGXCU5185F1Z9\", \"turnover\": \"3,84,03,200\"}",
+269,
+50,
+10.85
+],
+"d9771aaa269f25e230564e5f": [
+"{\"business_name\": \"Sahyadri Hardware Enterprises\", \"score\": \"776\", \"active_emi\": \"37,300/-\", \"overdue\": \"0/-\"}",
+236,
+43,
+8.15
+],
+"df258fcb4e7fc5a08ca37cbd": [
+"{\"business_name\": \"Tunga Agro Foods Pvt Ltd\", \"score\": \"793\", \"active_emi\": \"52,100\", \"overdue\": \"0.00\"}",
+249,
+44,
+7.96
+],
+"e081a49b96802da986dcb7a4": [
+"{\"business_name\": \"Tunga Agro Foods Pvt Ltd\", \"gstin\": \"29LNBPT3886T1Z7\", \"turnover\": \"3,30,87,600\"}",
+269,
+49,
+9.91
+],
+"e10780354f12d9e64e5458d8": [
+"{\"business_name\": \"Deccan Agro Foods Pvt Ltd\", \"period_from\": \"01-Jun-2026\", \"period_to\": \"30-Nov-2026\"}",
+524,
+42,
+11.64
+],
+"e2747b01372ae2da61ed6106": [
+"{\"business_name\": \"Hemavati Agro Foods LLP\", \"score\": \"807\", \"active_emi\": \"14,700.00\", \"overdue\": \"0.00\"}",
+228,
+48,
+9.6
+],
+"e3602d9dec503ae1e1926736": [
+"{\"business_name\": \"Vistara Plastics LLP\", \"gstin\": \"29CXTFS3725A1Z2\", \"turnover\": \"4,00,28,550\"}",
+268,
+48,
+8.54
+],
+"e7bc9d6cebe41aa21e72490c": [
+"{\"business_name\": \"Kaveri Textiles Pvt Ltd\", \"gstin\": \"29SZUFC3919P1Z5\", \"turnover\": \"1,15,32,500.00\"}",
+286,
+52,
+9.08
+],
+"e9fcfdc18db2bf14be1d9ead": [
+"{\"business_name\": \"Kaveri Agro Foods Pvt Ltd\", \"gstin\": \"29WUYPT6862F1Z4\", \"turnover\": \"98,32,350\"}",
+266,
+48,
+11.39
+],
+"ea717c6773bb5ffc022dc21e": [
+"{\"business_name\": \"Kaveri Agro Foods Pvt Ltd\", \"gstin\": \"29VKRCK8720W1Z1\", \"turnover\": \"1,53,52,600.00\"}",
+287,
+53,
+10.8
+],
+"eb642e2a65a909b2a5453867": [
+"{\"business_name\": \"Malnad Auto Parts LLP\", \"period_from\": \"01-Jun-2026\", \"period_to\": \"30-Nov-2026\"}",
+517,
+39,
+18.53
+],
+"ec4dfcce13653e9b4a4dc5d7": [
+"{\"business_name\": \"Vistara Hardware LLP\", \"score\": \"659\", \"active_emi\": \"24,400/-\", \"overdue\": \"0/-\"}",
+241,
+41,
+6.64
+],
+"ed801b777f786107baf5b948": [
+"{\"business_name\": \"Vistara Agro Foods LLP\", \"pan\": \"LAUPL5723Z\", \"gstin\": \"29LAUPL5723Z1Z8\", \"application_date\": \"14-12-2026\", \"loan_amount\": \"35.5 lakh\", \"tenure_months\": \"24\", \"declared_emi\": \"27,000\", \"years_in_business\": \"2\"}",
+343,
+103,
+20.0
+],
+"eed2d9412c2e466c830834b3": [
+"{\"business_name\": \"ChamundiPlasticsEnterprises\", \"score\": \"785\", \"active_emi\": \"14,200\", \"overdue\": \"0\"}",
+208,
+41,
+8.48
+],
+"efdb75c676065affbb4effb5": [
+"{\"business_name\": \"Sahyadri Hardware Enterprises\", \"period_from\": \"01/06/2026\", \"period_to\": \"30/11/2026\"}",
+642,
+45,
+16.01
+],
+"f0156dc96c81851116d21706": [
+"{\"business_name\": \"Lotus Packaging Pvt Ltd\", \"sales\": \"3,66,89,700/-\", \"net_profit\": \"12,74,200/-\", \"depreciation\": \"2,95,200/-\", \"interest\": \"2,33,600/-\"}",
+285,
+74,
+15.16
+],
+"f13fdac528fd81f0e2057ff5": [
+"{\"business_name\":\"Bluebell Hardware LLP\",\"pan\":\"FHGFL5179E\",\"gstin\":\"29FHGFL5179E1Z5\",\"application_date\":\"09-Dec-2026\",\"loan_amount\":null,\"tenure_months\":null,\"declared_emi\":null,\"years_in_business\":null}",
+337,
+73,
+14.02
+],
+"f30b1968b5e4abb66eb4104b": [
+"{\"business_name\": \"Kaveri Traders\", \"score\": \"793\", \"active_emi\": \"52,100\", \"overdue\": \"31,600\"}",
+232,
+44,
+8.43
+],
+"f36ae3fc059716e2953b6447": [
+"{\"business_name\": \"Hemavati Auto Parts Enterprises\", \"score\": \"792\", \"active_emi\": \"61,000\", \"overdue\": \"0\"}",
+207,
+41,
+8.25
+],
+"f407f79f90f2f4d6389198e1": [
+"{\"business_name\": \"Bluebell Printers Pvt Ltd\", \"score\": \"722\", \"active_emi\": \"49,900\", \"overdue\": \"0\"}",
+222,
+40,
+8.33
+],
+"f6597150f60f95da27075882": [
+"{\"business_name\": \"Bluebell Textiles Pvt Ltd\", \"score\": \"743\", \"active_emi\": \"25,700.00\", \"overdue\": \"45,700.00\"}",
+232,
+51,
+10.11
+],
+"f8fbc01df09a77b4ee2ec047": [
+"{\"business_name\": \"Malnad Ceramics Enterprises\", \"sales\": \"86,88,300/-\", \"net_profit\": \"7,82,800/-\", \"depreciation\": \"1,69,700/-\", \"interest\": \"94,500/-\"}",
+280,
+69,
+13.21
+],
+"fbc942c80103c799cb460501": [
+"{\"business_name\": \"Hemavati Agro Foods LLP\", \"sales\": \"Rs. 1,25,97,600.00\", \"net_profit\": \"Rs. 13,80,400.00\", \"depreciation\": \"Rs. 2,05,200.00\", \"interest\": \"Rs. 1,71,800.00\"}",
+312,
+97,
+17.11
+],
+"fe679b481ddfb5fc0245b420": [
+"{\"business_name\": \"Deccan Agro Foods Pvt Ltd\", \"sales\": \"2,08,85,200\", \"net_profit\": \"20,31,500\", \"depreciation\": \"2,83,800\", \"interest\": \"2,82,600\"}",
+278,
+73,
+13.09
+]
+},
+"model": "qwen3-1.7b-q4"
+}

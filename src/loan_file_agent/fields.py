@@ -1,0 +1,140 @@
+"""What we read from each document, and how printed text becomes a value."""
+
+import re
+from datetime import date, datetime
+from decimal import Decimal, InvalidOperation
+
+# document type -> field -> (kind, meaning). The meaning is also what the model is told.
+FIELDS: dict[str, dict[str, tuple[str, str]]] = {
+    "application": {
+        "business_name": ("text", "name of the business asking for the loan"),
+        "pan": ("id", "PAN, the 10-character income tax number"),
+        "gstin": ("id", "GSTIN, the 15-character GST number"),
+        "application_date": ("date", "date of the application"),
+        "loan_amount": ("money", "loan amount requested"),
+        "tenure_months": ("int", "number of months to repay the new loan"),
+        "declared_emi": ("money", "total EMI the business already pays every month"),
+        "years_in_business": ("int", "how many years the business has been running"),
+    },
+    "bank_statement": {
+        "business_name": ("text", "name of the account holder"),
+        "period_from": ("date", "first day covered by the statement"),
+        "period_to": ("date", "last day covered by the statement"),
+    },
+    "gst_summary": {
+        "business_name": ("text", "legal name of the business"),
+        "gstin": ("id", "GSTIN, the 15-character GST number"),
+        "turnover": ("money", "total taxable turnover for the 12 months, without tax"),
+    },
+    "financials": {
+        "business_name": ("text", "name of the business"),
+        "sales": ("money", "sales or revenue for the latest year"),
+        "net_profit": ("money", "profit after tax for the latest year"),
+        "depreciation": ("money", "depreciation for the latest year"),
+        "interest": ("money", "interest or finance cost for the latest year"),
+    },
+    "credit_report": {
+        "business_name": ("text", "name of the borrower"),
+        "score": ("int", "credit score"),
+        "active_emi": ("money", "total monthly EMI of all active loans"),
+        "overdue": ("money", "amount overdue now"),
+    },
+}
+DOC_NAMES = {
+    "application": "Loan application",
+    "bank_statement": "Bank statement",
+    "gst_summary": "GST summary",
+    "financials": "Profit and loss",
+    "credit_report": "Credit report",
+}
+
+_UNITS = {"thousand": 1_000, "lakh": 100_000, "lac": 100_000, "crore": 10_000_000}
+_PAGE_UNIT = re.compile(r"\b(?:rs\.?|inr|amounts?|figures|rupees)\s*(?:are\s+)?in\s+(thousand|lakh|lac|crore)s?", re.I)
+_DATES = ("%d/%m/%Y", "%d-%m-%Y", "%d-%b-%Y", "%d %b %Y", "%d %B %Y", "%Y-%m-%d", "%d/%m/%y")
+
+
+def page_unit(text: str) -> int:
+    """'(Rs. in lakhs)' at the top of a page multiplies every bare number on it."""
+    found = _PAGE_UNIT.search(text)
+    return _UNITS[found.group(1).lower()] if found else 1
+
+
+def money(printed: str, unit: int = 1) -> float | None:
+    s = printed.lower().replace(",", "")
+    number = re.search(r"\d+(?:\.\d+)?", s)
+    if not number:
+        return None
+    try:
+        value = Decimal(number.group())
+    except InvalidOperation:  # pragma: no cover
+        return None
+    own = re.search(r"(thousand|lakh|lac|crore)", s)
+    value *= _UNITS[own.group(1)] if own else unit
+    negative = bool(re.search(r"\(\s*[\d.]+\s*\)|-\s*\d|\d\s*-$", s))
+    return float(-value if negative else value)
+
+
+_WHOLE = re.compile(r"\d+|\d{1,3}(,\d{2})*,\d{3}|\d{1,3}(,\d{3})+")
+
+
+def well_formed(printed: str) -> bool:
+    """False for '1,87' or '1,87 92 2,300': a scan damaged the number, so nobody should use it."""
+    number = re.search(r"\d[\d, ]*", printed)
+    return bool(number and _WHOLE.fullmatch(number.group().strip()))
+
+
+def day(printed: str) -> date | None:
+    s = re.sub(r"\s+", " ", printed.strip().rstrip("."))
+    for fmt in _DATES:
+        try:
+            return datetime.strptime(s, fmt).date()
+        except ValueError:
+            continue
+    return None
+
+
+def parse(kind: str, printed: str | None, unit: int = 1) -> str | int | float | None:
+    """Turn printed text into a plain value. None means it could not be understood."""
+    if printed is None or not str(printed).strip():
+        return None
+    s = str(printed).strip()
+    if kind == "money":
+        return money(s, unit)
+    if kind == "int":
+        found = re.search(r"\d+", s.replace(",", ""))
+        return int(found.group()) if found else None
+    if kind == "date":
+        d = day(s)
+        return d.isoformat() if d else None
+    if kind == "id":
+        return re.sub(r"[^A-Z0-9]", "", s.upper()) or None
+    return re.sub(r"\s+", " ", s)[:80]
+
+
+def same(kind: str, a: object, b: object) -> bool:
+    if a is None or b is None:
+        return a is b
+    if kind == "money":
+        x, y = float(a), float(b)  # type: ignore[arg-type]
+        return abs(x - y) <= max(1.0, 0.001 * max(abs(x), abs(y)))
+    if kind == "text":
+        return plain_name(str(a)) == plain_name(str(b))
+    return a == b
+
+
+def plain_name(name: str) -> str:
+    """'M/s Kaveri Textiles Pvt. Ltd.' and 'KaveriTextilesPvtLtd' (scans lose spaces) -> 'kaveritextiles'."""
+    s = re.sub(r"^\s*m\s*/\s*s\b", "", name.lower())
+    s = re.sub(r"[^a-z0-9]", "", s)
+    return re.sub(r"(private|pvt|limited|ltd|llp|company)+$", "", s)
+
+
+def inr(value: float) -> str:
+    """12345678 -> 'Rs 1,23,45,678' (Indian grouping)."""
+    n = round(abs(value))
+    s = str(n)
+    head, tail = s[:-3], s[-3:]
+    while len(head) > 2:
+        tail = head[-2:] + "," + tail
+        head = head[:-2]
+    return ("-" if value < 0 else "") + "Rs " + (head + "," + tail if head else tail)

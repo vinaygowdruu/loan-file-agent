@@ -1,0 +1,17 @@
+# Lending rules of a made-up lender. Change a number here and the checks change.
+# These are demo values, not any bank's policy and not regulatory advice.
+version: demo-1
+product: Unsecured business loan
+interest_rate_percent: 18
+min_statement_months: 6
+max_statement_age_days: 45
+gst_rate_percent: 18            # bank credits include GST, turnover does not
+turnover_gap_percent: 25        # bank credits against GST turnover
+sales_gap_percent: 10           # profit and loss against GST turnover
+emi_gap_percent: 10             # declared EMI against credit report and bank
+max_payment_returns: 2          # in the statement period
+min_credit_score: 700
+max_overdue: 0
+min_dscr: 1.25
+max_loan_percent_of_turnover: 20
+min_years_in_business: 3

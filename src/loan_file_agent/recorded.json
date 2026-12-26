@@ -1,0 +1,185 @@
+{
+"answers": {
+"0599aa317985aaa6f1f3a55b": [
+"{\"business_name\": \"Chamundi Auto Parts LLP\", \"gstin\": \"29DSZFR1231B1Z1\", \"turnover\": \"3,07,87,900.00\"}",
+284,
+51,
+11.24
+],
+"06aa984a3100cf9e698ba7e1": [
+"{\"business_name\": \"Nandini Engineering Works Enterprises\", \"pan\": \"RMUFB9660Y\", \"gstin\": \"29RMUFB9660Y1Z5\", \"application_date\": \"15-Dec-2026\", \"loan_amount\": \"18,00,000\", \"tenure_months\": \"24\", \"declared_emi\": \"20,600\", \"years_in_business\": \"17\"}",
+340,
+105,
+23.62
+],
+"0755232aa33bcc68777c460b": [
+"{\"business_name\": \"Chamundi Auto Parts LLP\", \"sales\": \"Rs. 3,09,41,800.00\", \"net_profit\": \"Rs. 26,85,400.00\", \"depreciation\": \"Rs. 7,55,900.00\", \"interest\": \"Rs. 5,41,500.00\"}",
+310,
+95,
+18.18
+],
+"11901e0b9ad08169b071260e": [
+"{\"business_name\": \"ChamundiAutoPartsLLP\", \"score\": \"783\", \"active_emi\": \"Rs.49,900.00\", \"overdue\": \"Rs.0.00\"}",
+227,
+51,
+12.18
+],
+"154165ba587a6f5d10cee804": [
+"{\"business_name\": \"Chamundi Auto Parts LLP\", \"pan\": \"DSZFR1231B\", \"gstin\": \"29DSZFR1231B1Z1\", \"application_date\": \"16/12/2026\", \"loan_amount\": \"Rs. 39,50,000.00\", \"tenure_months\": \"But\", \"declared_emi\": \"Rs. 49,900.00\", \"years_in_business\": \"19\"}",
+355,
+118,
+24.06
+],
+"15813e41595ac71d45fbc937": [
+"{\"business_name\": \"Nandini Engineering Works Enterprises\", \"gstin\": \"29RMUFB9660Y1Z5\", \"turnover\": \"1,68,53,400\"}",
+265,
+48,
+11.3
+],
+"16d73691d1c10c252ed4eea6": [
+"{\"business_name\": \"Hemavati Plastics LLP\", \"pan\": \"GGJCF7331L\", \"gstin\": \"29GGJCF7331L1Z1\", \"application_date\": \"07-12-2026\", \"loan_amount\": \"20 lakh\", \"tenure_months\": \"24\", \"declared_emi\": \"38,500\", \"years_in_business\": \"12\"}",
+341,
+102,
+23.24
+],
+"2113b244ddb9d33ef0919fd9": [
+"{\"business_name\": \"Tunga Ceramics Enterprises\", \"period_from\": \"01-Jun-2026\", \"period_to\": \"30-Nov-2026\"}",
+526,
+39,
+13.33
+],
+"222781fbc39cd56e14f8c329": [
+"{\"business_name\": \"Lotus Auto Parts Enterprises\", \"period_from\": \"01/06/2026\", \"period_to\": \"30/11/2026\"}",
+635,
+43,
+13.03
+],
+"2d04d97600cc46b0e9b6f8b0": [
+"{\"business_name\": \"Chamundi Textiles LLP\", \"score\": \"772\", \"active_emi\": \"22,100.00\", \"overdue\": \"0.00\"}",
+226,
+46,
+10.64
+],
+"337854da81ee9db50b71b766": [
+"{\"business_name\": \"Lotus Auto Parts Enterprises\", \"score\": \"754\", \"active_emi\": \"40800\", \"overdue\": \"0\"}",
+234,
+38,
+6.75
+],
+"3799d5ad76000b602cd2d160": [
+"{\"business_name\": \"Hemavati Plastics LLP\", \"score\": \"767\", \"active_emi\": \"38,500\", \"overdue\": \"0\"}",
+222,
+41,
+9.17
+],
+"4732add040c13890bc2e0495": [
+"{\"business_name\": \"Chamundi Textiles LLP\", \"sales\": \"Rs. 1,92,67,300.00\", \"net_profit\": \"Rs. 18,62,300.00\", \"depreciation\": \"Rs. 2,36,100.00\", \"interest\": \"Rs. 2,79,000.00\"}",
+310,
+95,
+21.1
+],
+"536920df29ff13deefaec48c": [
+"{\"business_name\": \"Tunga Ceramics Enterprises\", \"pan\": \"GLKPU1129E\", \"gstin\": \"29GLKPU1129E1Z3\", \"application_date\": \"14-Dec-2026\", \"loan_amount\": \"34,50,000\", \"tenure_months\": \"24\", \"declared_emi\": \"0\", \"years_in_business\": \"5\"}",
+333,
+98,
+21.6
+],
+"6685348b319cb935f31013f3": [
+"{\"business_name\": \"Hemavati Plastics LLP\", \"gstin\": \"29GGJCF7331L1Z1\", \"turnover\": \"2,17,67,000\"}",
+268,
+49,
+9.76
+],
+"7052be9858c1bea51080f7a2": [
+"{\"business_name\": \"Lotus Auto Parts Enterprises\", \"gstin\": \"29YWDCS1749H1Z9\", \"turnover\": \"32587942\"}",
+294,
+44,
+9.75
+],
+"718ab8730f3fb8667b9756a8": [
+"{\"business_name\": \"Chamundi Auto Parts LLP\", \"period_from\": \"01/06/2026\", \"period_to\": \"30/11/2026\"}",
+548,
+44,
+13.52
+],
+"7245a44b37d10c0f448283e6": [
+"{\"business_name\": \"Nandini Engineering Works Enterprises\", \"period_from\": \"01-Jun-2026\", \"period_to\": \"30-Nov-2026\"}",
+526,
+40,
+13.73
+],
+"83c3490b5213deaf960aaf04": [
+"{\"business_name\": \"Tunga Ceramics Enterprises\", \"score\": \"786\", \"active_emi\": \"57,000\", \"overdue\": \"0\"}",
+206,
+39,
+7.92
+],
+"87cd457fa01480045607bf8b": [
+"{\"business_name\": \"Hemavati Plastics LLP\", \"period_from\": \"01/06/2026\", \"period_to\": \"30/11/2026\"}",
+595,
+45,
+15.65
+],
+"9113191b2b8bfd1219ca61ba": [
+"{\"business_name\": \"Lotus Auto Parts Enterprises\", \"sales\": \"2,80,26,500/-\", \"net_profit\": \"20,16,800/-\", \"depreciation\": \"6,56,400/-\", \"interest\": \"3,28,600/-\"}",
+285,
+74,
+13.62
+],
+"92e8801d76b66d14dd53f4a0": [
+"{\"business_name\": \"Chamundi Textiles LLP\", \"gstin\": \"29NBDCH1108X1Z6\", \"turnover\": \"1,94,51,100.00\"}",
+284,
+51,
+11.84
+],
+"a4c18b74e558f70541266059": [
+"{\"business_name\": \"Tunga Ceramics Enterprises\", \"sales\": \"3,99,15,900\", \"net_profit\": \"31,91,500\", \"depreciation\": \"11,59,400\", \"interest\": \"3,14,000\"}",
+276,
+71,
+14.8
+],
+"abc1f4307dae69fcbea7dcd4": [
+"{\"business_name\": \"Chamundi Textiles LLP\", \"pan\": \"NBDCH1108X\", \"gstin\": \"29NBDCH1108X1Z6\", \"application_date\": \"03/12/2026\", \"loan_amount\": \"Rs. 18,00,000.00\", \"tenure_months\": \"48\", \"declared_emi\": \"Rs. 22,100.00\", \"years_in_business\": \"14\"}",
+355,
+119,
+24.67
+],
+"b6519846698a4b00c189446e": [
+"{\"business_name\": \"Tunga Ceramics Enterprises\", \"gstin\": \"29GLKPU1129E1Z3\", \"turnover\": \"3,90,02,400\"}",
+264,
+47,
+10.7
+],
+"d10e14b46ed5d9ba7d7ea38b": [
+"{\"business_name\": \"Nandini Engineering Works Enterprises\", \"sales\": \"1,69,02,700\", \"net_profit\": \"5,85,100\", \"depreciation\": \"1,21,800\", \"interest\": \"92,700\"}",
+273,
+68,
+12.49
+],
+"d18d3df88022c3c1af78cf7e": [
+"{\"business_name\": \"Chamundi Textiles LLP\", \"period_from\": \"01/06/2026\", \"period_to\": \"30/11/2026\"}",
+540,
+44,
+12.33
+],
+"d27071b6d9c6b6445ddb2e88": [
+"{\"business_name\": \"Lotus Auto Parts Enterprises\", \"pan\": \"PYWDCS1749H\", \"gstin\": \"29YWDCS1749H1Z9\", \"application_date\": \"14 December 2026\", \"loan_amount\": \"22,50,000\", \"tenure_months\": \"24\", \"declared_emi\": \"0\", \"years_in_business\": \"8\"}",
+340,
+99,
+21.31
+],
+"ee6bbf5c1eb8e0371c8b617b": [
+"{\"business_name\": \"Hemavati Plastics LLP\", \"sales\": \"223.29\", \"net_profit\": \"17.64\", \"depreciation\": \"2.67\", \"interest\": \"3.75\"}",
+298,
+55,
+10.58
+],
+"f9e98a1d4da17f5094f880df": [
+"{\"business_name\": \"Nandini Engineering Works Enterprises\", \"score\": \"776\", \"active_emi\": \"20,600\", \"overdue\": \"0\"}",
+207,
+40,
+7.14
+]
+},
+"model": "qwen3-1.7b-q4"
+}
