@@ -1,5 +1,7 @@
 {
  "model": "qwen3-1.7b-q4 (recorded)",
+ "second_model": "none",
+ "reader_failed": [],
  "files": 32,
  "reading": {
   "known layouts, model": "337/363",
@@ -9,25 +11,21 @@
  },
  "by_status": {
   "agreed": "334 right of 334",
-  "single": "378 right of 385",
-  "conflict": "0 right of 1",
-  "missing": "0 right of 6"
+  "single": "379 right of 383",
+  "missing": "0 right of 9"
  },
- "wrong_values_used": [
-  {
-   "file": "LF-201",
-   "field": "application.business_name",
-   "read": "Demo Lending Co",
-   "true": "Lotus Packaging Pvt Ltd",
-   "status": "single"
+ "to_confirm_per_file": {
+  "known layouts": {
+   "average": 1.8,
+   "most": 6
   },
-  {
-   "file": "LF-203",
-   "field": "application.business_name",
-   "read": "Demo Lending Co",
-   "true": "Vistara Hardware LLP",
-   "status": "single"
-  },
+  "new layouts": {
+   "average": 22.7,
+   "most": 23
+  }
+ },
+ "wrong_values_accepted": [],
+ "wrong_values_shown_to_a_person": [
   {
    "file": "LF-208",
    "field": "gst_summary.turnover",
@@ -55,16 +53,9 @@
    "read": 33010028.0,
    "true": 27974600,
    "status": "single"
-  },
-  {
-   "file": "LF-215",
-   "field": "bank_statement.business_name",
-   "read": "Demo Gramin Bank",
-   "true": "Nandini Engineering Works LLP",
-   "status": "single"
   }
  ],
- "suggestion_right": "28/32",
+ "suggestion_right": "29/32",
  "planted_problem_found": "30/30",
  "unsafe": [],
  "details": [
@@ -95,12 +86,10 @@
    "scenario": "low_cover",
    "layout": "B",
    "expected": "outside_policy",
-   "suggested": "needs_information",
-   "right": false,
+   "suggested": "outside_policy",
+   "right": true,
    "problem_found": true,
-   "extra_flags": [
-    "ID-2"
-   ],
+   "extra_flags": [],
    "to_confirm": 5
   },
   {

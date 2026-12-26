@@ -1,7 +1,7 @@
-"""Two independent readers for every document, and the rule that combines them.
+"""Independent readers for every document, and the rule that combines them.
 
-Reader 1 is a set of patterns written for known layouts. Reader 2 is a language model.
-Neither is trusted alone: see `combine`.
+Known layout: patterns and a language model. New layout: two language models from different families.
+No reader is trusted alone: see `combine` here and `judge` in proof.py.
 """
 
 import hashlib
@@ -15,6 +15,7 @@ from typing import Any, Protocol
 import httpx
 
 from loan_file_agent.fields import DOC_NAMES, FIELDS, page_unit, parse, same, well_formed
+from loan_file_agent.proof import is_issuer, judge, known_layout, tidy_name
 from loan_file_agent.reading import Doc, find
 
 PROMPT_VERSION = "extract-1"
@@ -155,18 +156,20 @@ class Recorded:
 
 
 RECORDED = Path(__file__).with_name("recorded.json")
+RECORDED_SECOND = Path(__file__).with_name("recorded-second.json")
 
 
-def model_from_env() -> Model | None:
+def model_from_env(second: bool = False) -> Model | None:
+    """The second model must come from another family than the first: relatives make the same mistakes."""
     mode = os.environ.get("LLM_MODE", "recorded")
     if mode == "off":
         return None
     if mode == "recorded":
-        return Recorded(RECORDED)
+        return Recorded(RECORDED_SECOND if second else RECORDED)
     if mode == "live":
         return HttpModel(
             os.environ.get("LLM_URL", "http://127.0.0.1:11434/v1/"),
-            os.environ.get("LLM_MODEL", "qwen3:14b"),
+            os.environ.get("LLM_MODEL_2", "granite4:micro") if second else os.environ.get("LLM_MODEL", "qwen3:14b"),
             os.environ.get("LLM_KEY", "none"),
             float(os.environ.get("LLM_TIMEOUT_S", "180")),
         )
@@ -205,24 +208,38 @@ def read_with_model(model: Model, kind: str, text: str) -> tuple[dict[str, str |
 
 # ---------------------------------------------------------------- combining them
 def combine(
-    kind: str, doc: Doc, by_pattern: dict[str, str | None], by_model: dict[str, str | None]
+    kind: str,
+    doc: Doc,
+    by_pattern: dict[str, str | None],
+    by_model: dict[str, str | None],
+    by_second: dict[str, str | None] | None = None,
 ) -> dict[str, dict[str, Any]]:
-    """agreed  - both readers found the same value            -> used
+    """agreed  - two readers found the same value, with proof -> used
+    unproven- two readers agree, but that is not enough here  -> used, but a person must confirm it
     single  - only one reader found it, and it is on the page -> used, but a person must confirm it
     conflict- the readers disagree                            -> not used until a person decides
     missing - nobody found it, or it is not on the page       -> not used
     """
-    unit = page_unit(doc.text)
+    unit, known = page_unit(doc.text), known_layout(kind, by_pattern)
+    readers = [("patterns", by_pattern), ("model", by_model)]
+    if not known and (by_model or by_second):
+        # On a new layout a pattern can only match by accident, or because someone planted its label.
+        readers = [("model", by_model), ("second model", by_second or {})]
     out: dict[str, dict[str, Any]] = {}
     for name, (value_kind, _) in FIELDS[kind].items():
-        options = []
-        for reader, printed in (("patterns", by_pattern.get(name)), ("model", by_model.get(name))):
+        options: list[dict[str, Any]] = []
+        for reader, answers in readers:
+            printed = answers.get(name)
+            if value_kind == "text":
+                printed = tidy_name(printed)
+                if printed and is_issuer(kind, doc, printed):
+                    continue
             damaged = value_kind == "money" and printed and not well_formed(printed)
             where = find(doc, printed) if printed and not damaged else None
             value = parse(value_kind, printed, unit) if where else None
             if value is not None:
                 options.append({"reader": reader, "printed": printed, "value": value, **(where or {})})
-        invented = bool(by_model.get(name)) and not any(o["reader"] == "model" for o in options)
+        invented = any(a.get(name) for r, a in readers if r != "patterns") and not options
         if len(options) == 2 and same(value_kind, options[0]["value"], options[1]["value"]):
             status = "agreed"
         elif len(options) == 2:
@@ -230,7 +247,7 @@ def combine(
         else:
             status = "single" if options else "missing"
         best = options[0] if options and status != "conflict" else {}
-        out[name] = {
+        field = {
             "status": status,
             "value": best.get("value"),
             "printed": best.get("printed"),
@@ -239,4 +256,5 @@ def combine(
             "options": options,
             "invented": invented,
         }
+        out[name] = judge(kind, doc, name, field, known)
     return out

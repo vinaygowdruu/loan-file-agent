@@ -14,6 +14,7 @@ from langgraph.types import Command, interrupt
 from loan_file_agent.checks import run_checks, suggest, to_confirm
 from loan_file_agent.fields import FIELDS
 from loan_file_agent.memo import write_note
+from loan_file_agent.proof import known_layout, prove_across
 from loan_file_agent.readers import Model, classify, combine, read_with_model, read_with_patterns
 from loan_file_agent.reading import Doc, read_pdf
 from loan_file_agent.statement import facts, transactions
@@ -33,7 +34,7 @@ class State(TypedDict, total=False):
     decision: dict[str, Any] | None
 
 
-def build(store: Store, model: Model | None, saver: BaseCheckpointSaver[Any]) -> Any:
+def build(store: Store, model: Model | None, saver: BaseCheckpointSaver[Any], second: Model | None = None) -> Any:
     def timed(state: State, name: str, started: float, **more: Any) -> list[dict[str, Any]]:
         return [*state.get("steps", []), {"step": name, "ms": round((time.perf_counter() - started) * 1000), **more}]
 
@@ -72,17 +73,22 @@ def build(store: Store, model: Model | None, saver: BaseCheckpointSaver[Any]) ->
             from loan_file_agent.reading import Page
 
             doc = Doc(d["name"], [Page(**p) for p in d["_doc"]])
-            by_model: dict[str, str | None] = {}
-            if model:
+            by_pattern = read_with_patterns(kind, doc.text)
+            answers: list[dict[str, str | None]] = [{}, {}]
+            for i, reader in enumerate((model, None if known_layout(kind, by_pattern) else second)):
+                if not reader:
+                    continue
                 try:
-                    by_model, used = read_with_model(model, kind, doc.text)
+                    answers[i], used = read_with_model(reader, kind, doc.text)
                     tokens_in, tokens_out = tokens_in + used["tokens_in"], tokens_out + used["tokens_out"]
                 except Exception as exc:  # noqa: BLE001 - without the model, a person confirms more
-                    failed.append(f"{kind}: {type(exc).__name__}")
+                    failed.append(f"{kind}, {reader.name}: {type(exc).__name__}")
             docs[kind] = {k: v for k, v in d.items() if k != "_doc"}
-            docs[kind]["fields"] = combine(kind, doc, read_with_patterns(kind, doc.text), by_model)
+            docs[kind]["fields"] = combine(kind, doc, by_pattern, *answers)
+            docs[kind]["known_layout"] = known_layout(kind, by_pattern)
             if kind == "bank_statement":
                 docs[kind]["statement"] = facts(transactions(doc))
+        prove_across(docs)
         return {
             "docs": docs,
             "steps": timed(
@@ -90,6 +96,7 @@ def build(store: Store, model: Model | None, saver: BaseCheckpointSaver[Any]) ->
                 "extract",
                 started,
                 model=model.name if model else "none",
+                second_model=second.name if second else "none",
                 tokens_in=tokens_in,
                 tokens_out=tokens_out,
                 model_failed=failed,
@@ -120,7 +127,13 @@ def build(store: Store, model: Model | None, saver: BaseCheckpointSaver[Any]) ->
         docs = {k: {**d, "fields": dict(d["fields"])} for k, d in state["docs"].items()}
         for ref, value in answer["values"].items():
             kind, name = ref.split(".")
-            docs[kind]["fields"][name] = {**docs[kind]["fields"][name], "status": "confirmed", "value": value}
+            docs[kind]["fields"][name] = {
+                **docs[kind]["fields"][name],
+                "status": "confirmed",
+                "value": value,
+                "proof": "Confirmed by the officer",
+                "why": None,
+            }
         return Command(goto="check", update={"docs": docs})
 
     g = StateGraph(State)

@@ -17,6 +17,8 @@ pause
 exit /b 1
 :install
 echo Installing. The first time takes a few minutes...
+rem The OCR package says it does not support Python 3.13, but it was tested there and gives the same results.
+.venv\Scripts\python -m pip install --ignore-requires-python rapidocr-onnxruntime==1.4.4 > logs\setup-ocr.txt 2>&1
 .venv\Scripts\python -m pip install -e ".[dev]" > logs\setup.txt 2>&1
 if errorlevel 1 (
   echo Install failed. See logs\setup.txt
@@ -26,4 +28,5 @@ if errorlevel 1 (
 echo Running tests...
 .venv\Scripts\python -m pytest > logs\tests.txt 2>&1
 type logs\tests.txt
+echo done > logs\setup-done.txt
 pause

@@ -1,0 +1,105 @@
+{
+ "LF-200/application": {
+  "answer": {
+   "business_name": "Bluebell Printers Pvt Ltd",
+   "pan": "TEYPT5587H",
+   "gstin": "29TEYPT5587H1Z1",
+   "application_date": "17-12-2026",
+   "loan_amount": "Rs. 49.5 lakh",
+   "tenure_months": "36",
+   "declared_emi": "49,900",
+   "years_in_business": "18"
+  },
+  "s": 99.2
+ },
+ "LF-200/bank_statement": {
+  "answer": {
+   "business_name": "Bluebell Printers Pvt Ltd",
+   "period_from": "01/06/2026",
+   "period_to": "30/11/2026"
+  },
+  "s": 71.6
+ },
+ "LF-200/gst_summary": {
+  "answer": {
+   "_error": "HTTPStatusError(\"Server error '500 Internal Server Error' for url 'http://127.0.0.1:11434/api/chat'\\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500\")"
+  },
+  "s": 0.5
+ },
+ "LF-200/financials": {
+  "answer": {
+   "business_name": "Bluebell Printers Pvt Ltd",
+   "sales": "332.27",
+   "net_profit": "34.27",
+   "depreciation": "6.80",
+   "interest": "6.18"
+  },
+  "s": 78.4
+ },
+ "LF-201/application": {
+  "answer": {
+   "business_name": "Lotus Packaging Pvt Ltd",
+   "pan": "KHZCD6398C",
+   "gstin": "29KHZCD6398C1Z9",
+   "application_date": "08 December 2026",
+   "loan_amount": "53,00,000/-",
+   "tenure_months": "36",
+   "declared_emi": "54,400/-",
+   "years_in_business": "4"
+  },
+  "s": 87.1
+ },
+ "LF-203/application": {
+  "answer": {
+   "business_name": "Vistara Hardware LLP",
+   "pan": "MHLPP9189A",
+   "gstin": "29MHLPP9189A1Z3",
+   "application_date": "15 December 2026",
+   "loan_amount": "39,50,000/-",
+   "tenure_months": "36",
+   "declared_emi": "24,400/-",
+   "years_in_business": "20"
+  },
+  "s": 83.0
+ },
+ "LF-208/gst_summary": {
+  "answer": {
+   "business_name": "Malnad Furniture Pvt Ltd",
+   "gstin": "29ESCFE5120M1Z9",
+   "turnover": "1,52,51,854"
+  },
+  "s": 73.8
+ },
+ "LF-210/gst_summary": {
+  "answer": {
+   "business_name": "Kaveri Agro Foods Pvt Ltd",
+   "gstin": "29WUYPT6862F1Z4",
+   "turnover": "98,32,350"
+  },
+  "s": 75.5
+ },
+ "LF-212/gst_summary": {
+  "answer": {
+   "business_name": "Vistara Plastics LLP",
+   "gstin": "29CXTFS3725A1Z2",
+   "turnover": "4,00,28,550"
+  },
+  "s": 78.1
+ },
+ "LF-213/gst_summary": {
+  "answer": {
+   "business_name": "Chamundi Agro Foods Pvt Ltd",
+   "gstin": "29RRZPS4020A1Z3",
+   "turnover": "2,79,74,600/-"
+  },
+  "s": 78.6
+ },
+ "LF-215/bank_statement": {
+  "answer": {
+   "business_name": "M/s Nandini Engineering Works LLP",
+   "period_from": "01/06/2026",
+   "period_to": "30/11/2026"
+  },
+  "s": 71.6
+ }
+}

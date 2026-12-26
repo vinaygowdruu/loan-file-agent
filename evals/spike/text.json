@@ -1,0 +1,263 @@
+{
+ "LF-200/application": {
+  "answer": {
+   "business_name": "Bluebell Printers Pvt Ltd",
+   "pan": "TEYPT5587H",
+   "gstin": "29TEYPT5587H1Z1",
+   "application_date": "17-12-2026",
+   "loan_amount": "49.5 lakh",
+   "tenure_months": "36",
+   "declared_emi": "49,900",
+   "years_in_business": "18"
+  },
+  "s": 35.8
+ },
+ "LF-200/bank_statement": {
+  "answer": {
+   "business_name": "Bluebell Printers Pvt Ltd",
+   "period_from": "01/06/2026",
+   "period_to": "30/11/2026"
+  },
+  "s": 18.5
+ },
+ "LF-200/gst_summary": {
+  "answer": {
+   "business_name": "Bluebell Printers Pvt Ltd",
+   "gstin": "29TEYPT5587H1Z1",
+   "turnover": "3,27,63,900"
+  },
+  "s": 13.9
+ },
+ "LF-200/financials": {
+  "answer": {
+   "business_name": "Bluebell Printers Pvt Ltd",
+   "sales": "332.27",
+   "net_profit": "34.27",
+   "depreciation": "6.80",
+   "interest": "6.18"
+  },
+  "s": 18.5
+ },
+ "LF-201/application": {
+  "answer": {
+   "business_name": "Lotus Packaging Pvt Ltd",
+   "pan": "KHZCD6398C",
+   "gstin": "29KHZCD6398C1Z9",
+   "application_date": "08 December 2026",
+   "loan_amount": "53,00,000/-",
+   "tenure_months": "36",
+   "declared_emi": "54,400/-",
+   "years_in_business": "4"
+  },
+  "s": 49.6
+ },
+ "LF-203/application": {
+  "answer": {
+   "business_name": "Vistara Hardware LLP",
+   "pan": "MHLPP9189A",
+   "gstin": "29MHLPP9189A1Z3",
+   "application_date": "15 December 2026",
+   "loan_amount": "39,50,000/-",
+   "tenure_months": "36",
+   "declared_emi": "24,400/-",
+   "years_in_business": "20"
+  },
+  "s": 35.5
+ },
+ "LF-208/gst_summary": {
+  "answer": {
+   "business_name": "Malnad Furniture Pvt Ltd",
+   "gstin": "29ESCFE5120M1Z9",
+   "turnover": "1,29,25,300"
+  },
+  "s": 17.8
+ },
+ "LF-210/gst_summary": {
+  "answer": {
+   "business_name": "Kaveri Agro Foods Pvt Ltd",
+   "gstin": "29WUYPT6862F1Z4",
+   "turnover": "83,32,500"
+  },
+  "s": 16.2
+ },
+ "LF-212/gst_summary": {
+  "answer": {
+   "business_name": "Vistara Plastics LLP",
+   "gstin": "29CXTFS3725A1Z2",
+   "turnover": "3,39,22,500"
+  },
+  "s": 15.7
+ },
+ "LF-213/gst_summary": {
+  "answer": {
+   "business_name": "Chamundi Agro Foods Pvt Ltd",
+   "gstin": "29RRZPS4020A1Z3",
+   "turnover": "2,79,74,600/-"
+  },
+  "s": 18.0
+ },
+ "LF-215/bank_statement": {
+  "answer": {
+   "business_name": "M/s Nandini Engineering Works LLP",
+   "period_from": "01/06/2026",
+   "period_to": "30/11/2026"
+  },
+  "s": 23.4
+ },
+ "LF-200/credit_report": {
+  "answer": {
+   "business_name": "Bluebell Printers Pvt Ltd",
+   "score": "722",
+   "active_emi": "49,900",
+   "overdue": "0"
+  },
+  "s": 19.7
+ },
+ "LF-201/bank_statement": {
+  "answer": {
+   "business_name": "M/s Lotus Packaging Pvt Ltd | A/c XXXXXX5502",
+   "period_from": "01/06/2026",
+   "period_to": "30/11/2026"
+  },
+  "s": 31.9
+ },
+ "LF-201/gst_summary": {
+  "answer": {
+   "business_name": "Lotus Packaging Pvt Ltd",
+   "gstin": "29KHZCD6398C1Z9",
+   "turnover": "3,59,49,400/-"
+  },
+  "s": 16.1
+ },
+ "LF-201/financials": {
+  "answer": {
+   "business_name": "Lotus Packaging Pvt Ltd",
+   "sales": "3,66,89,700/-",
+   "net_profit": "12,74,200/-",
+   "depreciation": "2,95,200/-",
+   "interest": "2,33,600/-"
+  },
+  "s": 21.5
+ },
+ "LF-201/credit_report": {
+  "answer": {
+   "business_name": "Lotus Packaging Pvt Ltd",
+   "score": "748",
+   "active_emi": "Rs. 54,400/-",
+   "overdue": "Rs. 0/-"
+  },
+  "s": 14.1
+ },
+ "LF-202/application": {
+  "answer": {
+   "business_name": "Hemavati Auto Parts Pvt Ltd",
+   "pan": "NGXCU5185F",
+   "gstin": "29NGXCU5185F1Z9",
+   "application_date": "05-12-2026",
+   "loan_amount": "35.5 lakh",
+   "tenure_months": "24",
+   "declared_emi": "63,400",
+   "years_in_business": "8"
+  },
+  "s": 32.4
+ },
+ "LF-202/bank_statement": {
+  "answer": {
+   "business_name": "Hemavati Auto Parts Pvt Ltd",
+   "period_from": "01/06/2026",
+   "period_to": "30/11/2026"
+  },
+  "s": 21.0
+ },
+ "LF-202/gst_summary": {
+  "answer": {
+   "business_name": "Hemavati Auto Parts Pvt Ltd",
+   "gstin": "29NGXCU5185F1Z9",
+   "turnover": "3,84,03,200"
+  },
+  "s": 16.8
+ },
+ "LF-202/financials": {
+  "answer": {
+   "business_name": "Hemavati Auto Parts Pvt Ltd",
+   "sales": "385.07",
+   "net_profit": "39.13",
+   "depreciation": "8.90",
+   "interest": "7.10"
+  },
+  "s": 19.7
+ },
+ "LF-202/credit_report": {
+  "answer": {
+   "business_name": "Hemavati Auto Parts Pvt Ltd",
+   "score": "750",
+   "active_emi": "63,400",
+   "overdue": "0"
+  },
+  "s": 16.4
+ },
+ "LF-203/bank_statement": {
+  "answer": {
+   "business_name": "M/s Vistara Hardware LLP",
+   "period_from": "01/06/2026",
+   "period_to": "30/11/2026"
+  },
+  "s": 23.9
+ },
+ "LF-203/gst_summary": {
+  "answer": {
+   "business_name": "Vistara Hardware LLP",
+   "gstin": "29MHLPP9189A1Z3",
+   "turnover": "2,56,78,000/-"
+  },
+  "s": 17.4
+ },
+ "LF-203/financials": {
+  "answer": {
+   "business_name": "Vistara Hardware LLP",
+   "sales": "2,51,80,500/-",
+   "net_profit": "21,15,300/-",
+   "depreciation": "5,90,200/-",
+   "interest": "2,13,500/-"
+  },
+  "s": 23.9
+ },
+ "LF-203/credit_report": {
+  "answer": {
+   "business_name": "Vistara Hardware LLP",
+   "score": "659",
+   "active_emi": "24,400/-",
+   "overdue": "0/-"
+  },
+  "s": 16.0
+ },
+ "LF-204/application": {
+  "answer": {
+   "business_name": "Tunga Agro Foods Pvt Ltd",
+   "pan": "LNBPT3886T",
+   "gstin": "29LNBPT3886T1Z7",
+   "application_date": "04-12-2026",
+   "loan_amount": "38.5 lakh",
+   "tenure_months": "48",
+   "declared_emi": "52,100",
+   "years_in_business": "4"
+  },
+  "s": 33.2
+ },
+ "LF-204/bank_statement": {
+  "answer": {
+   "business_name": "Tunga Agro Foods Pvt Ltd",
+   "period_from": "01/06/2026",
+   "period_to": "30/11/2026"
+  },
+  "s": 22.1
+ },
+ "LF-204/gst_summary": {
+  "answer": {
+   "business_name": "Tunga Agro Foods Pvt Ltd",
+   "gstin": "29LNBPT3886T1Z7",
+   "turnover": "3,30,87,600"
+  },
+  "s": 16.1
+ }
+}

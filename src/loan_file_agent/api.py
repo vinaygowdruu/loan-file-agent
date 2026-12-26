@@ -33,12 +33,12 @@ class Decision(BaseModel):
     reason: str = Field(min_length=10, max_length=1000)
 
 
-def create_app(folder: Path, model: Model | None, keys: dict[str, str]) -> FastAPI:
+def create_app(folder: Path, model: Model | None, keys: dict[str, str], second: Model | None = None) -> FastAPI:
     """keys: officer key -> officer name."""
-    app = FastAPI(title="Loan file agent", version="0.1.0")
+    app = FastAPI(title="Loan file agent", version="2.0.0a1")
     store = Store(folder)
     saver = SqliteSaver(sqlite3.connect(folder / "workflow.db", check_same_thread=False))
-    graph = build(store, model, saver)
+    graph = build(store, model, saver, second)
 
     def officer(x_api_key: Annotated[str, Header()] = "") -> str:
         if x_api_key not in keys:
@@ -71,6 +71,7 @@ def create_app(folder: Path, model: Model | None, keys: dict[str, str]) -> FastA
                 "to_confirm": s["confirm"],
                 "policy": POLICY["version"],
                 "model": model.name if model else "none",
+                "second_model": second.name if second else "none",
             },
         )
         return file_id
@@ -83,7 +84,12 @@ def create_app(folder: Path, model: Model | None, keys: dict[str, str]) -> FastA
 
     @app.get("/health")
     def health() -> dict[str, Any]:
-        return {"ok": True, "audit_intact": store.audit_ok(), "model": model.name if model else "none"}
+        return {
+            "ok": True,
+            "audit_intact": store.audit_ok(),
+            "model": model.name if model else "none",
+            "second_model": second.name if second else "none",
+        }
 
     @app.get("/files")
     def files(who: Who) -> list[dict[str, Any]]:
@@ -192,4 +198,4 @@ def production_app() -> FastAPI:
     keys = json.loads(os.environ.get("OFFICER_KEYS", "{}"))
     if not keys:
         raise RuntimeError('Set OFFICER_KEYS, for example {"demo-key":"vinay"}')
-    return create_app(Path(os.environ.get("DATA_DIR", "data")), model_from_env(), keys)
+    return create_app(Path(os.environ.get("DATA_DIR", "data")), model_from_env(), keys, model_from_env(second=True))

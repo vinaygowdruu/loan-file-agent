@@ -2,10 +2,11 @@
 
 import argparse
 import os
+import tempfile
 from pathlib import Path
 
 from loan_file_agent.api import create_app
-from loan_file_agent.readers import RECORDED, Model, Recorded, model_from_env
+from loan_file_agent.readers import RECORDED, RECORDED_SECOND, Model, Recorded, model_from_env
 from loan_file_agent.synth import make_files
 
 # (number, scenario, layout, scanned documents, label)
@@ -19,8 +20,8 @@ DEMO = [
 ]
 
 
-def load(folder: Path, model: Model | None) -> int:
-    app = create_app(folder, model, {})
+def load(folder: Path, model: Model | None, second: Model | None = None) -> int:
+    app = create_app(folder, model, {}, second)
     if app.state.store.files():
         return 0
     for number, scenario, layout, scanned, label in DEMO:
@@ -32,12 +33,20 @@ def load(folder: Path, model: Model | None) -> int:
 def main() -> None:
     p = argparse.ArgumentParser()
     p.add_argument("--record", action="store_true", help="ask the live model and save its answers for the demo")
+    p.add_argument("--record-second", action="store_true", help="save only the second model's missing demo answers")
     a = p.parse_args()
-    model = model_from_env()
+    model, second = model_from_env(), model_from_env(second=True)
     if a.record:
         os.environ["LLM_MODE"] = "live"
         model = Recorded(RECORDED, model_from_env())
-    n = load(Path(os.environ.get("DATA_DIR", "data")), model)
+        second = Recorded(RECORDED_SECOND, model_from_env(second=True))
+    if a.record_second:
+        os.environ["LLM_MODE"] = "live"
+        second = Recorded(RECORDED_SECOND, model_from_env(second=True))
+        with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as folder:
+            print(f"Saved the second model's answers for {load(Path(folder), model, second)} demo files.")
+        return
+    n = load(Path(os.environ.get("DATA_DIR", "data")), model, second)
     print(f"Loaded {n} demo files." if n else "Demo files are already there.")
 
 

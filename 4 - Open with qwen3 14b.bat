@@ -18,5 +18,7 @@ set LLM_MODE=live
 set LLM_MODEL=qwen3:14b
 ollama show qwen3:14b >nul 2>&1
 if errorlevel 1 ollama pull qwen3:14b
+ollama show granite4:micro >nul 2>&1
+if errorlevel 1 ollama pull granite4:micro
 echo New uploads will now be read by qwen3:14b on this PC.
 call "2 - Open the demo.bat"
