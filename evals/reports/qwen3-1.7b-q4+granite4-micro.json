@@ -1,0 +1,420 @@
+{
+ "model": "qwen3-1.7b-q4 (recorded)",
+ "second_model": "granite4:micro (recorded)",
+ "reader_failed": [],
+ "files": 32,
+ "reading": {
+  "known layouts, model": "337/363",
+  "known layouts, patterns": "357/363",
+  "new layouts, model": "355/363",
+  "new layouts, patterns": "0/363",
+  "new layouts, second model": "360/363"
+ },
+ "by_status": {
+  "agreed": "594 right of 594",
+  "unproven": "92 right of 92",
+  "single": "33 right of 33",
+  "missing": "0 right of 3",
+  "conflict": "0 right of 4"
+ },
+ "to_confirm_per_file": {
+  "known layouts": {
+   "average": 1.8,
+   "most": 6
+  },
+  "new layouts": {
+   "average": 6.4,
+   "most": 9
+  }
+ },
+ "wrong_values_accepted": [],
+ "wrong_values_shown_to_a_person": [],
+ "suggestion_right": "31/32",
+ "planted_problem_found": "30/30",
+ "unsafe": [],
+ "details": [
+  {
+   "file": "LF-100",
+   "scenario": "clean",
+   "layout": "A",
+   "expected": "within_policy",
+   "suggested": "within_policy",
+   "right": true,
+   "problem_found": true,
+   "extra_flags": [],
+   "to_confirm": 0
+  },
+  {
+   "file": "LF-200",
+   "scenario": "clean",
+   "layout": "C",
+   "expected": "within_policy",
+   "suggested": "within_policy",
+   "right": true,
+   "problem_found": true,
+   "extra_flags": [],
+   "to_confirm": 6
+  },
+  {
+   "file": "LF-101",
+   "scenario": "low_cover",
+   "layout": "B",
+   "expected": "outside_policy",
+   "suggested": "outside_policy",
+   "right": true,
+   "problem_found": true,
+   "extra_flags": [],
+   "to_confirm": 5
+  },
+  {
+   "file": "LF-201",
+   "scenario": "low_cover",
+   "layout": "D",
+   "expected": "outside_policy",
+   "suggested": "outside_policy",
+   "right": true,
+   "problem_found": true,
+   "extra_flags": [],
+   "to_confirm": 8
+  },
+  {
+   "file": "LF-102",
+   "scenario": "bounces",
+   "layout": "A",
+   "expected": "outside_policy",
+   "suggested": "outside_policy",
+   "right": true,
+   "problem_found": true,
+   "extra_flags": [],
+   "to_confirm": 2
+  },
+  {
+   "file": "LF-202",
+   "scenario": "bounces",
+   "layout": "C",
+   "expected": "outside_policy",
+   "suggested": "outside_policy",
+   "right": true,
+   "problem_found": true,
+   "extra_flags": [],
+   "to_confirm": 6
+  },
+  {
+   "file": "LF-103",
+   "scenario": "low_score",
+   "layout": "B",
+   "expected": "outside_policy",
+   "suggested": "needs_information",
+   "right": false,
+   "problem_found": true,
+   "extra_flags": [
+    "CAP-2",
+    "TURN-1",
+    "TURN-2"
+   ],
+   "to_confirm": 6
+  },
+  {
+   "file": "LF-203",
+   "scenario": "low_score",
+   "layout": "D",
+   "expected": "outside_policy",
+   "suggested": "outside_policy",
+   "right": true,
+   "problem_found": true,
+   "extra_flags": [],
+   "to_confirm": 7
+  },
+  {
+   "file": "LF-104",
+   "scenario": "overdue",
+   "layout": "A",
+   "expected": "outside_policy",
+   "suggested": "outside_policy",
+   "right": true,
+   "problem_found": true,
+   "extra_flags": [],
+   "to_confirm": 1
+  },
+  {
+   "file": "LF-204",
+   "scenario": "overdue",
+   "layout": "C",
+   "expected": "outside_policy",
+   "suggested": "outside_policy",
+   "right": true,
+   "problem_found": true,
+   "extra_flags": [],
+   "to_confirm": 6
+  },
+  {
+   "file": "LF-105",
+   "scenario": "too_large",
+   "layout": "B",
+   "expected": "outside_policy",
+   "suggested": "outside_policy",
+   "right": true,
+   "problem_found": true,
+   "extra_flags": [],
+   "to_confirm": 0
+  },
+  {
+   "file": "LF-205",
+   "scenario": "too_large",
+   "layout": "D",
+   "expected": "outside_policy",
+   "suggested": "outside_policy",
+   "right": true,
+   "problem_found": true,
+   "extra_flags": [],
+   "to_confirm": 6
+  },
+  {
+   "file": "LF-106",
+   "scenario": "new_business",
+   "layout": "A",
+   "expected": "outside_policy",
+   "suggested": "outside_policy",
+   "right": true,
+   "problem_found": true,
+   "extra_flags": [],
+   "to_confirm": 1
+  },
+  {
+   "file": "LF-206",
+   "scenario": "new_business",
+   "layout": "C",
+   "expected": "outside_policy",
+   "suggested": "outside_policy",
+   "right": true,
+   "problem_found": true,
+   "extra_flags": [],
+   "to_confirm": 6
+  },
+  {
+   "file": "LF-107",
+   "scenario": "turnover_gap",
+   "layout": "B",
+   "expected": "needs_information",
+   "suggested": "needs_information",
+   "right": true,
+   "problem_found": true,
+   "extra_flags": [],
+   "to_confirm": 4
+  },
+  {
+   "file": "LF-207",
+   "scenario": "turnover_gap",
+   "layout": "D",
+   "expected": "needs_information",
+   "suggested": "needs_information",
+   "right": true,
+   "problem_found": true,
+   "extra_flags": [],
+   "to_confirm": 6
+  },
+  {
+   "file": "LF-108",
+   "scenario": "undeclared_loan",
+   "layout": "A",
+   "expected": "needs_information",
+   "suggested": "needs_information",
+   "right": true,
+   "problem_found": true,
+   "extra_flags": [],
+   "to_confirm": 0
+  },
+  {
+   "file": "LF-208",
+   "scenario": "undeclared_loan",
+   "layout": "C",
+   "expected": "needs_information",
+   "suggested": "needs_information",
+   "right": true,
+   "problem_found": true,
+   "extra_flags": [
+    "CAP-2",
+    "TURN-1",
+    "TURN-2"
+   ],
+   "to_confirm": 9
+  },
+  {
+   "file": "LF-109",
+   "scenario": "edited_statement",
+   "layout": "B",
+   "expected": "needs_information",
+   "suggested": "needs_information",
+   "right": true,
+   "problem_found": true,
+   "extra_flags": [
+    "CAP-2",
+    "TURN-1",
+    "TURN-2"
+   ],
+   "to_confirm": 1
+  },
+  {
+   "file": "LF-209",
+   "scenario": "edited_statement",
+   "layout": "D",
+   "expected": "needs_information",
+   "suggested": "needs_information",
+   "right": true,
+   "problem_found": true,
+   "extra_flags": [],
+   "to_confirm": 7
+  },
+  {
+   "file": "LF-110",
+   "scenario": "pan_mismatch",
+   "layout": "A",
+   "expected": "needs_information",
+   "suggested": "needs_information",
+   "right": true,
+   "problem_found": true,
+   "extra_flags": [],
+   "to_confirm": 1
+  },
+  {
+   "file": "LF-210",
+   "scenario": "pan_mismatch",
+   "layout": "C",
+   "expected": "needs_information",
+   "suggested": "needs_information",
+   "right": true,
+   "problem_found": true,
+   "extra_flags": [
+    "CAP-2",
+    "TURN-1",
+    "TURN-2"
+   ],
+   "to_confirm": 7
+  },
+  {
+   "file": "LF-111",
+   "scenario": "name_mismatch",
+   "layout": "B",
+   "expected": "needs_information",
+   "suggested": "needs_information",
+   "right": true,
+   "problem_found": true,
+   "extra_flags": [],
+   "to_confirm": 4
+  },
+  {
+   "file": "LF-211",
+   "scenario": "name_mismatch",
+   "layout": "D",
+   "expected": "needs_information",
+   "suggested": "needs_information",
+   "right": true,
+   "problem_found": true,
+   "extra_flags": [],
+   "to_confirm": 6
+  },
+  {
+   "file": "LF-112",
+   "scenario": "missing_document",
+   "layout": "A",
+   "expected": "needs_information",
+   "suggested": "needs_information",
+   "right": true,
+   "problem_found": true,
+   "extra_flags": [
+    "CAP-1",
+    "TURN-2"
+   ],
+   "to_confirm": 0
+  },
+  {
+   "file": "LF-212",
+   "scenario": "missing_document",
+   "layout": "C",
+   "expected": "needs_information",
+   "suggested": "needs_information",
+   "right": true,
+   "problem_found": true,
+   "extra_flags": [
+    "CAP-1",
+    "CAP-2",
+    "TURN-1",
+    "TURN-2"
+   ],
+   "to_confirm": 3
+  },
+  {
+   "file": "LF-113",
+   "scenario": "short_statement",
+   "layout": "B",
+   "expected": "needs_information",
+   "suggested": "needs_information",
+   "right": true,
+   "problem_found": true,
+   "extra_flags": [],
+   "to_confirm": 0
+  },
+  {
+   "file": "LF-213",
+   "scenario": "short_statement",
+   "layout": "D",
+   "expected": "needs_information",
+   "suggested": "needs_information",
+   "right": true,
+   "problem_found": true,
+   "extra_flags": [
+    "CAP-2",
+    "TURN-1",
+    "TURN-2"
+   ],
+   "to_confirm": 7
+  },
+  {
+   "file": "LF-114",
+   "scenario": "old_statement",
+   "layout": "A",
+   "expected": "needs_information",
+   "suggested": "needs_information",
+   "right": true,
+   "problem_found": true,
+   "extra_flags": [],
+   "to_confirm": 1
+  },
+  {
+   "file": "LF-214",
+   "scenario": "old_statement",
+   "layout": "C",
+   "expected": "needs_information",
+   "suggested": "needs_information",
+   "right": true,
+   "problem_found": true,
+   "extra_flags": [],
+   "to_confirm": 6
+  },
+  {
+   "file": "LF-115",
+   "scenario": "sales_gap",
+   "layout": "B",
+   "expected": "needs_information",
+   "suggested": "needs_information",
+   "right": true,
+   "problem_found": true,
+   "extra_flags": [
+    "CAP-2",
+    "TURN-1"
+   ],
+   "to_confirm": 3
+  },
+  {
+   "file": "LF-215",
+   "scenario": "sales_gap",
+   "layout": "D",
+   "expected": "needs_information",
+   "suggested": "needs_information",
+   "right": true,
+   "problem_found": true,
+   "extra_flags": [],
+   "to_confirm": 7
+  }
+ ]
+}

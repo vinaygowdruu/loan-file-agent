@@ -1,0 +1,65 @@
+{
+"answers": {
+"16d73691d1c10c252ed4eea6": [
+"{\n  \"business_name\": \"Hemavati Plastics LLP\",\n  \"pan\": \"GGJCF7331L\",\n  \"gstin\": \"29GGJCF7331L1Z1\",\n  \"application_date\": \"07-12-2026\",\n  \"loan_amount\": \"20 lakh\",\n  \"tenure_months\": \"24\",\n  \"declared_emi\": \"38,500\",\n  \"years_in_business\": \"12\"\n}",
+324,
+100,
+26.92
+],
+"222781fbc39cd56e14f8c329": [
+"{\n  \"business_name\": \"M/s Lotus Auto Parts Enterprises\",\n  \"period_from\": \"01/06/2026\",\n  \"period_to\": \"30/11/2026\"\n}",
+495,
+42,
+18.63
+],
+"337854da81ee9db50b71b766": [
+"{\n  \"business_name\": \"Lotus Auto Parts Enterprises\",\n  \"score\": \"754\",\n  \"active_emi\": \"40,800/-\",\n  \"overdue\": \"0/-\"\n}",
+225,
+43,
+12.03
+],
+"3799d5ad76000b602cd2d160": [
+"{\n  \"business_name\": \"Hemavati Plastics LLP\",\n  \"score\": \"767\",\n  \"active_emi\": \"38,500\",\n  \"overdue\": \"0\"\n}",
+213,
+44,
+12.08
+],
+"6685348b319cb935f31013f3": [
+"{\n  \"business_name\": \"Hemavati Plastics LLP\",\n  \"gstin\": \"29GGJCF7331L1Z1\",\n  \"turnover\": \"2,17,67,000\"\n}",
+247,
+48,
+13.49
+],
+"7052be9858c1bea51080f7a2": [
+"{\n  \"business_name\": \"Lotus Auto Parts Enterprises\",\n  \"gstin\": \"29YWDCS1749H1Z9\",\n  \"turnover\": \"2,76,16,900/-\"\n}",
+273,
+47,
+13.54
+],
+"87cd457fa01480045607bf8b": [
+"{\n  \"business_name\": \"Hemavati Plastics LLP\",\n  \"period_from\": \"01/06/2026\",\n  \"period_to\": \"30/11/2026\"\n}",
+468,
+43,
+18.45
+],
+"9113191b2b8bfd1219ca61ba": [
+"{\n  \"business_name\": \"Lotus Auto Parts Enterprises\",\n  \"sales\": \"2,80,26,500/-\",\n  \"net_profit\": \"20,16,800/-\",\n  \"depreciation\": \"6,56,400/-\",\n  \"interest\": \"3,28,600/-\"\n}",
+268,
+68,
+18.61
+],
+"d27071b6d9c6b6445ddb2e88": [
+"{\n  \"business_name\": \"Lotus Auto Parts Enterprises\",\n  \"pan\": \"YWDCS1749H\",\n  \"gstin\": \"29YWDCS1749H1Z9\",\n  \"application_date\": \"14 December 2026\",\n  \"loan_amount\": \"22,50,000/-\",\n  \"tenure_months\": \"24\",\n  \"declared_emi\": \"0/-\",\n  \"years_in_business\": \"8\"\n}",
+325,
+99,
+26.1
+],
+"ee6bbf5c1eb8e0371c8b617b": [
+"{\n  \"business_name\": \"Hemavati Plastics LLP\",\n  \"sales\": \"223.29\",\n  \"net_profit\": \"17.64\",\n  \"depreciation\": \"2.67\",\n  \"interest\": \"3.75\"\n}",
+275,
+56,
+16.39
+]
+},
+"model": "granite4:micro"
+}

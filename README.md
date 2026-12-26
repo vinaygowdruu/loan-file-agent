@@ -21,6 +21,25 @@ To read new files, start Ollama and use `4 - Open with qwen3 14b.bat`. Make a ne
 
 With Docker: `docker build -t loan-file-agent .`, then `docker run -p 127.0.0.1:8020:8020 -e OFFICER_KEYS='{"demo-key":"vinay"}' loan-file-agent`.
 
+## Version 2, in progress
+
+Goal: a person should confirm fewer values, without one wrong value being accepted. Finished so far: a second model from another family (Granite 4 Micro) and proof rules. See the [requirements](docs/v2-requirements.md) and the [design](docs/v2-design.md).
+
+Same 32 practice files, small models only:
+
+| | Version 1 | Version 2 so far |
+|---|---|---|
+| Values to confirm per file, new layouts | 22.7 | **6.4** (most: 9) |
+| Values to confirm per file, known layouts | 1.8 | 1.8 |
+| Wrong values accepted without a person | 0 of 334 | **0 of 594** |
+| Right overall suggestion | 28 of 32 | **31 of 32** |
+| Attacks that fooled the checks | 1 of 18 | **0 of 18** |
+| New test: one false line per sensitive value | not tested | 0 of 34 accepted, though 9 fooled every reader |
+
+**These are practice results.** The rules were built on these files, so they are flattering. The real result will come from new documents that nobody has tuned to.
+
+The rest of this page describes version 1.
+
 ## The main idea
 
 **The model only reads. It never judges.** The papers come from the person who wants the money, so the model could be fooled by them.

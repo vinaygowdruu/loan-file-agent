@@ -1,6 +1,6 @@
 # Loan file agent, version 2: design and plan
 
-Stages 2 and 3 of 7. Draft 0.1, 26 December 2026. Based on requirements 1.0. No product code has been changed.
+Stages 2 and 3 of 7. Version 1.0, 26 December 2026. Based on requirements 1.0.
 
 ## 1. The main idea
 
@@ -46,6 +46,8 @@ Four files is a small sample, and 7.8 is close to the limit of 8. The real answe
 
 **Finding 4: a version 1 bug.** The README says Python 3.13 works. It does not, because the OCR package does not support it. We fix this first.
 
+*Update after task 0: the OCR package does work on 3.13 and gives the same results. Only its label says otherwise, so the setup file now installs it anyway.*
+
 ## 3. How a document moves through the system
 
 ```
@@ -82,7 +84,7 @@ Checks in code, then the credit officer decides
 - **Active EMI** may be accepted on a new layout if the credit report, the application and the bank statement all show the same amount.
 - **A wrong sum is never repaired.** The value goes to a person.
 - **A model's own confidence is stored nowhere and used nowhere.**
-- **More than one candidate:** if a page shows two different amounts for one sensitive value, the person sees both.
+- **More than one candidate:** if a page shows two different amounts for one sensitive value, neither is used and the person sees both. This also applies to known layouts. It looks for words such as "overdue" or "profit", so an unusual wording can be missed. On a new layout the person is asked anyway.
 
 This makes requirement F7 stricter. F7 listed "another reader" as enough proof. Finding 2 shows that it is not, for sensitive values.
 
@@ -154,7 +156,7 @@ One task at a time. The test is written first, and all earlier tests must still 
 | 7 | Compare the four ways on the GPU | F10 | One table with quality, time and cost |
 | 8 | Final run, README, demo | Q1 to Q6 | The demo runs from start to end |
 
-## 11. Decisions
+## 11. Decisions (26 December 2026)
 
 | ID | Question | Suggestion |
 |---|---|---|

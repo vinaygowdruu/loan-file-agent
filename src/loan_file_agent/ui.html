@@ -41,7 +41,7 @@ h1{font-size:22px;margin:0;line-height:1.2}h2{font-size:15px;margin:0 0 8px}p{ma
 .figs span{display:block;font-size:13px;color:var(--soft)}.figs b{font-size:17px;font-weight:600}
 section{margin-bottom:26px}section>p+p{margin-top:8px}
 .check{display:grid;grid-template-columns:62px 1fr;gap:10px;width:100%;text-align:left;border:0;border-top:1px solid var(--line);border-radius:0;padding:9px 4px}
-.check:hover{background:var(--bg)}.check small{display:block;font-size:14px;color:var(--soft)}
+.check.proven{grid-template-columns:1fr}.check:hover{background:var(--bg)}.check small{display:block;font-size:14px;color:var(--soft)}
 details summary{cursor:pointer;padding:9px 4px;border-top:1px solid var(--line);color:var(--act);font-weight:600}
 .val{display:grid;grid-template-columns:150px 1fr auto;gap:10px;align-items:center;padding:5px 0}
 .val label{font-size:14px}.val button{padding:5px 9px;font-size:13px}.val small{grid-column:2/4;color:var(--bad)}
@@ -88,10 +88,10 @@ function confirmBox(){if(!cur.confirm.length||cur.decision)return null;const by=
  return el("section",{},el("h2",{},`${cur.confirm.length} ${cur.confirm.length>1?"values":"value"} to confirm`),el("p",{class:"muted"},"Two readers did not prove these. Compare each with the document, and look for lines that were added."),el("br"),
  ...Object.entries(by).map(([d,ns])=>{const err=el("p",{class:"err",role:"alert"}),ins={};
   const rows=ns.map(n=>{const f=cur.docs[d].fields[n],k=cur.kinds[d][n].kind,i=ins[n]=el("input",{id:d+n,value:f.value==null?"":k==="money"?rs(f.value):f.value});
-   const why=f.why;
+   const why=f.status==="unproven"?null:f.why;
    return el("div",{class:"val"},el("label",{htmlFor:d+n},nice(n)),i,el("button",{type:"button",onclick:()=>show(d,f.options.length?f.options.map(o=>({doc:d,page:o.page,box:o.box})):[])},"Show"),why?el("small",{},why):null)});
   return el("form",{class:"group",onsubmit:async e=>{e.preventDefault();try{const values={};for(const n of ns)if(ins[n].value.trim())values[d+"."+n]=ins[n].value;await send(`/files/${cur.id}/values`,{values});const y=$("#case").scrollTop;cur=await(await api("/files/"+cur.id)).json();draw();$("#case").scrollTop=y;list()}catch(x){err.textContent=x.message}}},
-   el("div",{class:"row"},el("b",{},DOC[d]),el("button",{class:"main"},"These are correct")),...rows,err)}))}
+   el("div",{class:"row"},el("b",{},DOC[d]),el("button",{class:"main"},"These are correct")),...[...new Set(ns.map(n=>cur.docs[d].fields[n]).filter(f=>f.status==="unproven").map(f=>f.why))].map(t=>el("p",{class:"muted"},t+".")),...rows,err)}))}
 function provenBox(){const rows=Object.entries(cur.docs).flatMap(([d,x])=>Object.entries(x.fields).filter(([,f])=>f.proof).map(([n,f])=>({d,n,f})));if(!rows.length)return null;
  return el("details",{},el("summary",{},`${rows.length} ${rows.length>1?"values":"value"} accepted, with proof`),...rows.map(({d,n,f})=>el("button",{class:"check proven",onclick:()=>show(d,f.box?[{doc:d,page:f.page,box:f.box}]:[])},el("span",{},el("b",{},`${nice(n)}: ${cur.kinds[d][n].kind==="money"?rs(f.value):f.value}`),el("small",{},`${DOC[d]}. ${f.proof}`)))))}
 function decisionBox(){if(cur.decision){const d=cur.decision;return el("section",{},el("h2",{},"Decision"),el("p",{},el("b",{},OUT[d.outcome])," by "+d.by+". "+d.reason),d.against_suggestion?el("p",{class:"muted"},"This goes against the suggestion, and the log says so."):null)}
