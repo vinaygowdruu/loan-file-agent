@@ -1,5 +1,9 @@
 # Changelog
 
+## First locked and real test - 27 December 2026
+
+No product code changed since the tag v2-frozen. One wrong value was accepted and the review target was missed, so there is no release. Details: docs/v2-results-1.md
+
 ## 2.0.0a2 - 27 December 2026
 
 - GST invoices: line items across pages, sums, currency, seller and repeated numbers (checks INV-1 to INV-5)

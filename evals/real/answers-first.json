@@ -1,0 +1,65 @@
+{
+"answers": {
+"2236df0c94999c4672c17709": [
+"{\n  \"business_name\": \"Aaidea Solutions Limited\",\n  \"sales\": \"68.66\",\n  \"net_profit\": \"4.81\",\n  \"depreciation\": \"5.23\",\n  \"interest\": \"5.00\"\n}",
+658,
+59,
+17.91
+],
+"4fffa18c2766e306e317894e": [
+"{\n  \"business_name\": null,\n  \"sales\": \"13,547.64\",\n  \"net_profit\": \"978.37\",\n  \"depreciation\": \"99.65\",\n  \"interest\": \"321.81\"\n}",
+711,
+63,
+21.2
+],
+"5649071971a3b82ad152187c": [
+"{\n  \"business_name\": \"Omnitech Engineering Limited\",\n  \"sales\": \"5,116.82\",\n  \"net_profit\": \"435.91\",\n  \"depreciation\": \"365.83\",\n  \"interest\": \"292.32\"\n}",
+1059,
+68,
+28.12
+],
+"5eebc97a14e9e3d4a457bd93": [
+"{\n  \"business_name\": \"MLL EXPRESS SERVICES PRIVATE LIMITED\",\n  \"sales\": \"45,915.58\",\n  \"net_profit\": \"-6,826.70\",\n  \"depreciation\": \"2,476.50\",\n  \"interest\": \"2,470.21\"\n}",
+1076,
+76,
+30.26
+],
+"78d3237935e0f45223b689ec": [
+"{\n  \"business_name\": \"Corporate Statutory Financial\",\n  \"sales\": \"45,673.44\",\n  \"net_profit\": \"4,002.10\",\n  \"depreciation\": \"712.17\",\n  \"interest\": \"106.53\"\n}",
+1106,
+70,
+28.95
+],
+"7d669aeb27e15803feb7d8af": [
+"{\n  \"business_name\": \"Dependencia Logistics Private Limited\",\n  \"sales\": \"\u20b9 2.96 lakh\",\n  \"net_profit\": \"\u20b9 2.45 lakh\",\n  \"depreciation\": \"\u20b9 3.97 lakh\",\n  \"interest\": \"\u20b9 0.41 lakh\"\n}",
+686,
+71,
+25.44
+],
+"8a30296603d598225eed2918": [
+"{\n  \"business_name\": \"POWERGRID Khavda II-C Transmission Limited\",\n  \"sales\": \"30,866.75\",\n  \"net_profit\": \"5,256.83\",\n  \"depreciation\": \"9\",\n  \"interest\": \"20,426.45\"\n}",
+867,
+73,
+25.5
+],
+"ba5d1b2c835661290185b1ab": [
+"{\n  \"business_name\": \"2 X 2 LOGISTICS PRIVATE LIMITED\",\n  \"sales\": \"20\",\n  \"net_profit\": \"1,441.23\",\n  \"depreciation\": \"608.76\",\n  \"interest\": \"- 322.78\"\n}",
+1069,
+68,
+30.22
+],
+"c18ba841c8be44599d9836de": [
+"{\n  \"business_name\": \"Yudiz Solutions Limited\",\n  \"sales\": \"2,175.14\",\n  \"net_profit\": \"2,397.42\",\n  \"depreciation\": \"59.45\",\n  \"interest\": \"7.50\"\n}",
+992,
+67,
+25.06
+],
+"dd1d9464bf2a87950d2d9aed": [
+"{\n  \"business_name\": \"PILLSTRONG INFRA PRIVATE LIMITED\",\n  \"sales\": \"5.57\",\n  \"net_profit\": \"-1.96\",\n  \"depreciation\": \"7.60\",\n  \"interest\": \"2.39\"\n}",
+697,
+61,
+18.68
+]
+},
+"model": "qwen3:1.7b"
+}

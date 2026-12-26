@@ -1,0 +1,65 @@
+{
+"answers": {
+"2236df0c94999c4672c17709": [
+"{\n  \"business_name\": \"AAIDEA SOLUTIONS LIMITED\",\n  \"sales\": \"68.66 crore\",\n  \"net_profit\": \"4.81 crore\",\n  \"depreciation\": \"5.23 crore\",\n  \"interest\": \"4.51 crore\"\n}",
+576,
+59,
+39.09
+],
+"4fffa18c2766e306e317894e": [
+"{\n  \"business_name\": \"STANDALONE\",\n  \"sales\": \"13,614.75\",\n  \"net_profit\": \"943.69\",\n  \"depreciation\": \"99.65\",\n  \"interest\": \"321.81\"\n}",
+595,
+55,
+30.41
+],
+"5649071971a3b82ad152187c": [
+"{\n  \"business_name\": \"Omnitech Engineering Limited\",\n  \"sales\": \"3,448.16\",\n  \"net_profit\": \"435.91\",\n  \"depreciation\": \"365.83\",\n  \"interest\": \"292.32\"\n}",
+882,
+56,
+36.72
+],
+"5eebc97a14e9e3d4a457bd93": [
+"{\n  \"business_name\": \"MLL EXPRESS SERVICES PRIVATE LIMITED\",\n  \"sales\": \"45,915.58 lakhs\",\n  \"net_profit\": \"-6,826.70 lakhs\",\n  \"depreciation\": \"2,476.50 lakhs\",\n  \"interest\": \"1,235.01 lakhs\"\n}",
+900,
+71,
+41.63
+],
+"78d3237935e0f45223b689ec": [
+"{\n  \"business_name\": \"NSVR & ASSOCIATES LLP\",\n  \"sales\": \"51,791.08\",\n  \"net_profit\": \"6,936.99\",\n  \"depreciation\": \"593.41\",\n  \"interest\": \"112.77\"\n}",
+914,
+60,
+48.41
+],
+"7d669aeb27e15803feb7d8af": [
+"{\n  \"business_name\": \"Dependencia Logistics Private Limited\",\n  \"sales\": \"2.96\",\n  \"net_profit\": \"2.45\",\n  \"depreciation\": \"3.97\",\n  \"interest\": \"0.51\"\n}",
+620,
+55,
+31.68
+],
+"8a30296603d598225eed2918": [
+"{\n  \"business_name\": \"POWERGRID Khavda II-C Transmission Limited\",\n  \"sales\": \"30,960.41\",\n  \"net_profit\": \"5,256.83\",\n  \"depreciation\": \"59.02\",\n  \"interest\": \"20,426.45\"\n}",
+725,
+64,
+45.49
+],
+"ba5d1b2c835661290185b1ab": [
+"{\n  \"business_name\": \"2 X 2 LOGISTICS PRIVATE LIMITED\",\n  \"sales\": \"11,120.60 lakh\",\n  \"net_profit\": \"1,441.23 lakh\",\n  \"depreciation\": \"608.76 lakh\",\n  \"interest\": \"328.24 lakh\"\n}",
+905,
+65,
+38.35
+],
+"c18ba841c8be44599d9836de": [
+"{\n  \"business_name\": \"Yudiz Solutions Limited\",\n  \"sales\": \"2,397.42 lakhs\",\n  \"net_profit\": \"(56.06) lakhs\",\n  \"depreciation\": \"59.45 lakhs\",\n  \"interest\": \"7.50 lakhs\"\n}",
+842,
+65,
+49.03
+],
+"dd1d9464bf2a87950d2d9aed": [
+"{\n  \"business_name\": \"PILLSTRONG INFRA PRIVATE LIMITED\",\n  \"sales\": \"5.57\",\n  \"net_profit\": \"0.38\",\n  \"depreciation\": null,\n  \"interest\": \"0.04\"\n}",
+621,
+54,
+32.82
+]
+},
+"model": "granite4:micro"
+}

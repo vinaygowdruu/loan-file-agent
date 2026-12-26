@@ -152,7 +152,9 @@ def score(cases: list[tuple[Case, dict[str, Any]]], model: Model | None, second:
         "files": len(files),
         "reading": {k: f"{c['True']}/{sum(c.values())}" for k, c in sorted(readers.items())},
         "by_status": {k: f"{status_right[k]} right of {n}" for k, n in status.items()},
-        "to_confirm_per_file": {g: {"average": round(sum(n) / len(n), 1), "most": max(n)} for g, n in confirm.items()},
+        "to_confirm_per_file": {
+            g: {"average": round(sum(n) / len(n), 1), "most": max(n)} for g, n in confirm.items() if n
+        },
         "wrong_values_accepted": [w for w in wrong if w["status"] == "agreed"],
         "wrong_values_shown_to_a_person": [w for w in wrong if w["status"] != "agreed"],
         "suggestion_right": f"{sum(f['right'] for f in files)}/{len(files)}",

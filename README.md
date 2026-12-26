@@ -46,7 +46,9 @@ Same 32 practice files, small models only:
 
 Every field, with time per document: [practice report](evals/reports/practice.md).
 
-**These are practice results.** The rules were built on these files, so they are flattering. The real result will come from new documents that nobody has tuned to.
+**New documents were much harder.** On 60 documents written after the rules were frozen, 1 of 193 accepted values was wrong and half of all values went to a person. On ten real company pages nothing wrong was accepted, but no money value was accepted either. Version 2 is therefore not released yet. See the [first locked and real test](docs/v2-results-1.md).
+
+**The tables above are practice results.** The rules were built on these files, so they are flattering. The real result will come from new documents that nobody has tuned to.
 
 The rest of this page describes version 1.
 

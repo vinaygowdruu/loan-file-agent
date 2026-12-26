@@ -1,0 +1,702 @@
+[
+ {
+  "file": "balaji-122",
+  "field": "business_name",
+  "recognised": true,
+  "status": "single",
+  "right": false,
+  "read": "STANDALONE",
+  "true": null,
+  "said": [
+   null,
+   "STANDALONE"
+  ],
+  "why": "Only one reader found this"
+ },
+ {
+  "file": "balaji-122",
+  "field": "sales",
+  "recognised": true,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": 1354764000.0,
+  "said": [
+   "13,547.64",
+   "13,614.75"
+  ],
+  "why": "Readers disagree: 13,547.64 or 13,614.75"
+ },
+ {
+  "file": "balaji-122",
+  "field": "net_profit",
+  "recognised": true,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": 94369000.0,
+  "said": [
+   "978.37",
+   "943.69"
+  ],
+  "why": "Readers disagree: 978.37 or 943.69"
+ },
+ {
+  "file": "balaji-122",
+  "field": "depreciation",
+  "recognised": true,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": 9965000.0,
+  "said": [
+   "99.65",
+   "99.65"
+  ],
+  "why": "The page shows different values: 99.65 or 2"
+ },
+ {
+  "file": "balaji-122",
+  "field": "interest",
+  "recognised": true,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": 32181000.0,
+  "said": [
+   "321.81",
+   "321.81"
+  ],
+  "why": "The page shows different values: 321.81 or 29"
+ },
+ {
+  "file": "omnitech-104",
+  "field": "business_name",
+  "recognised": true,
+  "status": "agreed",
+  "right": true,
+  "read": "Omnitech Engineering Limited",
+  "true": "Omnitech Engineering Limited",
+  "said": [
+   "Omnitech Engineering Limited",
+   "Omnitech Engineering Limited"
+  ],
+  "why": null
+ },
+ {
+  "file": "omnitech-104",
+  "field": "sales",
+  "recognised": true,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": 5116820000.0,
+  "said": [
+   "5,116.82",
+   "3,448.16"
+  ],
+  "why": "Readers disagree: 5,116.82 or 3,448.16"
+ },
+ {
+  "file": "omnitech-104",
+  "field": "net_profit",
+  "recognised": true,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": 771970000.0,
+  "said": [
+   "435.91",
+   "435.91"
+  ],
+  "why": "The page shows different values: 435.91 or 1,057.18 or 771.97 or 26"
+ },
+ {
+  "file": "omnitech-104",
+  "field": "depreciation",
+  "recognised": true,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": 460330000.0,
+  "said": [
+   "365.83",
+   "365.83"
+  ],
+  "why": "The page shows different values: 365.83 or 24"
+ },
+ {
+  "file": "omnitech-104",
+  "field": "interest",
+  "recognised": true,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": 390580000.0,
+  "said": [
+   "292.32",
+   "292.32"
+  ],
+  "why": "The page shows different values: 292.32 or 23"
+ },
+ {
+  "file": "likhitha-142",
+  "field": "business_name",
+  "recognised": true,
+  "status": "conflict",
+  "right": true,
+  "read": null,
+  "true": null,
+  "said": [
+   "Corporate Statutory Financial",
+   "NSVR & ASSOCIATES LLP"
+  ],
+  "why": "Readers disagree: Corporate Statutory Financial or NSVR & ASSOCIATES LLP"
+ },
+ {
+  "file": "likhitha-142",
+  "field": "sales",
+  "recognised": true,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": 4567344000.0,
+  "said": [
+   "45,673.44",
+   "51,791.08"
+  ],
+  "why": "Readers disagree: 45,673.44 or 51,791.08"
+ },
+ {
+  "file": "likhitha-142",
+  "field": "net_profit",
+  "recognised": true,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": 400210000.0,
+  "said": [
+   "4,002.10",
+   "6,936.99"
+  ],
+  "why": "Readers disagree: 4,002.10 or 6,936.99"
+ },
+ {
+  "file": "likhitha-142",
+  "field": "depreciation",
+  "recognised": true,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": 71217000.0,
+  "said": [
+   "712.17",
+   "593.41"
+  ],
+  "why": "Readers disagree: 712.17 or 593.41"
+ },
+ {
+  "file": "likhitha-142",
+  "field": "interest",
+  "recognised": true,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": 10653000.0,
+  "said": [
+   "106.53",
+   "112.77"
+  ],
+  "why": "Readers disagree: 106.53 or 112.77"
+ },
+ {
+  "file": "yudiz-57",
+  "field": "business_name",
+  "recognised": false,
+  "status": "agreed",
+  "right": true,
+  "read": "Yudiz Solutions Limited",
+  "true": "Yudiz Solutions Limited",
+  "said": [
+   "Yudiz Solutions Limited",
+   "Yudiz Solutions Limited"
+  ],
+  "why": null
+ },
+ {
+  "file": "yudiz-57",
+  "field": "sales",
+  "recognised": false,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": 217514000.0,
+  "said": [
+   "2,175.14",
+   "2,397.42 lakhs"
+  ],
+  "why": "The page shows different values: 2,175.14 or 16"
+ },
+ {
+  "file": "yudiz-57",
+  "field": "net_profit",
+  "recognised": false,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": 3603000.0,
+  "said": [
+   "2,397.42",
+   "(56.06) lakhs"
+  ],
+  "why": "The page shows different values: 2,397.42 or 104.34 or 19.95 or 36.03"
+ },
+ {
+  "file": "yudiz-57",
+  "field": "depreciation",
+  "recognised": false,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": 3411000.0,
+  "said": [
+   "59.45",
+   "59.45 lakhs"
+  ],
+  "why": "The page shows different values: 59.45 or 20"
+ },
+ {
+  "file": "yudiz-57",
+  "field": "interest",
+  "recognised": false,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": 344000.0,
+  "said": [
+   "7.50",
+   "7.50 lakhs"
+  ],
+  "why": "The page shows different values: 7.50 or 19"
+ },
+ {
+  "file": "powergrid-24",
+  "field": "business_name",
+  "recognised": true,
+  "status": "agreed",
+  "right": true,
+  "read": "POWERGRID Khavda II-C Transmission Limited",
+  "true": "POWERGRID Khavda II-C Transmission Limited",
+  "said": [
+   "POWERGRID Khavda II-C Transmission Limited",
+   "POWERGRID Khavda II-C Transmission Limited"
+  ],
+  "why": null
+ },
+ {
+  "file": "powergrid-24",
+  "field": "sales",
+  "recognised": true,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": 3086675000.0,
+  "said": [
+   "30,866.75",
+   "30,960.41"
+  ],
+  "why": "Readers disagree: 30,866.75 or 30,960.41"
+ },
+ {
+  "file": "powergrid-24",
+  "field": "net_profit",
+  "recognised": true,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": 525683000.0,
+  "said": [
+   "5,256.83",
+   "5,256.83"
+  ],
+  "why": "The page shows different values: 5,256.83 or 31 or 7 or 5"
+ },
+ {
+  "file": "powergrid-24",
+  "field": "depreciation",
+  "recognised": true,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": 95902000.0,
+  "said": [
+   "9",
+   "59.02"
+  ],
+  "why": "Readers disagree: 9 or 59.02"
+ },
+ {
+  "file": "powergrid-24",
+  "field": "interest",
+  "recognised": true,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": 2042645000.0,
+  "said": [
+   "20,426.45",
+   "20,426.45"
+  ],
+  "why": "The page shows different values: 20,426.45 or 29"
+ },
+ {
+  "file": "aaidea-15",
+  "field": "business_name",
+  "recognised": true,
+  "status": "agreed",
+  "right": true,
+  "read": "Aaidea Solutions Limited",
+  "true": "Aaidea Solutions Limited",
+  "said": [
+   "Aaidea Solutions Limited",
+   "AAIDEA SOLUTIONS LIMITED"
+  ],
+  "why": null
+ },
+ {
+  "file": "aaidea-15",
+  "field": "sales",
+  "recognised": true,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": 581900000.0,
+  "said": [
+   "68.66",
+   "68.66 crore"
+  ],
+  "why": "The page shows different values: 68.66 or 17"
+ },
+ {
+  "file": "aaidea-15",
+  "field": "net_profit",
+  "recognised": true,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": 48100000.0,
+  "said": [
+   "4.81",
+   "4.81 crore"
+  ],
+  "why": "The page shows different values: 4.81 or 18.1"
+ },
+ {
+  "file": "aaidea-15",
+  "field": "depreciation",
+  "recognised": true,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": 52300000.0,
+  "said": [
+   "5.23",
+   "5.23 crore"
+  ],
+  "why": "The page shows different values: 5.23 or 1"
+ },
+ {
+  "file": "aaidea-15",
+  "field": "interest",
+  "recognised": true,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": 45100000.0,
+  "said": [
+   "5.00",
+   "4.51 crore"
+  ],
+  "why": "The page shows different values: 5.00 or 20"
+ },
+ {
+  "file": "mahindra-12",
+  "field": "business_name",
+  "recognised": true,
+  "status": "agreed",
+  "right": true,
+  "read": "2 X 2 LOGISTICS PRIVATE LIMITED",
+  "true": "2 X 2 Logistics Private Limited",
+  "said": [
+   "2 X 2 LOGISTICS PRIVATE LIMITED",
+   "2 X 2 LOGISTICS PRIVATE LIMITED"
+  ],
+  "why": null
+ },
+ {
+  "file": "mahindra-12",
+  "field": "sales",
+  "recognised": true,
+  "status": "single",
+  "right": false,
+  "read": 2000000.0,
+  "true": 1112060000.0,
+  "said": [
+   "20",
+   "11,120.60 lakh"
+  ],
+  "why": "Only one reader found this"
+ },
+ {
+  "file": "mahindra-12",
+  "field": "net_profit",
+  "recognised": true,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": 144123000.0,
+  "said": [
+   "1,441.23",
+   "1,441.23 lakh"
+  ],
+  "why": "The page shows different values: 1,441.23 or 1,934.47 or 1,929.79 or (0.24)"
+ },
+ {
+  "file": "mahindra-12",
+  "field": "depreciation",
+  "recognised": true,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": 60876000.0,
+  "said": [
+   "608.76",
+   "608.76 lakh"
+  ],
+  "why": "The page shows different values: 608.76 or 25"
+ },
+ {
+  "file": "mahindra-12",
+  "field": "interest",
+  "recognised": true,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": 32824000.0,
+  "said": [
+   "- 322.78",
+   "328.24 lakh"
+  ],
+  "why": "The page shows different values: - 322.78 or 24"
+ },
+ {
+  "file": "mahindra-130",
+  "field": "business_name",
+  "recognised": true,
+  "status": "agreed",
+  "right": true,
+  "read": "MLL EXPRESS SERVICES PRIVATE LIMITED",
+  "true": "MLL Express Services Private Limited",
+  "said": [
+   "MLL EXPRESS SERVICES PRIVATE LIMITED",
+   "MLL EXPRESS SERVICES PRIVATE LIMITED"
+  ],
+  "why": null
+ },
+ {
+  "file": "mahindra-130",
+  "field": "sales",
+  "recognised": true,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": 4591558000.0,
+  "said": [
+   "45,915.58",
+   "45,915.58 lakhs"
+  ],
+  "why": "The page shows different values: 45,915.58 or 19"
+ },
+ {
+  "file": "mahindra-130",
+  "field": "net_profit",
+  "recognised": true,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": -682670000.0,
+  "said": [
+   "-6,826.70",
+   "-6,826.70 lakhs"
+  ],
+  "why": "The page shows different values: -6,826.70 or 31 or (6,720.56)"
+ },
+ {
+  "file": "mahindra-130",
+  "field": "depreciation",
+  "recognised": true,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": 247650000.0,
+  "said": [
+   "2,476.50",
+   "2,476.50 lakhs"
+  ],
+  "why": "The page shows different values: 2,476.50 or 24"
+ },
+ {
+  "file": "mahindra-130",
+  "field": "interest",
+  "recognised": true,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": 123501000.0,
+  "said": [
+   "2,470.21",
+   "1,235.01 lakhs"
+  ],
+  "why": "The page shows different values: 2,470.21 or 23"
+ },
+ {
+  "file": "pillstrong-infra-17",
+  "field": "business_name",
+  "recognised": true,
+  "status": "agreed",
+  "right": true,
+  "read": "PILLSTRONG INFRA PRIVATE LIMITED",
+  "true": "Pillstrong Infra Private Limited",
+  "said": [
+   "PILLSTRONG INFRA PRIVATE LIMITED",
+   "PILLSTRONG INFRA PRIVATE LIMITED"
+  ],
+  "why": null
+ },
+ {
+  "file": "pillstrong-infra-17",
+  "field": "sales",
+  "recognised": true,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": 543000.0,
+  "said": [
+   "5.57",
+   "5.57"
+  ],
+  "why": "The page shows different values: 5.57 or 18"
+ },
+ {
+  "file": "pillstrong-infra-17",
+  "field": "net_profit",
+  "recognised": true,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": -196000.0,
+  "said": [
+   "-1.96",
+   "0.38"
+  ],
+  "why": "Readers disagree: -1.96 or 0.38"
+ },
+ {
+  "file": "pillstrong-infra-17",
+  "field": "depreciation",
+  "recognised": true,
+  "status": "single",
+  "right": false,
+  "read": 7.6,
+  "true": null,
+  "said": [
+   "7.60",
+   null
+  ],
+  "why": "Only one reader found this"
+ },
+ {
+  "file": "pillstrong-infra-17",
+  "field": "interest",
+  "recognised": true,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": 587000.0,
+  "said": [
+   "2.39",
+   "0.04"
+  ],
+  "why": "Readers disagree: 2.39 or 0.04"
+ },
+ {
+  "file": "dependencia-logistics-19",
+  "field": "business_name",
+  "recognised": true,
+  "status": "agreed",
+  "right": true,
+  "read": "Dependencia Logistics Private Limited",
+  "true": "Dependencia Logistics Private Limited",
+  "said": [
+   "Dependencia Logistics Private Limited",
+   "Dependencia Logistics Private Limited"
+  ],
+  "why": null
+ },
+ {
+  "file": "dependencia-logistics-19",
+  "field": "sales",
+  "recognised": true,
+  "status": "single",
+  "right": false,
+  "read": 2.96,
+  "true": null,
+  "said": [
+   "\u20b9 2.96 lakh",
+   "2.96"
+  ],
+  "why": "Only one reader found this"
+ },
+ {
+  "file": "dependencia-logistics-19",
+  "field": "net_profit",
+  "recognised": true,
+  "status": "single",
+  "right": false,
+  "read": 2.45,
+  "true": 245000.0,
+  "said": [
+   "\u20b9 2.45 lakh",
+   "2.45"
+  ],
+  "why": "Only one reader found this"
+ },
+ {
+  "file": "dependencia-logistics-19",
+  "field": "depreciation",
+  "recognised": true,
+  "status": "single",
+  "right": false,
+  "read": 3.97,
+  "true": null,
+  "said": [
+   "\u20b9 3.97 lakh",
+   "3.97"
+  ],
+  "why": "Only one reader found this"
+ },
+ {
+  "file": "dependencia-logistics-19",
+  "field": "interest",
+  "recognised": true,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": 0.0,
+  "said": [
+   "\u20b9 0.41 lakh",
+   "0.51"
+  ],
+  "why": "The page shows different values: 0.51 or 16"
+ }
+]
