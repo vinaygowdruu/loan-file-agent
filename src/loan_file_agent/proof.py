@@ -9,17 +9,21 @@ sensitive  known layout: patterns and model agree. New layout: always a person,
 import re
 from typing import Any
 
-from loan_file_agent.fields import FIELDS, inr, money, page_unit, plain_name, same, well_formed
-from loan_file_agent.reading import Doc, find
+from loan_file_agent.fields import FIELDS, currencies, inr, money, page_unit, plain_name, same, well_formed
+from loan_file_agent.reading import Doc, Word, find, lines
 
 SENSITIVE = {
     "financials": ("sales", "net_profit", "depreciation", "interest"),
     "credit_report": ("score", "active_emi", "overdue"),
 }
-SUMS = {"gst_summary": ("turnover",)}
+SUMS = {"gst_summary": ("turnover",), "invoice": ("subtotal", "tax", "total")}
 # Papers made by a lender, bank or bureau. The name at the top is theirs, not the customer's.
 ISSUED = ("application", "bank_statement", "credit_report")
 
+# From evals/scans.py: good scans score 0.956 or more with at most 0.036 unread.
+POOR = 0.94  # OCR is less sure than this
+UNREAD = 0.05  # more print than this was skipped
+DPI = 120  # a scan with fewer dots than this loses commas and letters while OCR stays sure
 _NUMBER = r"(?:Rs\.?\s*)?\(?-?\d[\d,]*(?:\.\d+)?\)?(?:\s*(?:lakh|crore)s?)?"
 # Words that announce a sensitive value. Used only to find rivals, never to accept a value.
 _ABOUT = {
@@ -41,7 +45,7 @@ def level(kind: str, name: str) -> str:
 
 def known_layout(kind: str, by_pattern: dict[str, str | None]) -> bool:
     """The patterns know a layout when they read all of it, or all but one value."""
-    return sum(v is not None for v in by_pattern.values()) >= len(FIELDS[kind]) - 1
+    return sum(v is not None for v in by_pattern.values()) >= len(by_pattern) - 1
 
 
 def tidy_name(printed: str | None) -> str | None:
@@ -55,6 +59,46 @@ def tidy_name(printed: str | None) -> str | None:
 def is_issuer(kind: str, doc: Doc, name: str) -> bool:
     top = next((x for x in doc.text.split("\n") if x.strip()), "")
     return kind in ISSUED and bool(plain_name(name)) and plain_name(name) == plain_name(top)
+
+
+def _goes_on(a: Word, b: Word) -> bool:
+    """Do two neighbouring words look like parts of one name? 'Trial' 'Wholesale' yes, 'by' 'Kaveri' no."""
+    return b[1] - a[3] < 0.012 and a[0][-1].isalnum() and a[0][0].isupper() and b[0][0].isupper()
+
+
+def broken_name(doc: Doc, printed: str) -> str | None:
+    """Two models can make the same cut: join two columns into one name, or keep half of a name."""
+    want = plain_name(printed)
+    trouble = None
+    for page in doc.pages:
+        rows = lines(page.words)
+        for r, row in enumerate(rows):
+            for start in range(len(row)):
+                got = ""
+                for end in range(start, len(row)):
+                    got += row[end][0]
+                    if len(plain_name(got)) > len(want) + 12:
+                        break
+                    if plain_name(got) != want or (end + 1 < len(row) and plain_name(got + row[end + 1][0]) == want):
+                        continue
+                    part = row[start : end + 1]
+                    if any(b[1] - a[3] > 0.03 for a, b in zip(part, part[1:], strict=False)):
+                        trouble = "Readers agree, but this joins words from two columns"
+                    elif start and _goes_on(row[start - 1], part[0]) and row[start - 1][0].lower() != "m/s":
+                        trouble = "Readers agree, but the name seems to start earlier"
+                    elif end + 1 < len(row) and _goes_on(part[-1], row[end + 1]):
+                        trouble = "Readers agree, but the name seems to go on"
+                    elif start == 0 and r and _wraps(rows[r - 1], row):
+                        trouble = "Readers agree, but the name seems to start on the line above"
+                    else:
+                        return None  # printed whole at least once
+    return trouble
+
+
+def _wraps(above: list[Word], row: list[Word]) -> bool:
+    """A sentence that runs to the right edge and ends in a capital word goes on below."""
+    last = above[-1]
+    return last[3] > 0.75 and row[0][1] < 0.15 and last[0][0].isupper() and last[0][-1].isalnum() and len(above) > 5
 
 
 def rivals(doc: Doc, name: str, value: object) -> list[dict[str, Any]]:
@@ -77,12 +121,16 @@ def rivals(doc: Doc, name: str, value: object) -> list[dict[str, Any]]:
     return out
 
 
+def printed_amounts(doc: Doc) -> list[float]:
+    """Whole printed numbers only: digits inside a GSTIN or a date are not amounts."""
+    unit = page_unit(doc.text)
+    seen = {money(m, unit) for m in re.findall(rf"(?<![\w/.,-]){_NUMBER}(?![\w])", doc.text) if well_formed(m)}
+    return sorted(a for a in seen if a)
+
+
 def sum_on_page(doc: Doc, value: float) -> str | None:
     """'1,00,000 + 18,000 = 1,18,000' when value is the part before tax. None when no such sum is printed."""
-    unit = page_unit(doc.text)
-    # Whole printed numbers only: digits inside a GSTIN or a date are not amounts.
-    seen = {money(m, unit) for m in re.findall(rf"(?<![\w/.,-]){_NUMBER}(?![\w])", doc.text) if well_formed(m)}
-    amounts = sorted(a for a in seen if a)
+    amounts = printed_amounts(doc)
     for tax in amounts:
         if value / 100 <= tax <= value / 2:  # a tax, not a stray small number
             total = next((a for a in amounts if abs(a - value - tax) <= 1), None)
@@ -112,8 +160,15 @@ def judge(kind: str, doc: Doc, name: str, field: dict[str, Any], known: bool) ->
     if f["status"] == "single":
         f["why"] = "Only one reader found this"
         return f
-    if f["level"] == "sensitive" and not known:
+    poor = poor_scan(doc, f["page"])
+    if poor:
+        f |= {"status": "unproven", "why": poor}
+    elif FIELDS[kind][name][0] == "text" and (cut := broken_name(doc, f["printed"])):
+        f |= {"status": "unproven", "why": cut}
+    elif f["level"] == "sensitive" and not known:
         f |= {"status": "unproven", "why": "Readers agree, but an added line could fool them all. Look at the page"}
+    elif kind == "invoice" and f["level"] == "sum":
+        f |= {"status": "unproven", "why": NOT_PROVEN}  # prove_invoice needs all three amounts
     elif f["level"] == "sum":
         shown = sum_on_page(doc, f["value"])
         if shown:
@@ -123,6 +178,64 @@ def judge(kind: str, doc: Doc, name: str, field: dict[str, Any], known: bool) ->
     else:
         f["proof"] = "Patterns and model agree" if known else "Two models agree"
     return f
+
+
+NOT_PROVEN = "Readers agree, but subtotal and tax do not add up to the total on this page"
+
+
+def poor_scan(doc: Doc, number: int | None) -> str | None:
+    """Why the values of this page must all be compared by a person. None when the page is good enough."""
+    page = next((p for p in doc.pages if p.number == number), None)
+    if page and page.unread > UNREAD:
+        return f"About {page.unread:.0%} of the print on this scan could not be read, so compare every value on it"
+    if page and 0 < page.dpi < DPI:
+        return f"This scan has only {page.dpi} dots per inch, so compare every value on it"
+    if page and page.quality < POOR:
+        return "This page is a poor scan, so compare every value on it"
+    return None
+
+
+def judge_currency(doc: Doc) -> dict[str, Any]:
+    found = currencies(doc.text)
+    f: dict[str, Any] = {"status": "missing", "value": None, "printed": None, "page": 1, "box": None, "options": [], "invented": False, "level": "ordinary", "proof": None, "why": None}  # fmt: skip
+    if len(found) == 1:
+        f |= {"status": "agreed", "value": found[0], "printed": found[0]}
+        poor = poor_scan(doc, 1)
+        return f | ({"status": "unproven", "why": poor} if poor else {"proof": "The only currency named on the page"})
+    f["why"] = "More than one currency is named: " + ", ".join(found) if found else "No currency is named on the page"
+    return f
+
+
+def prove_invoice(doc: Doc, fields: dict[str, dict[str, Any]]) -> None:
+    """Subtotal + tax = total, all printed. The tax may be one amount or two equal halves (CGST and SGST)."""
+    sub, tax, total = (fields[k] for k in ("subtotal", "tax", "total"))
+    if sub["value"] is None or total["value"] is None or sub["why"] != NOT_PROVEN or total["why"] != NOT_PROVEN:
+        return
+    seen = printed_amounts(doc)
+    need = round(total["value"] - sub["value"], 2)
+    if not sub["value"] / 1000 <= need <= sub["value"] / 2:
+        return
+    if any(abs(a - need) <= 1 for a in seen):
+        parts, say = [next(a for a in seen if abs(a - need) <= 1)], "tax"
+    elif any(abs(2 * a - need) <= 1 for a in seen):
+        half = next(a for a in seen if abs(2 * a - need) <= 1)
+        parts, say = [half, half], "CGST and SGST"
+    else:
+        return
+    if tax["value"] is not None and abs(tax["value"] - sum(parts)) > 1 and abs(tax["value"] - parts[0]) > 1:
+        return
+    proof = (
+        f"The page adds up: {paise(sub['value'])} + {' + '.join(map(paise, parts))} ({say}) = {paise(total['value'])}"
+    )
+    for f in (sub, total):
+        f |= {"status": "agreed", "why": None, "proof": "Two readers agree. " + proof}
+    where = find(doc, f"{parts[0]:.2f}") or {}
+    tax |= {"status": "agreed", "why": None, "proof": proof, "value": round(sum(parts), 2), "printed": f"{sum(parts):.2f}", "page": where.get("page"), "box": where.get("box")}  # fmt: skip
+
+
+def paise(value: float) -> str:
+    whole, part = divmod(round(value * 100), 100)
+    return f"{inr(whole)}.{part:02d}"
 
 
 def prove_across(docs: dict[str, dict[str, Any]]) -> None:

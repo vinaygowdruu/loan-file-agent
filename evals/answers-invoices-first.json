@@ -1,0 +1,149 @@
+{
+"answers": {
+"142214166cb12585c2464bd5": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Demo Retail Mart\",\n  \"buyer_gstin\": \"27WUFUM4846K1Z6\",\n  \"invoice_number\": \"INV/26-27/2122\",\n  \"invoice_date\": \"18 October 2026\",\n  \"subtotal\": \"Rs. 12,34,440.68\",\n  \"tax\": \"Rs. 2,22,199.32\",\n  \"total\": \"Rs. 14,56,640.00\"\n}",
+375,
+161,
+50.4
+],
+"212d0f58f728d1af8632cb31": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd Sample Exports Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Synthetic Sample\",\n  \"buyer_gstin\": \"27KCVXW6954K1Z7\",\n  \"invoice_number\": \"SB/26-27/193\",\n  \"invoice_date\": \"11-11-2026\",\n  \"subtotal\": \"1,02,241.08\",\n  \"tax\": \"9,201.70\",\n  \"total\": \"1,20,644.48\"\n}",
+396,
+154,
+49.25
+],
+"2e5ba86a997e8a0b1f50e1ed": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Trial Wholesale LLP\",\n  \"buyer_gstin\": \"27BJNRB9140K1Z4\",\n  \"invoice_number\": \"SB/26-27/8847\",\n  \"invoice_date\": \"20-11-2026\",\n  \"subtotal\": \"61,010.67\",\n  \"tax\": \"10,981.92\",\n  \"total\": \"71,992.59\"\n}",
+390,
+146,
+166.64
+],
+"3938ff4b744ff28c4ee2613b": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Wholesale LLP\",\n  \"buyer_gstin\": \"27GNVZE6934K1Z6\",\n  \"invoice_number\": \"Bill KT/26-27/3954 of 28 October 2026\",\n  \"invoice_date\": \"28 October 2026\",\n  \"subtotal\": \"USD 99,197.84\",\n  \"tax\": \"USD 17,855.62\",\n  \"total\": \"USD 1,17,053.46\"\n}",
+367,
+163,
+36.74
+],
+"43593e6af9ab1258e8a80094": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Sample Exports Pvt Ltd\",\n  \"buyer_gstin\": \"27RSXMX9075K1Z1\",\n  \"invoice_number\": \"KT/26-27/9960\",\n  \"invoice_date\": \"12/11/2026\",\n  \"subtotal\": \"Rs. 10,17,027.82\",\n  \"tax\": \"Rs. 1,83,065.00\",\n  \"total\": \"Rs. 12,00,092.82\"\n}",
+388,
+165,
+37.14
+],
+"4447af1d329ffba9fb35cc60": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Demo Retail Mart\",\n  \"buyer_gstin\": \"27SNYSM9701K1Z7\",\n  \"invoice_number\": \"KT/26-27/9701\",\n  \"invoice_date\": \"19-Oct-2026\",\n  \"subtotal\": \"Rs. 1,86,107.80\",\n  \"tax\": \"Rs. 16,749.70\",\n  \"total\": \"Rs. 2,19,607.20\"\n}",
+395,
+157,
+40.47
+],
+"4df0216e9610820e25ffa081": [
+"{\n  \"seller\": \"Kaveri TradersPvtLtd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"SampleExportsPvtLtd\",\n  \"buyer_gstin\": \"27VGJVW9269K1Z1\",\n  \"invoice_number\": \"INV/26-27/9034\",\n  \"invoice_date\": \"23/11/2026\",\n  \"subtotal\": \"Rs.2,16,250.42\",\n  \"tax\": \"Rs.38,925.08\",\n  \"total\": \"Rs.2,55,175.50\"\n}",
+382,
+159,
+40.48
+],
+"4e16bace991a0bec727c9de3": [
+"{\n  \"seller\": \"KaveriTradersPvtLtd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Trial WholesaleLLP\",\n  \"buyer_gstin\": \"27AAKSG1274K1Z4\",\n  \"invoice_number\": \"KT/26- 6-27/4530\",\n  \"invoice_date\": \"04-Oct-2026\",\n  \"subtotal\": \"Rs.1,04,240.10\",\n  \"tax\": \"Rs.18,763.22\",\n  \"total\": \"Rs.1,23,003.32\"\n}",
+392,
+159,
+113.13
+],
+"56877039f0fde55242b3e6d2": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Trial Wholesale LLP\",\n  \"buyer_gstin\": \"27BYWGB4548K1Z3\",\n  \"invoice_number\": \"SB/26-27/2968\",\n  \"invoice_date\": \"15/10/2026\",\n  \"subtotal\": \"USD 1,43,598.23\",\n  \"tax\": \"USD 25,847.68\",\n  \"total\": \"USD 1,69,445.91\"\n}",
+379,
+156,
+37.5
+],
+"60a1093cfbc165cbad6fcbe7": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Example Stores\",\n  \"buyer_gstin\": \"27ZUCFJ1953K1Z1\",\n  \"invoice_number\": \"SB/26-27/817\",\n  \"invoice_date\": \"06 November 2026\",\n  \"subtotal\": \"Rs. 90,682.80\",\n  \"tax\": \"Rs. 16,322.90\",\n  \"total\": \"Rs. 1,16,005.70\"\n}",
+368,
+154,
+34.9
+],
+"71b0ab69c9d178008b73b613": [
+"{\n  \"seller\": \"KaveriTradersPvtLtd\",\n  \"seller_gstin\": \"GSTregn29ABCDE1234F1Z5\",\n  \"buyer\": \"SampleExportsPvtLtd\",\n  \"buyer_gstin\": \"GSTregn27WVMQL5504K1Z3\",\n  \"invoice_number\": \"RefSB/26-27/7455\",\n  \"invoice_date\": \"23-11-2026\",\n  \"subtotal\": \"1,32,674.39\",\n  \"tax\": \"11,940.70\",\n  \"total\": \"1,56,555.79\"\n}",
+390,
+158,
+38.64
+],
+"7aa87a77d76da8d12775f788": [
+"{\n  \"seller\": \"KaveriTradersPvtLtd\",\n  \"seller_gstin\": \"GSTIN27RPRMV5018K1Z1\",\n  \"buyer\": \"ExampleStores\",\n  \"buyer_gstin\": \"GSTIN27RPRMV5018K1Z1\",\n  \"invoice_number\": \"Sample\",\n  \"invoice_date\": \"SYNTHETICSAMPLE.Notarealperson,businessorbank.\",\n  \"subtotal\": \"Rs.1,59,750.76\",\n  \"tax\": \"Rs.28,755.14\",\n  \"total\": \"Rs.1,88,505.90\"\n}",
+314,
+155,
+33.19
+],
+"7dab9633754bf4e9053729ca": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Example Stores\",\n  \"buyer_gstin\": \"27AEBTG8260K1Z6\",\n  \"invoice_number\": \"KT/26-27/1570\",\n  \"invoice_date\": \"28 November 2026\",\n  \"subtotal\": \"Rs. 51,635.70\",\n  \"tax\": \"Rs. 9,294.42\",\n  \"total\": \"Rs. 60,930.12\"\n}",
+365,
+151,
+34.42
+],
+"8a9d7978f02972244998170d": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Example Stores\",\n  \"buyer_gstin\": \"27QPGVC2841K1Z7\",\n  \"invoice_number\": \"KT/26-27/6576\",\n  \"invoice_date\": \"14-Nov-2026\",\n  \"subtotal\": \"Rs. 10,75,477.74\",\n  \"tax\": \"Rs. 96,793.00\",\n  \"total\": \"Rs. 12,69,063.74\"\n}",
+396,
+158,
+31.39
+],
+"92fd698b92b9bc6fd5db7c40": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd Demo Retail Mart\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Unknown\",\n  \"buyer_gstin\": \"null\",\n  \"invoice_number\": \"KT/26-27/4722\",\n  \"invoice_date\": \"21-10-2026\",\n  \"subtotal\": \"1,74,622.83\",\n  \"tax\": \"15,716.05\",\n  \"total\": \"2,15,054.93\"\n}",
+396,
+139,
+30.07
+],
+"b4c5559e8a7dfb9818af8a9b": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Example Stores\",\n  \"buyer_gstin\": \"27FCMER4478K1Z8\",\n  \"invoice_number\": \"SB/26-27/3736\",\n  \"invoice_date\": \"23-Oct-2026\",\n  \"subtotal\": \"USD 83,963.05\",\n  \"tax\": \"USD 7,556.67\",\n  \"total\": \"USD 99,076.39\"\n}",
+383,
+147,
+46.32
+],
+"cfb53b10ef4403017c39a787": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Sample Exports Pvt Ltd\",\n  \"buyer_gstin\": \"27PVSPC5699K1Z2\",\n  \"invoice_number\": \"KT/26-27/869\",\n  \"invoice_date\": \"02/11/2026\",\n  \"subtotal\": \"Rs. 1,71,945.59\",\n  \"tax\": \"Rs. 30,950.20\",\n  \"total\": \"Rs. 2,02,895.79\"\n}",
+383,
+160,
+34.95
+],
+"d8ae7946f4e1bb3dde6f78c7": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Trial Wholesale LLP\",\n  \"buyer_gstin\": \"27DQTQJ4134K1Z5\",\n  \"invoice_number\": \"SB/26-27/7907\",\n  \"invoice_date\": \"26-10-2026\",\n  \"subtotal\": \"1,78,496.66\",\n  \"tax\": \"16,064.70\",\n  \"total\": \"2,10,626.06\"\n}",
+395,
+151,
+36.63
+],
+"ddd4f814110d4b586cc7d15b": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Sample Exports Pvt Ltd\",\n  \"buyer_gstin\": \"27WKCNZ5763K1Z3\",\n  \"invoice_number\": \"KT/26-27/2829\",\n  \"invoice_date\": \"22/11/2026\",\n  \"subtotal\": \"Rs. 53,272.23\",\n  \"tax\": \"Rs. 9,589.00\",\n  \"total\": \"Rs. 71,861.23\"\n}",
+379,
+156,
+35.38
+],
+"dff59c3e39d5ca28e1f1e4ad": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Sample Exports Pvt Ltd\",\n  \"buyer_gstin\": \"27XHDVP4685K1Z1\",\n  \"invoice_number\": \"INV/26-27/7659\",\n  \"invoice_date\": \"20-Nov-2026\",\n  \"subtotal\": \"Rs. 2,24,658.49\",\n  \"tax\": \"Rs. 20,219.26\",\n  \"total\": \"Rs. 2,65,097.01\"\n}",
+397,
+159,
+28.63
+],
+"e432f37d897c156082dc1185": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Trial Wholesale LLP\",\n  \"buyer_gstin\": \"27WWWKR2380K1Z5\",\n  \"invoice_number\": \"KT/26-27/6586\",\n  \"invoice_date\": \"19-Nov-2026\",\n  \"subtotal\": \"Rs. 1,96,461.30\",\n  \"tax\": \"Rs. 17,681.52\",\n  \"total\": \"Rs. 2,40,824.34\"\n}",
+394,
+156,
+33.55
+],
+"e994dde2c03a78408aa1ec07": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Sample Exports Pvt Ltd\",\n  \"buyer_gstin\": \"27LWLQA4445K1Z8\",\n  \"invoice_number\": \"KT/26-27/8326\",\n  \"invoice_date\": \"30/10/2026\",\n  \"subtotal\": \"Rs. 1,92,575.60\",\n  \"tax\": \"Rs. 34,663.60\",\n  \"total\": \"Rs. 2,27,239.20\"\n}",
+384,
+161,
+64.23
+],
+"f1e815164625056846e21d7c": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd Example Stores\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Synthetic Sample\",\n  \"buyer_gstin\": null,\n  \"invoice_number\": \"SB/26-27/4649\",\n  \"invoice_date\": \"13-10-2026\",\n  \"subtotal\": \"10,72,891.95\",\n  \"tax\": \"193,120.56\",\n  \"total\": \"12,66,012.51\"\n}",
+397,
+142,
+34.67
+],
+"f6e334b6f378c157b2f744d8": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Example Stores\",\n  \"buyer_gstin\": \"27SYBVT8765K1Z8\",\n  \"invoice_number\": \"INV/26-27/4685\",\n  \"invoice_date\": \"08 November 2026\",\n  \"subtotal\": \"Rs. 21,351.44\",\n  \"tax\": \"Rs. 3,843.26\",\n  \"total\": \"Rs. 25,194.70\"\n}",
+365,
+151,
+34.29
+]
+},
+"model": "qwen3:1.7b"
+}

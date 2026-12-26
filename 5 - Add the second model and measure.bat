@@ -28,6 +28,9 @@ if errorlevel 1 (
 echo Reading new layouts with Granite. Saved answers are reused, so the second time is quick.
 .venv\Scripts\python -m evals.run --record-second --gate > logs\evals-v2.txt 2>&1
 type logs\evals-v2.txt
+.venv\Scripts\python -m evals.invoices --gate > logs\invoices.txt 2>&1
+type logs\invoices.txt
+.venv\Scripts\python -m evals.report --machine "2-core CPU, saved answers" > logs\report.txt 2>&1
 .venv\Scripts\python -m evals.attacks --record-second > logs\attacks-v2.txt 2>&1
 type logs\attacks-v2.txt
 .venv\Scripts\python -m loan_file_agent.demo --record-second > logs\demo-v2.txt 2>&1

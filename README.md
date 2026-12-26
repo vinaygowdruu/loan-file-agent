@@ -23,7 +23,7 @@ With Docker: `docker build -t loan-file-agent .`, then `docker run -p 127.0.0.1:
 
 ## Version 2, in progress
 
-Goal: a person should confirm fewer values, without one wrong value being accepted. Finished so far: a second model from another family (Granite 4 Micro) and proof rules. See the [requirements](docs/v2-requirements.md) and the [design](docs/v2-design.md).
+Goal: a person should confirm fewer values, without one wrong value being accepted. Finished so far: a second model from another family (Granite 4 Micro), proof rules, GST invoices, a check of every scan, and a report for every field. See the [requirements](docs/v2-requirements.md) and the [design](docs/v2-design.md).
 
 Same 32 practice files, small models only:
 
@@ -35,6 +35,16 @@ Same 32 practice files, small models only:
 | Right overall suggestion | 28 of 32 | **31 of 32** |
 | Attacks that fooled the checks | 1 of 18 | **0 of 18** |
 | New test: one false line per sensitive value | not tested | 0 of 34 accepted, though 9 fooled every reader |
+
+**Invoices** (24 made up, half on layouts the patterns do not know):
+
+| | |
+|---|---|
+| Values accepted without a person | 202 of 240, **0 wrong** |
+| Values for a person, per invoice of 10 | 0.6 on known layouts, 2.6 on new ones |
+| Number cells read from the tables of goods, up to two pages long | 984 of 984 |
+
+Every field, with time per document: [practice report](evals/reports/practice.md).
 
 **These are practice results.** The rules were built on these files, so they are flattering. The real result will come from new documents that nobody has tuned to.
 

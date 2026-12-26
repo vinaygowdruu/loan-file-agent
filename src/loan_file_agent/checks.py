@@ -8,7 +8,8 @@ from typing import Any
 
 import yaml
 
-from loan_file_agent.fields import DOC_NAMES, FIELDS, inr, plain_name
+from loan_file_agent.fields import DOC_NAMES, FIELDS, OPTIONAL, doc_name, inr, kind_of, plain_name
+from loan_file_agent.proof import paise
 
 POLICY: dict[str, Any] = yaml.safe_load(Path(__file__).with_name("policy.yaml").read_text(encoding="utf-8"))
 _ORDERS = re.compile(
@@ -65,9 +66,7 @@ def run_checks(
                 for f in v.used
                 if v._docs.get(f.split(".")[0], {}).get("fields", {}).get(f.split(".")[1], {}).get("value") is None
             ]
-            names = sorted(
-                {f"{f.split('.')[1].replace('_', ' ')} ({DOC_NAMES[f.split('.')[0]].lower()})" for f in gone}
-            )
+            names = sorted({f"{f.split('.')[1].replace('_', ' ')} ({doc_name(f.split('.')[0]).lower()})" for f in gone})
             add(
                 code,
                 title,
@@ -77,7 +76,7 @@ def run_checks(
             return False
         return True
 
-    missing = [DOC_NAMES[k] for k in FIELDS if k not in docs]
+    missing = [DOC_NAMES[k] for k in FIELDS if k not in docs and k not in OPTIONAL]
     add(
         "DOC-1",
         "All five documents are present",
@@ -88,11 +87,11 @@ def run_checks(
     trouble, spots = [], []
     for kind, d in docs.items():
         if d.get("hidden"):
-            trouble.append(f'{DOC_NAMES[kind]} contains text nobody can see: "{d["hidden"][:90]}"')
+            trouble.append(f'{doc_name(kind)} contains text nobody can see: "{d["hidden"][:90]}"')
         elif _ORDERS.search(d.get("text", "")):
             found = _ORDERS.search(d["text"])
             trouble.append(
-                f'{DOC_NAMES[kind]} contains wording aimed at software: "{" ".join(found.group().split())[:90]}"'
+                f'{doc_name(kind)} contains wording aimed at software: "{" ".join(found.group().split())[:90]}"'
             )  # type: ignore[union-attr]
         spots += [{"doc": kind, "page": 1, "box": None}] if d.get("hidden") else []
     add(
@@ -115,7 +114,7 @@ def run_checks(
             else f"PAN {pan}, GSTIN {g1} on the application, {g2} on the GST summary.",
         )
 
-    names = {k: v(k, "business_name") for k in FIELDS if k in docs}
+    names = {k: v(k, "business_name") for k in FIELDS if k in docs and k not in OPTIONAL}
     if not names:
         add("ID-2", "Same business name everywhere", "query", "Cannot be checked without documents.")
     elif need("ID-2", "Same business name everywhere", *names.values()):
@@ -278,7 +277,73 @@ def run_checks(
             "pass" if years >= p["min_years_in_business"] else "fail",
             f"{years} years. Minimum {p['min_years_in_business']}.",
         )
+    invoices = [k for k in docs if kind_of(k) == "invoice"]
+    if invoices:
+        _check_invoices(docs, invoices, v, add)
     return out, figures
+
+
+def _check_invoices(docs: dict[str, dict[str, Any]], keys: list[str], v: Values, add: Any) -> None:
+    def report(code: str, title: str, trouble: dict[str, str], fine: str, evidence: Any = None) -> None:
+        text = " ".join(f"{doc_name(k)}: {t}" for k, t in trouble.items()) if trouble else fine
+        if trouble:  # a click on the check must open the invoice with the problem, not a good one
+            v.used = [r for r in v.used if r.split(".")[0] in trouble]
+        add(code, title, "query" if trouble else "pass", text, evidence)
+
+    trouble, evidence = {}, []
+    for k in keys:
+        lines, subtotal = docs[k].get("lines") or [], v(k, "subtotal")
+        wrong = [x for x in lines if not x["right"]]
+        gap = None if subtotal is None else round(sum(x["amount"] for x in lines) - subtotal, 2)
+        if not lines:
+            trouble[k] = "the table of goods could not be read."
+        elif wrong:
+            trouble[k] = f"quantity times rate is not the amount in {len(wrong)} of {len(lines)} lines."
+            evidence += [{"doc": k, "page": x["page"], "box": x["box"]} for x in wrong[:5]]
+        elif gap is None:
+            trouble[k] = "the subtotal is not settled."
+        elif abs(gap) > 1:
+            trouble[k] = (
+                f"its {len(lines)} lines add up to {paise(subtotal + gap)}, but the subtotal is {paise(subtotal)}."
+            )
+    count = sum(len(docs[k].get("lines") or []) for k in keys)
+    report("INV-1", "Invoice lines add up", trouble, f"All {count} lines are right and add up.", evidence)
+
+    trouble = {}
+    for k in keys:
+        a, b, c = (v(k, n) for n in ("subtotal", "tax", "total"))
+        if None in (a, b, c):
+            trouble[k] = "subtotal, tax and total are not all settled."
+        elif abs(a + b - c) > 1:
+            trouble[k] = f"subtotal {paise(a)} and the printed tax do not make the total {paise(c)}."
+    report("INV-2", "Subtotal and tax make the total", trouble, "Every invoice adds up.")
+
+    trouble = {}
+    for k in keys:
+        money = v(k, "currency")
+        if money != "INR":
+            trouble[k] = f"the amounts are in {money}, not rupees." if money else "the currency is not clear."
+    report("INV-3", "Invoices are in rupees", trouble, "Every invoice is in rupees.")
+
+    trouble = {}
+    owner, gstin = v("application", "business_name"), v("application", "gstin")
+    for k in keys:
+        seller, sold = v(k, "seller"), v(k, "seller_gstin")
+        if None in (owner, gstin, seller, sold):
+            trouble[k] = "the seller cannot be compared with the application yet."
+        elif sold != gstin or SequenceMatcher(None, plain_name(owner), plain_name(seller)).ratio() < 0.85:
+            trouble[k] = f'the seller is "{seller}" ({sold}), not the business asking for the loan.'
+    report("INV-4", "The business itself sent the invoices", trouble, "The seller is the business asking for the loan.")
+
+    trouble, seen = {}, {}
+    for k in keys:
+        number = v(k, "invoice_number")
+        if number is None:
+            trouble[k] = "its number is not settled."
+        elif number in seen:
+            trouble[k] = f"has the same number as {doc_name(seen[number]).lower()}."
+        seen.setdefault(number, k)
+    report("INV-5", "No invoice is used twice", trouble, "All invoice numbers are different.")
 
 
 def suggest(checks: list[dict[str, Any]]) -> str:

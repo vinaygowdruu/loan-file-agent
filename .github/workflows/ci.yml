@@ -14,5 +14,7 @@ jobs:
       - run: pytest
       - name: Quality gate (saved model answers)
         run: python -m evals.run --gate
+      - name: Invoice gate (saved model answers)
+        run: python -m evals.invoices --gate
       - name: Attack gate (saved model answers)
         run: python -m evals.attacks

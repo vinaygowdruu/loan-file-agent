@@ -18,6 +18,12 @@
 95,
 18.18
 ],
+"07efb0bd05cd6a5158181784": [
+"{\n  \"business_name\": \"Malnad Furniture Pvt Ltd\",\n  \"period_from\": \"01/06/2026\",\n  \"period_to\": \"30/11/2026\"\n}",
+564,
+49,
+12.36
+],
 "11901e0b9ad08169b071260e": [
 "{\"business_name\": \"ChamundiAutoPartsLLP\", \"score\": \"783\", \"active_emi\": \"Rs.49,900.00\", \"overdue\": \"Rs.0.00\"}",
 227,
@@ -41,6 +47,12 @@
 341,
 102,
 23.24
+],
+"1bad89fd44522fb222503742": [
+"{\n  \"business_name\": \"Malnad Furniture Pvt Ltd\",\n  \"gstin\": \"29NVJPD9942H1Z9\",\n  \"turnover\": \"Rs. 3,67,96,400.00\"\n}",
+292,
+59,
+9.31
 ],
 "2113b244ddb9d33ef0919fd9": [
 "{\"business_name\": \"Tunga Ceramics Enterprises\", \"period_from\": \"01-Jun-2026\", \"period_to\": \"30-Nov-2026\"}",
@@ -72,6 +84,12 @@
 41,
 9.17
 ],
+"43c2cf8e7add451db92e3cb6": [
+"{\n  \"business_name\": \"Malnad Furniture Pvt Ltd\",\n  \"score\": \"790\",\n  \"active_emi\": \"Rs. 44,500.00\",\n  \"overdue\": \"Rs. 0.00\"\n}",
+234,
+58,
+14.33
+],
 "4732add040c13890bc2e0495": [
 "{\"business_name\": \"Chamundi Textiles LLP\", \"sales\": \"Rs. 1,92,67,300.00\", \"net_profit\": \"Rs. 18,62,300.00\", \"depreciation\": \"Rs. 2,36,100.00\", \"interest\": \"Rs. 2,79,000.00\"}",
 310,
@@ -89,6 +107,12 @@
 268,
 49,
 9.76
+],
+"6886856120d6519655b2c54f": [
+"{\n  \"seller\": \"Malnad Furniture Pvt Ltd\",\n  \"seller_gstin\": \"29NVJPD9942H1Z9\",\n  \"buyer\": \"Example Stores\",\n  \"buyer_gstin\": \"27HHSKD5904K1Z7\",\n  \"invoice_number\": \"KT/26-27/3120\",\n  \"invoice_date\": \"14/11/2026\",\n  \"subtotal\": \"Rs. 97,149.88\",\n  \"tax\": \"Rs. 17,486.98\",\n  \"total\": \"Rs. 1,14,636.86\"\n}",
+377,
+156,
+41.27
 ],
 "7052be9858c1bea51080f7a2": [
 "{\"business_name\": \"Lotus Auto Parts Enterprises\", \"gstin\": \"29YWDCS1749H1Z9\", \"turnover\": \"32587942\"}",
@@ -132,11 +156,23 @@
 51,
 11.84
 ],
+"932da600445be9f5375319e2": [
+"{\n  \"business_name\": \"Malnad Furniture Pvt Ltd\",\n  \"sales\": \"Rs. 3,77,91,100.00\",\n  \"net_profit\": \"Rs. 28,96,500.00\",\n  \"depreciation\": \"Rs. 7,26,700.00\",\n  \"interest\": \"Rs. 3,13,500.00\"\n}",
+318,
+102,
+16.24
+],
 "a4c18b74e558f70541266059": [
 "{\"business_name\": \"Tunga Ceramics Enterprises\", \"sales\": \"3,99,15,900\", \"net_profit\": \"31,91,500\", \"depreciation\": \"11,59,400\", \"interest\": \"3,14,000\"}",
 276,
 71,
 14.8
+],
+"a8d6c39c5f672b5a49b5c02a": [
+"{\n  \"business_name\": \"Malnad Furniture Pvt Ltd\",\n  \"pan\": \"NVJPD9942H\",\n  \"gstin\": \"29NVJPD9942H1Z9\",\n  \"application_date\": \"18/12/2026\",\n  \"loan_amount\": \"Rs. 58,50,000.00\",\n  \"tenure_months\": \"use\",\n  \"declared_emi\": \"Rs. 44,500.00\",\n  \"years_in_business\": \"use\"\n}",
+362,
+127,
+26.99
 ],
 "abc1f4307dae69fcbea7dcd4": [
 "{\"business_name\": \"Chamundi Textiles LLP\", \"pan\": \"NBDCH1108X\", \"gstin\": \"29NBDCH1108X1Z6\", \"application_date\": \"03/12/2026\", \"loan_amount\": \"Rs. 18,00,000.00\", \"tenure_months\": \"48\", \"declared_emi\": \"Rs. 22,100.00\", \"years_in_business\": \"14\"}",
@@ -167,6 +203,12 @@
 340,
 99,
 21.31
+],
+"e1d4c70cb8c80ece85f97e82": [
+"{\n  \"seller\": \"Malnad Furniture Pvt Ltd\",\n  \"seller_gstin\": \"29NVJPD9942H1Z9\",\n  \"buyer\": \"Demo Retail Mart\",\n  \"buyer_gstin\": \"27HEPPJ4626K1Z1\",\n  \"invoice_number\": \"KT/26-27/4298\",\n  \"invoice_date\": \"03-Oct-2026\",\n  \"subtotal\": \"Rs. 1,69,254.31\",\n  \"tax\": \"Rs. 15,232.89\",\n  \"total\": \"Rs. 2,08,720.09\"\n}",
+393,
+157,
+40.68
 ],
 "ee6bbf5c1eb8e0371c8b617b": [
 "{\"business_name\": \"Hemavati Plastics LLP\", \"sales\": \"223.29\", \"net_profit\": \"17.64\", \"depreciation\": \"2.67\", \"interest\": \"3.75\"}",

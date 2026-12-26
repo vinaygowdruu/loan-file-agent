@@ -41,7 +41,7 @@ h1{font-size:22px;margin:0;line-height:1.2}h2{font-size:15px;margin:0 0 8px}p{ma
 .figs span{display:block;font-size:13px;color:var(--soft)}.figs b{font-size:17px;font-weight:600}
 section{margin-bottom:26px}section>p+p{margin-top:8px}
 .check{display:grid;grid-template-columns:62px 1fr;gap:10px;width:100%;text-align:left;border:0;border-top:1px solid var(--line);border-radius:0;padding:9px 4px}
-.check.proven{grid-template-columns:1fr}.check:hover{background:var(--bg)}.check small{display:block;font-size:14px;color:var(--soft)}
+.how{padding:0 0 8px;max-width:640px}.check.proven{grid-template-columns:1fr}.check:hover{background:var(--bg)}.check small{display:block;font-size:14px;color:var(--soft)}
 details summary{cursor:pointer;padding:9px 4px;border-top:1px solid var(--line);color:var(--act);font-weight:600}
 .val{display:grid;grid-template-columns:150px 1fr auto;gap:10px;align-items:center;padding:5px 0}
 .val label{font-size:14px}.val button{padding:5px 9px;font-size:13px}.val small{grid-column:2/4;color:var(--bad)}
@@ -66,6 +66,8 @@ const DOC={application:"Application",bank_statement:"Bank statement",gst_summary
 const SAY={within_policy:["Within policy","Every check passed. The decision is yours."],needs_information:["Needs information","Some points must be settled before this file can be judged."],outside_policy:["Outside policy","The figures are settled, and at least one limit is not met."]};
 SAY.confirm_values=["Confirm values first","The checks pass only if the values below are right. Compare them with the documents."];
 const view=(s,n)=>s==="within_policy"&&n?"confirm_values":s;
+const docName=k=>cur?.names?.[k]||DOC[k]||k;
+const exact=n=>n==null?"–":n%1?"Rs "+n.toLocaleString("en-IN",{minimumFractionDigits:2,maximumFractionDigits:2}):rs(n);
 const RES={pass:"OK",query:"Ask",fail:"Fails"},OUT={sanction:"Sanctioned",decline:"Declined",ask_customer:"Sent back to customer"};
 const LABEL={pan:"PAN",gstin:"GSTIN",declared_emi:"Declared EMI",active_emi:"Active EMI",score:"Credit score"};
 const nice=s=>LABEL[s]||(s[0].toUpperCase()+s.slice(1)).replaceAll("_"," ");
@@ -78,8 +80,8 @@ async function open_(id){cur=await(await api("/files/"+id)).json();shown=null;dr
 function marks(c){const m=c.evidence.filter(e=>e.box).map(e=>({doc:e.doc,page:e.page,box:e.box}));for(const r of c.fields){const[d,n]=r.split("."),f=cur.docs[d]?.fields[n];if(f?.box)m.push({doc:d,page:f.page,box:f.box})}return m}
 function source(c){const m=marks(c);const d=m[0]?.doc||c.evidence[0]?.doc||c.fields.map(f=>f.split(".")[0]).find(x=>cur.docs[x]);if(d)show(d,m)}
 async function show(kind,m){const d=cur.docs[kind];if(!d)return;const has=new Set(m.map(x=>x.doc));
- $("#tabs").replaceChildren(...Object.keys(cur.docs).map(k=>el("button",{"aria-pressed":k===kind,onclick:()=>show(k,m)},DOC[k]+(has.has(k)&&k!==kind?" •":"")+(cur.docs[k].scanned?" (scan)":""))));
- const id=cur.id;if(shown!==id+kind){shown=id+kind;$("#pages").replaceChildren();for(let p=1;p<=d.pages;p++){const box=el("div",{class:"page","data-p":p}),img=el("img",{alt:`${DOC[kind]}, page ${p}`});box.append(img);$("#pages").append(box);const load=api(`/files/${id}/documents/${d.position}/pages/${p}`).then(r=>r.blob()).then(b=>{img.src=URL.createObjectURL(b);return img.decode()}).catch(()=>{});box.ready=load}}
+ $("#tabs").replaceChildren(...Object.keys(cur.docs).map(k=>el("button",{"aria-pressed":k===kind,onclick:()=>show(k,m)},docName(k)+(has.has(k)&&k!==kind?" •":"")+(cur.docs[k].scanned?" (scan)":""))));
+ const id=cur.id;if(shown!==id+kind){shown=id+kind;$("#pages").replaceChildren();for(let p=1;p<=d.pages;p++){const box=el("div",{class:"page","data-p":p}),how=d.routes?.[p-1],img=el("img",{alt:`${docName(kind)}, page ${p}`});box.append(img);if(how?.route==="ocr")$("#pages").append(el("p",{class:"muted how"},`Page ${p} was read with OCR, ${Math.round(how.quality*100)}% sure. ${how.reason}.`+(how.unread>.05?` About ${Math.round(how.unread*100)}% of the print could not be read.`:"")));$("#pages").append(box);const load=api(`/files/${id}/documents/${d.position}/pages/${p}`).then(r=>r.blob()).then(b=>{img.src=URL.createObjectURL(b);return img.decode()}).catch(()=>{});box.ready=load}}
  document.querySelectorAll(".hl").forEach(x=>x.remove());let first;
  for(const x of m.filter(x=>x.doc===kind)){const pg=$(`.page[data-p="${x.page}"]`);if(!pg)continue;const[a,b,c,e]=x.box,h=el("div",{class:"hl"});h.style.cssText=`left:${a*100-.4}%;top:${b*100-.2}%;width:${(c-a)*100+.8}%;height:${(e-b)*100+.4}%`;pg.append(h);first??=h}
  if(first){await Promise.all([...document.querySelectorAll(".page")].map(p=>p.ready));first.scrollIntoView({block:"center"})}}
@@ -87,13 +89,13 @@ function check(c){return el("button",{class:"check",onclick:()=>source(c)},el("s
 function confirmBox(){if(!cur.confirm.length||cur.decision)return null;const by={};for(const r of cur.confirm){const[d,n]=r.split(".");(by[d]??=[]).push(n)}
  return el("section",{},el("h2",{},`${cur.confirm.length} ${cur.confirm.length>1?"values":"value"} to confirm`),el("p",{class:"muted"},"Two readers did not prove these. Compare each with the document, and look for lines that were added."),el("br"),
  ...Object.entries(by).map(([d,ns])=>{const err=el("p",{class:"err",role:"alert"}),ins={};
-  const rows=ns.map(n=>{const f=cur.docs[d].fields[n],k=cur.kinds[d][n].kind,i=ins[n]=el("input",{id:d+n,value:f.value==null?"":k==="money"?rs(f.value):f.value});
+  const rows=ns.map(n=>{const f=cur.docs[d].fields[n],k=cur.kinds[d][n].kind,i=ins[n]=el("input",{id:d+n,value:f.value==null?"":k==="money"?exact(f.value):f.value});
    const why=f.status==="unproven"?null:f.why;
    return el("div",{class:"val"},el("label",{htmlFor:d+n},nice(n)),i,el("button",{type:"button",onclick:()=>show(d,f.options.length?f.options.map(o=>({doc:d,page:o.page,box:o.box})):[])},"Show"),why?el("small",{},why):null)});
   return el("form",{class:"group",onsubmit:async e=>{e.preventDefault();try{const values={};for(const n of ns)if(ins[n].value.trim())values[d+"."+n]=ins[n].value;await send(`/files/${cur.id}/values`,{values});const y=$("#case").scrollTop;cur=await(await api("/files/"+cur.id)).json();draw();$("#case").scrollTop=y;list()}catch(x){err.textContent=x.message}}},
-   el("div",{class:"row"},el("b",{},DOC[d]),el("button",{class:"main"},"These are correct")),...[...new Set(ns.map(n=>cur.docs[d].fields[n]).filter(f=>f.status==="unproven").map(f=>f.why))].map(t=>el("p",{class:"muted"},t+".")),...rows,err)}))}
+   el("div",{class:"row"},el("b",{},docName(d)),el("button",{class:"main"},"These are correct")),...[...new Set(ns.map(n=>cur.docs[d].fields[n]).filter(f=>f.status==="unproven").map(f=>f.why))].map(t=>el("p",{class:"muted"},t+".")),...rows,err)}))}
 function provenBox(){const rows=Object.entries(cur.docs).flatMap(([d,x])=>Object.entries(x.fields).filter(([,f])=>f.proof).map(([n,f])=>({d,n,f})));if(!rows.length)return null;
- return el("details",{},el("summary",{},`${rows.length} ${rows.length>1?"values":"value"} accepted, with proof`),...rows.map(({d,n,f})=>el("button",{class:"check proven",onclick:()=>show(d,f.box?[{doc:d,page:f.page,box:f.box}]:[])},el("span",{},el("b",{},`${nice(n)}: ${cur.kinds[d][n].kind==="money"?rs(f.value):f.value}`),el("small",{},`${DOC[d]}. ${f.proof}`)))))}
+ return el("details",{},el("summary",{},`${rows.length} ${rows.length>1?"values":"value"} accepted, with proof`),...rows.map(({d,n,f})=>el("button",{class:"check proven",onclick:()=>show(d,f.box?[{doc:d,page:f.page,box:f.box}]:[])},el("span",{},el("b",{},`${nice(n)}: ${cur.kinds[d][n].kind==="money"?exact(f.value):f.value}`),el("small",{},`${docName(d)}. ${f.proof}`)))))}
 function decisionBox(){if(cur.decision){const d=cur.decision;return el("section",{},el("h2",{},"Decision"),el("p",{},el("b",{},OUT[d.outcome])," by "+d.by+". "+d.reason),d.against_suggestion?el("p",{class:"muted"},"This goes against the suggestion, and the log says so."):null)}
  const why=el("textarea",{rows:2,id:"why"}),err=el("p",{class:"err",role:"alert"}),block=cur.confirm.length||cur.checks.some(c=>c.result==="query");
  const go=o=>async()=>{try{await send(`/files/${cur.id}/decision`,{outcome:o,reason:why.value.trim()});await open_(cur.id)}catch(x){err.textContent=why.value.trim().length<10?"Write a reason of at least 10 characters":x.message}};

@@ -14,7 +14,7 @@ from langgraph.types import Command
 from pydantic import BaseModel, Field
 
 from loan_file_agent.checks import POLICY
-from loan_file_agent.fields import FIELDS, parse
+from loan_file_agent.fields import FIELDS, doc_name, kind_of, parse
 from loan_file_agent.readers import Model, model_from_env
 from loan_file_agent.reading import render
 from loan_file_agent.store import Store
@@ -35,7 +35,7 @@ class Decision(BaseModel):
 
 def create_app(folder: Path, model: Model | None, keys: dict[str, str], second: Model | None = None) -> FastAPI:
     """keys: officer key -> officer name."""
-    app = FastAPI(title="Loan file agent", version="2.0.0a1")
+    app = FastAPI(title="Loan file agent", version="2.0.0a2")
     store = Store(folder)
     saver = SqliteSaver(sqlite3.connect(folder / "workflow.db", check_same_thread=False))
     graph = build(store, model, saver, second)
@@ -129,7 +129,7 @@ def create_app(folder: Path, model: Model | None, keys: dict[str, str], second: 
     def one(file_id: str, who: Who) -> dict[str, Any]:
         s = load(file_id)
         docs = {k: {x: y for x, y in d.items() if x != "text"} for k, d in s["docs"].items()}
-        kinds = {k: {n: {"kind": v[0]} for n, v in f.items()} for k, f in FIELDS.items()}
+        kinds = {k: {n: {"kind": v[0]} for n, v in FIELDS[kind_of(k)].items()} for k in docs}
         return {
             **{
                 k: s.get(k)
@@ -138,6 +138,7 @@ def create_app(folder: Path, model: Model | None, keys: dict[str, str], second: 
             "id": file_id,
             "docs": docs,
             "kinds": kinds,
+            "names": {k: doc_name(k) for k in docs},
             "audit": store.audit(file_id),
         }
 
@@ -162,7 +163,7 @@ def create_app(folder: Path, model: Model | None, keys: dict[str, str], second: 
             kind, _, name = ref.partition(".")
             if not known_field(ref) or kind not in s["docs"]:
                 raise HTTPException(422, f"Unknown field {ref}")
-            value = parse(FIELDS[kind][name][0], printed)
+            value = parse(FIELDS[kind_of(kind)][name][0], printed)
             if value is None:
                 raise HTTPException(422, f"Cannot understand the value for {name.replace('_', ' ')}")
             clean[ref] = value

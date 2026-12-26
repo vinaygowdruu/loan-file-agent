@@ -57,7 +57,7 @@ PDF
 Router, for each page ---- why it chose is saved
  |-- has text ----------> read text
  |-- scan --------------> OCR, with a quality score
- |-- poor scan ---------> person (vision reader only if it earns its place, section 8)
+ |-- poor scan ---------> person: OCR unsure, print skipped, or too few dots per inch
  v
 Readers
  |-- known layout ------> patterns + model 1
@@ -82,6 +82,7 @@ Checks in code, then the credit officer decides
 
 - **Why loan amount is ordinary:** the applicant fills in the application, so a false line there gains nothing over simply writing a different number.
 - **Active EMI** may be accepted on a new layout if the credit report, the application and the bank statement all show the same amount.
+- **A name must be whole.** Added after task 3: both models joined a seller and a buyer from two columns into one name, and both kept half of a name that was split over two lines. Such a name goes to a person.
 - **A wrong sum is never repaired.** The value goes to a person.
 - **A model's own confidence is stored nowhere and used nowhere.**
 - **More than one candidate:** if a page shows two different amounts for one sensitive value, neither is used and the person sees both. This also applies to known layouts. It looks for words such as "overdue" or "profit", so an unusual wording can be missed. On a new layout the person is asked anyway.
@@ -103,6 +104,8 @@ A loan file may have any number of invoices. Fields: seller, buyer, both GSTINs,
 Invoices are optional, so a version 1 loan file still works.
 
 **Tables:** the bank statement keeps its own code. For invoice lines we compare a small reader of our own with Docling in task 3, and keep the one with more correct cells. Docling turns a document into text and tables. It does not pick out fields, so it cannot be the second reader by itself. It has **not** been tested yet.
+
+*Update after task 3: on 12 practice invoices, Docling read every cell of a table it noticed, but it noticed the whole table in only 4 of the 12. These tables have no borders. Our own reader got every cell of all 24 invoices, although it was built on these layouts and Docling was not. We keep our own reader.*
 
 ## 6. What we store for each value
 

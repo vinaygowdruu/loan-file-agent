@@ -9,6 +9,7 @@ from typing import Any
 import pdfplumber
 import pypdfium2
 
+Word = tuple[str, float, float, float, float]  # text, x0, top, x1, bottom as 0..1
 MIN_FONT = 4.0  # points; nobody can read smaller print
 MAX_PAGES = 40
 
@@ -20,6 +21,11 @@ class Page:
     text: str
     scanned: bool = False
     hidden: str = ""
+    route: str = "text"  # text or ocr
+    reason: str = "The page has printed text"
+    quality: float = 1.0  # how sure OCR was, 0 to 1
+    unread: float = 0.0  # share of the print that OCR did not return
+    dpi: int = 0  # dots per inch of the scan, 0 for printed text
 
 
 @dataclass
@@ -71,7 +77,22 @@ _ocr: Any = None
 _pdfium = threading.RLock()  # PDFium crashes the whole process if two threads use it at once
 
 
-def _ocr_words(data: bytes, index: int) -> list[tuple[str, float, float, float, float]]:
+def _unread(gray: Any, boxes: list[Word]) -> float:
+    """Share of the dark ink on the page that lies outside everything OCR returned.
+
+    OCR can skip a whole line and still be sure about the rest, so its own confidence does not show this."""
+
+    h, w = gray.shape
+    ink = gray < 128
+    # Long straight lines are borders, not print.
+    ink &= (ink.sum(axis=1) < 0.6 * w)[:, None] & (ink.sum(axis=0) < 0.3 * h)[None, :]
+    total = int(ink.sum())
+    for _, x0, top, x1, bottom in boxes:
+        ink[max(0, int(top * h) - 4) : int(bottom * h) + 4, max(0, int(x0 * w) - 6) : int(x1 * w) + 6] = False
+    return round(float(ink.sum()) / total, 3) if total else 0.0
+
+
+def _ocr_words(data: bytes, index: int) -> tuple[list[Word], float, float]:
     global _ocr
     if _ocr is None:
         from rapidocr_onnxruntime import RapidOCR
@@ -83,8 +104,10 @@ def _ocr_words(data: bytes, index: int) -> list[tuple[str, float, float, float, 
 
     result, _ = _ocr(np.asarray(image))
     w, h = image.size
-    words = []
-    for box, text, _score in result or []:
+    words: list[Word] = []
+    sure = letters = 0.0
+    for box, text, score in result or []:
+        sure, letters = sure + float(score) * len(text), letters + len(text)
         x0, x1 = min(p[0] for p in box) / w, max(p[0] for p in box) / w
         y0, y1 = min(p[1] for p in box) / h, max(p[1] for p in box) / h
         parts, total, at = text.split(), max(len(text), 1), 0
@@ -92,7 +115,27 @@ def _ocr_words(data: bytes, index: int) -> list[tuple[str, float, float, float, 
             at = text.index(part, at)
             words.append((part, x0 + (x1 - x0) * at / total, y0, x0 + (x1 - x0) * (at + len(part)) / total, y1))
             at += len(part)
-    return words
+    unread = _unread(np.asarray(image.convert("L")).copy(), words)
+    return words, round(sure / letters, 3) if letters else 0.0, unread
+
+
+def _dpi(page: Any) -> int:
+    """Of the largest picture on the page."""
+    big = max(page.images, key=lambda i: i["x1"] - i["x0"])
+    return round(big["srcsize"][0] / max(big["x1"] - big["x0"], 1) * 72)
+
+
+def _route(page: Any, visible: str) -> tuple[str, str]:
+    """Text or OCR? A page that is mostly a picture is read as a picture, whatever text lies under it."""
+    area = float(page.width) * float(page.height)
+    picture = max(((i["x1"] - i["x0"]) * (i["bottom"] - i["top"]) for i in page.images), default=0) / area
+    if not page.chars and page.images:
+        return "ocr", "The page is a picture without text"
+    if picture > 0.6:
+        return "ocr", "The page is a picture. Text stored under it may differ from what people see, so it is not used"
+    if picture > 0.25 and len(visible.strip()) < 60:
+        return "ocr", "Almost all of the page is in a picture"
+    return "text", "The page has printed text"
 
 
 def read_pdf(name: str, data: bytes) -> Doc:
@@ -109,11 +152,25 @@ def read_pdf(name: str, data: bytes) -> Doc:
             ]
             unseen = page.filter(lambda o: o["object_type"] == "char" and not _visible(o))
             hidden = " ".join((unseen.extract_text() or "").split()) if unseen.chars else ""
-            scanned = not page.chars and bool(page.images)
-            if scanned:
-                words = _ocr_words(data, i)
+            route, reason = _route(page, " ".join(w[0] for w in words))
+            quality, unread = 1.0, 0.0
+            if route == "ocr":
+                words, quality, unread = _ocr_words(data, i)
             text = "\n".join(" ".join(v[0] for v in row) for row in lines(words))
-            doc.pages.append(Page(i + 1, words, text, scanned, hidden))
+            doc.pages.append(
+                Page(
+                    i + 1,
+                    words,
+                    text,
+                    route == "ocr",
+                    hidden,
+                    route,
+                    reason,
+                    quality,
+                    unread,
+                    _dpi(page) if route == "ocr" else 0,
+                )
+            )
     return doc
 
 
@@ -123,6 +180,23 @@ _EDGE = ".:;,()/-"
 def _plain(text: str) -> str:
     s = re.sub(r"\s+", "", text).lower().strip(_EDGE)
     return s.replace(",", "") if re.search(r"\d", s) else s  # models sometimes drop the commas
+
+
+def _find_joined(doc: Doc, printed: str) -> dict[str, Any] | None:
+    """Scans join words: 'Rs.1,04,240.10' or 'dated23-11-2026.'. The value must still be whole:
+    '240.10' or '104,240' inside that number is not a match."""
+    want = re.sub(r"\s+", "", printed).strip(_EDGE)
+    want = re.sub(r"^Rs\.?(?=\d)", "", want, flags=re.I)
+    if len(want) < 6 or not re.search(r"\d", want):
+        return None
+    before = r"(?:(?<=[Rr]s\.)|(?<![\d.,/-]))" if want[0].isdigit() else r"(?<![A-Z\d/-])"
+    rx = re.compile(before + re.escape(want) + r"(?![\dA-Z]|[.,/-]\d)")
+    for page in doc.pages:
+        if page.scanned:
+            for text, x0, top, x1, bottom in page.words:
+                if rx.search(text):
+                    return {"page": page.number, "box": [round(b, 4) for b in (x0, top, x1, bottom)]}
+    return None
 
 
 def find(doc: Doc, printed: str) -> dict[str, Any] | None:
@@ -147,7 +221,7 @@ def find(doc: Doc, printed: str) -> dict[str, Any] | None:
                         return {"page": page.number, "box": [round(b, 4) for b in box]}
                     if len(_plain(got)) > len(want) + 4:
                         break
-    return None
+    return _find_joined(doc, printed)
 
 
 def render(data: bytes, page: int, scale: float = 1.7) -> bytes:

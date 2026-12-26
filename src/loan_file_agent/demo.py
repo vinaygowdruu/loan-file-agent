@@ -8,9 +8,11 @@ from pathlib import Path
 from loan_file_agent.api import create_app
 from loan_file_agent.readers import RECORDED, RECORDED_SECOND, Model, Recorded, model_from_env
 from loan_file_agent.synth import make_files
+from loan_file_agent.synth_invoice import make_invoice
 
 # (number, scenario, layout, scanned documents, label)
 DEMO = [
+    (507, "clean", "A", (), "7. Two invoices, one does not add up"),
     (502, "undeclared_loan", "D", (), "6. Model made up a PAN"),
     (501, "low_cover", "B", (), "5. Earnings too low"),
     (506, "undeclared_loan", "B", (), "4. Loan not declared"),
@@ -20,13 +22,25 @@ DEMO = [
 ]
 
 
+def papers(number: int, scenario: str, layout: str, scanned: tuple[str, ...]) -> tuple[str, list[tuple[str, bytes]]]:
+    case, files = make_files(number, scenario, layout, scanned)
+    pdfs = [(f"{k.replace('_', '-')}.pdf", b) for k, b in files.items()]
+    if number == 507:
+        owner = (case.truth["application"]["business_name"], case.truth["application"]["gstin"])
+        pdfs += [
+            ("invoice-1.pdf", make_invoice(1, "A", "clean", owner)[1]),
+            ("invoice-2.pdf", make_invoice(2, "B", "wrong_total", owner)[1]),
+        ]
+    return case.id, pdfs
+
+
 def load(folder: Path, model: Model | None, second: Model | None = None) -> int:
     app = create_app(folder, model, {}, second)
     if app.state.store.files():
         return 0
     for number, scenario, layout, scanned, label in DEMO:
-        case, files = make_files(number, scenario, layout, scanned)
-        app.state.start(label, [(f"{k.replace('_', '-')}.pdf", b) for k, b in files.items()], "demo", case.id)
+        file_id, pdfs = papers(number, scenario, layout, scanned)
+        app.state.start(label, pdfs, "demo", file_id)
     return len(DEMO)
 
 

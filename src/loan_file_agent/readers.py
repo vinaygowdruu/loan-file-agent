@@ -14,8 +14,8 @@ from typing import Any, Protocol
 
 import httpx
 
-from loan_file_agent.fields import DOC_NAMES, FIELDS, page_unit, parse, same, well_formed
-from loan_file_agent.proof import is_issuer, judge, known_layout, tidy_name
+from loan_file_agent.fields import BY_CODE, DOC_NAMES, FIELDS, page_unit, parse, same, well_formed
+from loan_file_agent.proof import is_issuer, judge, judge_currency, known_layout, tidy_name
 from loan_file_agent.reading import Doc, find
 
 PROMPT_VERSION = "extract-1"
@@ -26,6 +26,7 @@ _ID = r"([A-Z0-9]{10,15})"
 _DATE = r"(\d{2}[/-](?:\d{2}|[A-Za-z]{3})[/-]\d{4})"
 _NAME = r"([A-Z][^\n]{3,60})"
 _SEP = r"\s*[:\-]?\s*"
+_CUR = r"(?:[A-Z]{3}\s*)?"
 PATTERNS: dict[str, dict[str, str]] = {
     "application": {
         "business_name": rf"(?:Name of business|Applicant firm){_SEP}{_NAME}",
@@ -60,6 +61,17 @@ PATTERNS: dict[str, dict[str, str]] = {
         "active_emi": rf"(?:Monthly EMI, active loans|Total EMI){_SEP}{_AMT}",
         "overdue": rf"(?:Amount overdue|Overdue){_SEP}{_AMT}",
     },
+    "invoice": {
+        "seller": rf"(?:Seller|Supplier name){_SEP}{_NAME}",
+        "seller_gstin": rf"(?:Seller|Supplier) GSTIN{_SEP}{_ID}",
+        "buyer": rf"(?:Buyer|Customer name){_SEP}{_NAME}",
+        "buyer_gstin": rf"(?:Buyer|Customer) GSTIN{_SEP}{_ID}",
+        "invoice_number": rf"(?:Invoice number|Invoice No\.){_SEP}(\S+)",
+        "invoice_date": rf"(?:Invoice date|Date of invoice){_SEP}{_DATE}",
+        "subtotal": rf"(?:Subtotal|Taxable amount){_SEP}{_CUR}{_AMT}",
+        "tax": rf"GST 18%{_SEP}{_CUR}{_AMT}",
+        "total": rf"(?:Total payable|Grand total){_SEP}{_CUR}{_AMT}",
+    },
 }
 _TITLES = {
     "application": r"loan application|application for (?:a )?(?:business )?loan|request for (?:a )?(?:term |business )?loan",
@@ -67,13 +79,16 @@ _TITLES = {
     "gst_summary": r"\bgst (?:return|turnover|summary|annual)|gstr",
     "financials": r"profit (?:and|&) loss|statement of (?:profit|income)|results for the year",
     "credit_report": r"credit (?:information )?report|bureau report|credit history",
+    "invoice": r"^\s*(?:tax |gst |sales )?invoice\s*$|^\s*bill of supply\s*$",  # the whole line: other papers mention invoices
 }
 
 
 def classify(doc: Doc) -> str | None:
     """Document type from its heading. None when the heading is missing or unclear."""
     head = "\n".join(doc.text.split("\n")[:6])
-    hits = [k for k, rx in _TITLES.items() if re.search(rx.replace(" ", r"\s*"), head, re.I)]
+    hits = [k for k, rx in _TITLES.items() if re.search(rx.replace(" ", r"\s*"), head, re.I | re.M)]
+    if "invoice" in hits:
+        return "invoice"  # its rule wants the whole title line, so it is the surest
     return hits[0] if len(hits) == 1 else None
 
 
@@ -140,6 +155,7 @@ class Recorded:
         self._data = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"model": "", "answers": {}}
         if live:
             self._data["model"] = live.name
+        self.last_seconds = 0.0  # how long the real model took for the last answer
         self.name = f"{self._data['model']} (recorded)" if not live else live.name
 
     def chat(self, system: str, user: str, schema: dict[str, Any]) -> tuple[str, int, int]:
@@ -151,7 +167,7 @@ class Recorded:
             text, tokens_in, tokens_out = self._live.chat(system, user, schema)
             self._data["answers"][key] = [text, tokens_in, tokens_out, round(time.perf_counter() - started, 2)]
             self._path.write_text(json.dumps(self._data, indent=0, sort_keys=True), encoding="utf-8")
-        text, tokens_in, tokens_out, _ = self._data["answers"][key]
+        text, tokens_in, tokens_out, self.last_seconds = self._data["answers"][key]
         return text, tokens_in, tokens_out
 
 
@@ -182,16 +198,18 @@ def ask_json(model: Model, system: str, user: str, schema: dict[str, Any]) -> tu
     answer = json.loads(text)
     if not isinstance(answer, dict):
         raise ValueError("answer is not an object")
+    took = time.perf_counter() - started
     return answer, {
         "model": model.name,
         "tokens_in": tokens_in,
         "tokens_out": tokens_out,
-        "ms": round((time.perf_counter() - started) * 1000),
+        "ms": round(took * 1000),
+        "seconds": getattr(model, "last_seconds", None) or took,
     }
 
 
 def read_with_model(model: Model, kind: str, text: str) -> tuple[dict[str, str | None], dict[str, Any]]:
-    wanted = FIELDS[kind]
+    wanted = {k: v for k, v in FIELDS[kind].items() if v[0] not in BY_CODE}
     if kind == "bank_statement":
         text = "\n".join(text.split("\n")[:14])  # the table is read by code
     schema = {
@@ -227,6 +245,9 @@ def combine(
         readers = [("model", by_model), ("second model", by_second or {})]
     out: dict[str, dict[str, Any]] = {}
     for name, (value_kind, _) in FIELDS[kind].items():
+        if value_kind == "currency":
+            out[name] = judge_currency(doc)
+            continue
         options: list[dict[str, Any]] = []
         for reader, answers in readers:
             printed = answers.get(name)

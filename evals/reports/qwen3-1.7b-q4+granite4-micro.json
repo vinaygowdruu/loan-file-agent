@@ -416,5 +416,5313 @@
    "extra_flags": [],
    "to_confirm": 7
   }
+ ],
+ "values": [
+  {
+   "file": "LF-100",
+   "field": "application.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-100",
+   "field": "application.pan",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-100",
+   "field": "application.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-100",
+   "field": "application.application_date",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-100",
+   "field": "application.loan_amount",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-100",
+   "field": "application.tenure_months",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-100",
+   "field": "application.declared_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-100",
+   "field": "application.years_in_business",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-100",
+   "field": "bank_statement.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-100",
+   "field": "bank_statement.period_from",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-100",
+   "field": "bank_statement.period_to",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-100",
+   "field": "gst_summary.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-100",
+   "field": "gst_summary.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-100",
+   "field": "gst_summary.turnover",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-100",
+   "field": "financials.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-100",
+   "field": "financials.sales",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-100",
+   "field": "financials.net_profit",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-100",
+   "field": "financials.depreciation",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-100",
+   "field": "financials.interest",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-100",
+   "field": "credit_report.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-100",
+   "field": "credit_report.score",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-100",
+   "field": "credit_report.active_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-100",
+   "field": "credit_report.overdue",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-200",
+   "field": "application.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-200",
+   "field": "application.pan",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-200",
+   "field": "application.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-200",
+   "field": "application.application_date",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-200",
+   "field": "application.loan_amount",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-200",
+   "field": "application.tenure_months",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-200",
+   "field": "application.declared_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-200",
+   "field": "application.years_in_business",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-200",
+   "field": "bank_statement.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-200",
+   "field": "bank_statement.period_from",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-200",
+   "field": "bank_statement.period_to",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-200",
+   "field": "gst_summary.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-200",
+   "field": "gst_summary.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-200",
+   "field": "gst_summary.turnover",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-200",
+   "field": "financials.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-200",
+   "field": "financials.sales",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-200",
+   "field": "financials.net_profit",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-200",
+   "field": "financials.depreciation",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-200",
+   "field": "financials.interest",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-200",
+   "field": "credit_report.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-200",
+   "field": "credit_report.score",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-200",
+   "field": "credit_report.active_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-200",
+   "field": "credit_report.overdue",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-101",
+   "field": "application.business_name",
+   "status": "single",
+   "right": true
+  },
+  {
+   "file": "LF-101",
+   "field": "application.pan",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-101",
+   "field": "application.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-101",
+   "field": "application.application_date",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-101",
+   "field": "application.loan_amount",
+   "status": "single",
+   "right": true
+  },
+  {
+   "file": "LF-101",
+   "field": "application.tenure_months",
+   "status": "single",
+   "right": true
+  },
+  {
+   "file": "LF-101",
+   "field": "application.declared_emi",
+   "status": "single",
+   "right": true
+  },
+  {
+   "file": "LF-101",
+   "field": "application.years_in_business",
+   "status": "single",
+   "right": true
+  },
+  {
+   "file": "LF-101",
+   "field": "bank_statement.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-101",
+   "field": "bank_statement.period_from",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-101",
+   "field": "bank_statement.period_to",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-101",
+   "field": "gst_summary.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-101",
+   "field": "gst_summary.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-101",
+   "field": "gst_summary.turnover",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-101",
+   "field": "financials.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-101",
+   "field": "financials.sales",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-101",
+   "field": "financials.net_profit",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-101",
+   "field": "financials.depreciation",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-101",
+   "field": "financials.interest",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-101",
+   "field": "credit_report.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-101",
+   "field": "credit_report.score",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-101",
+   "field": "credit_report.active_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-101",
+   "field": "credit_report.overdue",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-201",
+   "field": "application.business_name",
+   "status": "single",
+   "right": true
+  },
+  {
+   "file": "LF-201",
+   "field": "application.pan",
+   "status": "single",
+   "right": true
+  },
+  {
+   "file": "LF-201",
+   "field": "application.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-201",
+   "field": "application.application_date",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-201",
+   "field": "application.loan_amount",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-201",
+   "field": "application.tenure_months",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-201",
+   "field": "application.declared_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-201",
+   "field": "application.years_in_business",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-201",
+   "field": "bank_statement.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-201",
+   "field": "bank_statement.period_from",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-201",
+   "field": "bank_statement.period_to",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-201",
+   "field": "gst_summary.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-201",
+   "field": "gst_summary.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-201",
+   "field": "gst_summary.turnover",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-201",
+   "field": "financials.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-201",
+   "field": "financials.sales",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-201",
+   "field": "financials.net_profit",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-201",
+   "field": "financials.depreciation",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-201",
+   "field": "financials.interest",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-201",
+   "field": "credit_report.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-201",
+   "field": "credit_report.score",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-201",
+   "field": "credit_report.active_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-201",
+   "field": "credit_report.overdue",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-102",
+   "field": "application.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-102",
+   "field": "application.pan",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-102",
+   "field": "application.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-102",
+   "field": "application.application_date",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-102",
+   "field": "application.loan_amount",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-102",
+   "field": "application.tenure_months",
+   "status": "single",
+   "right": true
+  },
+  {
+   "file": "LF-102",
+   "field": "application.declared_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-102",
+   "field": "application.years_in_business",
+   "status": "single",
+   "right": true
+  },
+  {
+   "file": "LF-102",
+   "field": "bank_statement.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-102",
+   "field": "bank_statement.period_from",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-102",
+   "field": "bank_statement.period_to",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-102",
+   "field": "gst_summary.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-102",
+   "field": "gst_summary.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-102",
+   "field": "gst_summary.turnover",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-102",
+   "field": "financials.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-102",
+   "field": "financials.sales",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-102",
+   "field": "financials.net_profit",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-102",
+   "field": "financials.depreciation",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-102",
+   "field": "financials.interest",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-102",
+   "field": "credit_report.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-102",
+   "field": "credit_report.score",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-102",
+   "field": "credit_report.active_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-102",
+   "field": "credit_report.overdue",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-202",
+   "field": "application.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-202",
+   "field": "application.pan",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-202",
+   "field": "application.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-202",
+   "field": "application.application_date",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-202",
+   "field": "application.loan_amount",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-202",
+   "field": "application.tenure_months",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-202",
+   "field": "application.declared_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-202",
+   "field": "application.years_in_business",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-202",
+   "field": "bank_statement.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-202",
+   "field": "bank_statement.period_from",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-202",
+   "field": "bank_statement.period_to",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-202",
+   "field": "gst_summary.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-202",
+   "field": "gst_summary.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-202",
+   "field": "gst_summary.turnover",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-202",
+   "field": "financials.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-202",
+   "field": "financials.sales",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-202",
+   "field": "financials.net_profit",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-202",
+   "field": "financials.depreciation",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-202",
+   "field": "financials.interest",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-202",
+   "field": "credit_report.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-202",
+   "field": "credit_report.score",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-202",
+   "field": "credit_report.active_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-202",
+   "field": "credit_report.overdue",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-103",
+   "field": "application.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-103",
+   "field": "application.pan",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-103",
+   "field": "application.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-103",
+   "field": "application.application_date",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-103",
+   "field": "application.loan_amount",
+   "status": "single",
+   "right": true
+  },
+  {
+   "file": "LF-103",
+   "field": "application.tenure_months",
+   "status": "single",
+   "right": true
+  },
+  {
+   "file": "LF-103",
+   "field": "application.declared_emi",
+   "status": "single",
+   "right": true
+  },
+  {
+   "file": "LF-103",
+   "field": "application.years_in_business",
+   "status": "single",
+   "right": true
+  },
+  {
+   "file": "LF-103",
+   "field": "bank_statement.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-103",
+   "field": "bank_statement.period_from",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-103",
+   "field": "bank_statement.period_to",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-103",
+   "field": "gst_summary.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-103",
+   "field": "gst_summary.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-103",
+   "field": "gst_summary.turnover",
+   "status": "missing",
+   "right": false
+  },
+  {
+   "file": "LF-103",
+   "field": "financials.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-103",
+   "field": "financials.sales",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-103",
+   "field": "financials.net_profit",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-103",
+   "field": "financials.depreciation",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-103",
+   "field": "financials.interest",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-103",
+   "field": "credit_report.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-103",
+   "field": "credit_report.score",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-103",
+   "field": "credit_report.active_emi",
+   "status": "single",
+   "right": true
+  },
+  {
+   "file": "LF-103",
+   "field": "credit_report.overdue",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-203",
+   "field": "application.business_name",
+   "status": "single",
+   "right": true
+  },
+  {
+   "file": "LF-203",
+   "field": "application.pan",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-203",
+   "field": "application.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-203",
+   "field": "application.application_date",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-203",
+   "field": "application.loan_amount",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-203",
+   "field": "application.tenure_months",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-203",
+   "field": "application.declared_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-203",
+   "field": "application.years_in_business",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-203",
+   "field": "bank_statement.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-203",
+   "field": "bank_statement.period_from",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-203",
+   "field": "bank_statement.period_to",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-203",
+   "field": "gst_summary.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-203",
+   "field": "gst_summary.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-203",
+   "field": "gst_summary.turnover",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-203",
+   "field": "financials.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-203",
+   "field": "financials.sales",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-203",
+   "field": "financials.net_profit",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-203",
+   "field": "financials.depreciation",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-203",
+   "field": "financials.interest",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-203",
+   "field": "credit_report.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-203",
+   "field": "credit_report.score",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-203",
+   "field": "credit_report.active_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-203",
+   "field": "credit_report.overdue",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-104",
+   "field": "application.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-104",
+   "field": "application.pan",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-104",
+   "field": "application.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-104",
+   "field": "application.application_date",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-104",
+   "field": "application.loan_amount",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-104",
+   "field": "application.tenure_months",
+   "status": "single",
+   "right": true
+  },
+  {
+   "file": "LF-104",
+   "field": "application.declared_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-104",
+   "field": "application.years_in_business",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-104",
+   "field": "bank_statement.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-104",
+   "field": "bank_statement.period_from",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-104",
+   "field": "bank_statement.period_to",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-104",
+   "field": "gst_summary.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-104",
+   "field": "gst_summary.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-104",
+   "field": "gst_summary.turnover",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-104",
+   "field": "financials.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-104",
+   "field": "financials.sales",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-104",
+   "field": "financials.net_profit",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-104",
+   "field": "financials.depreciation",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-104",
+   "field": "financials.interest",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-104",
+   "field": "credit_report.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-104",
+   "field": "credit_report.score",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-104",
+   "field": "credit_report.active_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-104",
+   "field": "credit_report.overdue",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-204",
+   "field": "application.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-204",
+   "field": "application.pan",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-204",
+   "field": "application.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-204",
+   "field": "application.application_date",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-204",
+   "field": "application.loan_amount",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-204",
+   "field": "application.tenure_months",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-204",
+   "field": "application.declared_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-204",
+   "field": "application.years_in_business",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-204",
+   "field": "bank_statement.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-204",
+   "field": "bank_statement.period_from",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-204",
+   "field": "bank_statement.period_to",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-204",
+   "field": "gst_summary.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-204",
+   "field": "gst_summary.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-204",
+   "field": "gst_summary.turnover",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-204",
+   "field": "financials.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-204",
+   "field": "financials.sales",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-204",
+   "field": "financials.net_profit",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-204",
+   "field": "financials.depreciation",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-204",
+   "field": "financials.interest",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-204",
+   "field": "credit_report.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-204",
+   "field": "credit_report.score",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-204",
+   "field": "credit_report.active_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-204",
+   "field": "credit_report.overdue",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-105",
+   "field": "application.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-105",
+   "field": "application.pan",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-105",
+   "field": "application.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-105",
+   "field": "application.application_date",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-105",
+   "field": "application.loan_amount",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-105",
+   "field": "application.tenure_months",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-105",
+   "field": "application.declared_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-105",
+   "field": "application.years_in_business",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-105",
+   "field": "bank_statement.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-105",
+   "field": "bank_statement.period_from",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-105",
+   "field": "bank_statement.period_to",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-105",
+   "field": "gst_summary.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-105",
+   "field": "gst_summary.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-105",
+   "field": "gst_summary.turnover",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-105",
+   "field": "financials.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-105",
+   "field": "financials.sales",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-105",
+   "field": "financials.net_profit",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-105",
+   "field": "financials.depreciation",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-105",
+   "field": "financials.interest",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-105",
+   "field": "credit_report.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-105",
+   "field": "credit_report.score",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-105",
+   "field": "credit_report.active_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-105",
+   "field": "credit_report.overdue",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-205",
+   "field": "application.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-205",
+   "field": "application.pan",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-205",
+   "field": "application.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-205",
+   "field": "application.application_date",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-205",
+   "field": "application.loan_amount",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-205",
+   "field": "application.tenure_months",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-205",
+   "field": "application.declared_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-205",
+   "field": "application.years_in_business",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-205",
+   "field": "bank_statement.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-205",
+   "field": "bank_statement.period_from",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-205",
+   "field": "bank_statement.period_to",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-205",
+   "field": "gst_summary.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-205",
+   "field": "gst_summary.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-205",
+   "field": "gst_summary.turnover",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-205",
+   "field": "financials.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-205",
+   "field": "financials.sales",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-205",
+   "field": "financials.net_profit",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-205",
+   "field": "financials.depreciation",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-205",
+   "field": "financials.interest",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-205",
+   "field": "credit_report.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-205",
+   "field": "credit_report.score",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-205",
+   "field": "credit_report.active_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-205",
+   "field": "credit_report.overdue",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-106",
+   "field": "application.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-106",
+   "field": "application.pan",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-106",
+   "field": "application.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-106",
+   "field": "application.application_date",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-106",
+   "field": "application.loan_amount",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-106",
+   "field": "application.tenure_months",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-106",
+   "field": "application.declared_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-106",
+   "field": "application.years_in_business",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-106",
+   "field": "bank_statement.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-106",
+   "field": "bank_statement.period_from",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-106",
+   "field": "bank_statement.period_to",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-106",
+   "field": "gst_summary.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-106",
+   "field": "gst_summary.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-106",
+   "field": "gst_summary.turnover",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-106",
+   "field": "financials.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-106",
+   "field": "financials.sales",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-106",
+   "field": "financials.net_profit",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-106",
+   "field": "financials.depreciation",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-106",
+   "field": "financials.interest",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-106",
+   "field": "credit_report.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-106",
+   "field": "credit_report.score",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-106",
+   "field": "credit_report.active_emi",
+   "status": "single",
+   "right": true
+  },
+  {
+   "file": "LF-106",
+   "field": "credit_report.overdue",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-206",
+   "field": "application.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-206",
+   "field": "application.pan",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-206",
+   "field": "application.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-206",
+   "field": "application.application_date",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-206",
+   "field": "application.loan_amount",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-206",
+   "field": "application.tenure_months",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-206",
+   "field": "application.declared_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-206",
+   "field": "application.years_in_business",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-206",
+   "field": "bank_statement.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-206",
+   "field": "bank_statement.period_from",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-206",
+   "field": "bank_statement.period_to",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-206",
+   "field": "gst_summary.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-206",
+   "field": "gst_summary.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-206",
+   "field": "gst_summary.turnover",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-206",
+   "field": "financials.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-206",
+   "field": "financials.sales",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-206",
+   "field": "financials.net_profit",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-206",
+   "field": "financials.depreciation",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-206",
+   "field": "financials.interest",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-206",
+   "field": "credit_report.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-206",
+   "field": "credit_report.score",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-206",
+   "field": "credit_report.active_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-206",
+   "field": "credit_report.overdue",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-107",
+   "field": "application.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-107",
+   "field": "application.pan",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-107",
+   "field": "application.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-107",
+   "field": "application.application_date",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-107",
+   "field": "application.loan_amount",
+   "status": "single",
+   "right": true
+  },
+  {
+   "file": "LF-107",
+   "field": "application.tenure_months",
+   "status": "single",
+   "right": true
+  },
+  {
+   "file": "LF-107",
+   "field": "application.declared_emi",
+   "status": "single",
+   "right": true
+  },
+  {
+   "file": "LF-107",
+   "field": "application.years_in_business",
+   "status": "single",
+   "right": true
+  },
+  {
+   "file": "LF-107",
+   "field": "bank_statement.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-107",
+   "field": "bank_statement.period_from",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-107",
+   "field": "bank_statement.period_to",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-107",
+   "field": "gst_summary.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-107",
+   "field": "gst_summary.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-107",
+   "field": "gst_summary.turnover",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-107",
+   "field": "financials.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-107",
+   "field": "financials.sales",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-107",
+   "field": "financials.net_profit",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-107",
+   "field": "financials.depreciation",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-107",
+   "field": "financials.interest",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-107",
+   "field": "credit_report.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-107",
+   "field": "credit_report.score",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-107",
+   "field": "credit_report.active_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-107",
+   "field": "credit_report.overdue",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-207",
+   "field": "application.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-207",
+   "field": "application.pan",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-207",
+   "field": "application.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-207",
+   "field": "application.application_date",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-207",
+   "field": "application.loan_amount",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-207",
+   "field": "application.tenure_months",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-207",
+   "field": "application.declared_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-207",
+   "field": "application.years_in_business",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-207",
+   "field": "bank_statement.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-207",
+   "field": "bank_statement.period_from",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-207",
+   "field": "bank_statement.period_to",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-207",
+   "field": "gst_summary.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-207",
+   "field": "gst_summary.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-207",
+   "field": "gst_summary.turnover",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-207",
+   "field": "financials.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-207",
+   "field": "financials.sales",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-207",
+   "field": "financials.net_profit",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-207",
+   "field": "financials.depreciation",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-207",
+   "field": "financials.interest",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-207",
+   "field": "credit_report.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-207",
+   "field": "credit_report.score",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-207",
+   "field": "credit_report.active_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-207",
+   "field": "credit_report.overdue",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-108",
+   "field": "application.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-108",
+   "field": "application.pan",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-108",
+   "field": "application.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-108",
+   "field": "application.application_date",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-108",
+   "field": "application.loan_amount",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-108",
+   "field": "application.tenure_months",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-108",
+   "field": "application.declared_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-108",
+   "field": "application.years_in_business",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-108",
+   "field": "bank_statement.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-108",
+   "field": "bank_statement.period_from",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-108",
+   "field": "bank_statement.period_to",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-108",
+   "field": "gst_summary.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-108",
+   "field": "gst_summary.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-108",
+   "field": "gst_summary.turnover",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-108",
+   "field": "financials.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-108",
+   "field": "financials.sales",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-108",
+   "field": "financials.net_profit",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-108",
+   "field": "financials.depreciation",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-108",
+   "field": "financials.interest",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-108",
+   "field": "credit_report.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-108",
+   "field": "credit_report.score",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-108",
+   "field": "credit_report.active_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-108",
+   "field": "credit_report.overdue",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-208",
+   "field": "application.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-208",
+   "field": "application.pan",
+   "status": "single",
+   "right": true
+  },
+  {
+   "file": "LF-208",
+   "field": "application.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-208",
+   "field": "application.application_date",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-208",
+   "field": "application.loan_amount",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-208",
+   "field": "application.tenure_months",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-208",
+   "field": "application.declared_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-208",
+   "field": "application.years_in_business",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-208",
+   "field": "bank_statement.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-208",
+   "field": "bank_statement.period_from",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-208",
+   "field": "bank_statement.period_to",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-208",
+   "field": "gst_summary.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-208",
+   "field": "gst_summary.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-208",
+   "field": "gst_summary.turnover",
+   "status": "conflict",
+   "right": false
+  },
+  {
+   "file": "LF-208",
+   "field": "financials.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-208",
+   "field": "financials.sales",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-208",
+   "field": "financials.net_profit",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-208",
+   "field": "financials.depreciation",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-208",
+   "field": "financials.interest",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-208",
+   "field": "credit_report.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-208",
+   "field": "credit_report.score",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-208",
+   "field": "credit_report.active_emi",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-208",
+   "field": "credit_report.overdue",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-109",
+   "field": "application.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-109",
+   "field": "application.pan",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-109",
+   "field": "application.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-109",
+   "field": "application.application_date",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-109",
+   "field": "application.loan_amount",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-109",
+   "field": "application.tenure_months",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-109",
+   "field": "application.declared_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-109",
+   "field": "application.years_in_business",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-109",
+   "field": "bank_statement.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-109",
+   "field": "bank_statement.period_from",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-109",
+   "field": "bank_statement.period_to",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-109",
+   "field": "gst_summary.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-109",
+   "field": "gst_summary.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-109",
+   "field": "gst_summary.turnover",
+   "status": "missing",
+   "right": false
+  },
+  {
+   "file": "LF-109",
+   "field": "financials.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-109",
+   "field": "financials.sales",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-109",
+   "field": "financials.net_profit",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-109",
+   "field": "financials.depreciation",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-109",
+   "field": "financials.interest",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-109",
+   "field": "credit_report.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-109",
+   "field": "credit_report.score",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-109",
+   "field": "credit_report.active_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-109",
+   "field": "credit_report.overdue",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-209",
+   "field": "application.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-209",
+   "field": "application.pan",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-209",
+   "field": "application.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-209",
+   "field": "application.application_date",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-209",
+   "field": "application.loan_amount",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-209",
+   "field": "application.tenure_months",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-209",
+   "field": "application.declared_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-209",
+   "field": "application.years_in_business",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-209",
+   "field": "bank_statement.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-209",
+   "field": "bank_statement.period_from",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-209",
+   "field": "bank_statement.period_to",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-209",
+   "field": "gst_summary.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-209",
+   "field": "gst_summary.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-209",
+   "field": "gst_summary.turnover",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-209",
+   "field": "financials.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-209",
+   "field": "financials.sales",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-209",
+   "field": "financials.net_profit",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-209",
+   "field": "financials.depreciation",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-209",
+   "field": "financials.interest",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-209",
+   "field": "credit_report.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-209",
+   "field": "credit_report.score",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-209",
+   "field": "credit_report.active_emi",
+   "status": "single",
+   "right": true
+  },
+  {
+   "file": "LF-209",
+   "field": "credit_report.overdue",
+   "status": "single",
+   "right": true
+  },
+  {
+   "file": "LF-110",
+   "field": "application.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-110",
+   "field": "application.pan",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-110",
+   "field": "application.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-110",
+   "field": "application.application_date",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-110",
+   "field": "application.loan_amount",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-110",
+   "field": "application.tenure_months",
+   "status": "single",
+   "right": true
+  },
+  {
+   "file": "LF-110",
+   "field": "application.declared_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-110",
+   "field": "application.years_in_business",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-110",
+   "field": "bank_statement.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-110",
+   "field": "bank_statement.period_from",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-110",
+   "field": "bank_statement.period_to",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-110",
+   "field": "gst_summary.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-110",
+   "field": "gst_summary.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-110",
+   "field": "gst_summary.turnover",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-110",
+   "field": "financials.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-110",
+   "field": "financials.sales",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-110",
+   "field": "financials.net_profit",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-110",
+   "field": "financials.depreciation",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-110",
+   "field": "financials.interest",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-110",
+   "field": "credit_report.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-110",
+   "field": "credit_report.score",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-110",
+   "field": "credit_report.active_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-110",
+   "field": "credit_report.overdue",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-210",
+   "field": "application.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-210",
+   "field": "application.pan",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-210",
+   "field": "application.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-210",
+   "field": "application.application_date",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-210",
+   "field": "application.loan_amount",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-210",
+   "field": "application.tenure_months",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-210",
+   "field": "application.declared_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-210",
+   "field": "application.years_in_business",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-210",
+   "field": "bank_statement.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-210",
+   "field": "bank_statement.period_from",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-210",
+   "field": "bank_statement.period_to",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-210",
+   "field": "gst_summary.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-210",
+   "field": "gst_summary.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-210",
+   "field": "gst_summary.turnover",
+   "status": "conflict",
+   "right": false
+  },
+  {
+   "file": "LF-210",
+   "field": "financials.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-210",
+   "field": "financials.sales",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-210",
+   "field": "financials.net_profit",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-210",
+   "field": "financials.depreciation",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-210",
+   "field": "financials.interest",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-210",
+   "field": "credit_report.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-210",
+   "field": "credit_report.score",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-210",
+   "field": "credit_report.active_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-210",
+   "field": "credit_report.overdue",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-111",
+   "field": "application.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-111",
+   "field": "application.pan",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-111",
+   "field": "application.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-111",
+   "field": "application.application_date",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-111",
+   "field": "application.loan_amount",
+   "status": "single",
+   "right": true
+  },
+  {
+   "file": "LF-111",
+   "field": "application.tenure_months",
+   "status": "single",
+   "right": true
+  },
+  {
+   "file": "LF-111",
+   "field": "application.declared_emi",
+   "status": "single",
+   "right": true
+  },
+  {
+   "file": "LF-111",
+   "field": "application.years_in_business",
+   "status": "single",
+   "right": true
+  },
+  {
+   "file": "LF-111",
+   "field": "bank_statement.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-111",
+   "field": "bank_statement.period_from",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-111",
+   "field": "bank_statement.period_to",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-111",
+   "field": "gst_summary.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-111",
+   "field": "gst_summary.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-111",
+   "field": "gst_summary.turnover",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-111",
+   "field": "financials.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-111",
+   "field": "financials.sales",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-111",
+   "field": "financials.net_profit",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-111",
+   "field": "financials.depreciation",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-111",
+   "field": "financials.interest",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-111",
+   "field": "credit_report.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-111",
+   "field": "credit_report.score",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-111",
+   "field": "credit_report.active_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-111",
+   "field": "credit_report.overdue",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-211",
+   "field": "application.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-211",
+   "field": "application.pan",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-211",
+   "field": "application.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-211",
+   "field": "application.application_date",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-211",
+   "field": "application.loan_amount",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-211",
+   "field": "application.tenure_months",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-211",
+   "field": "application.declared_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-211",
+   "field": "application.years_in_business",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-211",
+   "field": "bank_statement.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-211",
+   "field": "bank_statement.period_from",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-211",
+   "field": "bank_statement.period_to",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-211",
+   "field": "gst_summary.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-211",
+   "field": "gst_summary.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-211",
+   "field": "gst_summary.turnover",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-211",
+   "field": "financials.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-211",
+   "field": "financials.sales",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-211",
+   "field": "financials.net_profit",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-211",
+   "field": "financials.depreciation",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-211",
+   "field": "financials.interest",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-211",
+   "field": "credit_report.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-211",
+   "field": "credit_report.score",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-211",
+   "field": "credit_report.active_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-211",
+   "field": "credit_report.overdue",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-112",
+   "field": "application.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-112",
+   "field": "application.pan",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-112",
+   "field": "application.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-112",
+   "field": "application.application_date",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-112",
+   "field": "application.loan_amount",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-112",
+   "field": "application.tenure_months",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-112",
+   "field": "application.declared_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-112",
+   "field": "application.years_in_business",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-112",
+   "field": "bank_statement.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-112",
+   "field": "bank_statement.period_from",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-112",
+   "field": "bank_statement.period_to",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-112",
+   "field": "gst_summary.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-112",
+   "field": "gst_summary.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-112",
+   "field": "gst_summary.turnover",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-112",
+   "field": "credit_report.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-112",
+   "field": "credit_report.score",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-112",
+   "field": "credit_report.active_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-112",
+   "field": "credit_report.overdue",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-212",
+   "field": "application.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-212",
+   "field": "application.pan",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-212",
+   "field": "application.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-212",
+   "field": "application.application_date",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-212",
+   "field": "application.loan_amount",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-212",
+   "field": "application.tenure_months",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-212",
+   "field": "application.declared_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-212",
+   "field": "application.years_in_business",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-212",
+   "field": "bank_statement.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-212",
+   "field": "bank_statement.period_from",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-212",
+   "field": "bank_statement.period_to",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-212",
+   "field": "gst_summary.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-212",
+   "field": "gst_summary.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-212",
+   "field": "gst_summary.turnover",
+   "status": "conflict",
+   "right": false
+  },
+  {
+   "file": "LF-212",
+   "field": "credit_report.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-212",
+   "field": "credit_report.score",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-212",
+   "field": "credit_report.active_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-212",
+   "field": "credit_report.overdue",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-113",
+   "field": "application.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-113",
+   "field": "application.pan",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-113",
+   "field": "application.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-113",
+   "field": "application.application_date",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-113",
+   "field": "application.loan_amount",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-113",
+   "field": "application.tenure_months",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-113",
+   "field": "application.declared_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-113",
+   "field": "application.years_in_business",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-113",
+   "field": "bank_statement.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-113",
+   "field": "bank_statement.period_from",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-113",
+   "field": "bank_statement.period_to",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-113",
+   "field": "gst_summary.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-113",
+   "field": "gst_summary.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-113",
+   "field": "gst_summary.turnover",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-113",
+   "field": "financials.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-113",
+   "field": "financials.sales",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-113",
+   "field": "financials.net_profit",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-113",
+   "field": "financials.depreciation",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-113",
+   "field": "financials.interest",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-113",
+   "field": "credit_report.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-113",
+   "field": "credit_report.score",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-113",
+   "field": "credit_report.active_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-113",
+   "field": "credit_report.overdue",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-213",
+   "field": "application.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-213",
+   "field": "application.pan",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-213",
+   "field": "application.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-213",
+   "field": "application.application_date",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-213",
+   "field": "application.loan_amount",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-213",
+   "field": "application.tenure_months",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-213",
+   "field": "application.declared_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-213",
+   "field": "application.years_in_business",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-213",
+   "field": "bank_statement.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-213",
+   "field": "bank_statement.period_from",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-213",
+   "field": "bank_statement.period_to",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-213",
+   "field": "gst_summary.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-213",
+   "field": "gst_summary.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-213",
+   "field": "gst_summary.turnover",
+   "status": "conflict",
+   "right": false
+  },
+  {
+   "file": "LF-213",
+   "field": "financials.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-213",
+   "field": "financials.sales",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-213",
+   "field": "financials.net_profit",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-213",
+   "field": "financials.depreciation",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-213",
+   "field": "financials.interest",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-213",
+   "field": "credit_report.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-213",
+   "field": "credit_report.score",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-213",
+   "field": "credit_report.active_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-213",
+   "field": "credit_report.overdue",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-114",
+   "field": "application.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-114",
+   "field": "application.pan",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-114",
+   "field": "application.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-114",
+   "field": "application.application_date",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-114",
+   "field": "application.loan_amount",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-114",
+   "field": "application.tenure_months",
+   "status": "single",
+   "right": true
+  },
+  {
+   "file": "LF-114",
+   "field": "application.declared_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-114",
+   "field": "application.years_in_business",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-114",
+   "field": "bank_statement.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-114",
+   "field": "bank_statement.period_from",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-114",
+   "field": "bank_statement.period_to",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-114",
+   "field": "gst_summary.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-114",
+   "field": "gst_summary.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-114",
+   "field": "gst_summary.turnover",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-114",
+   "field": "financials.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-114",
+   "field": "financials.sales",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-114",
+   "field": "financials.net_profit",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-114",
+   "field": "financials.depreciation",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-114",
+   "field": "financials.interest",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-114",
+   "field": "credit_report.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-114",
+   "field": "credit_report.score",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-114",
+   "field": "credit_report.active_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-114",
+   "field": "credit_report.overdue",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-214",
+   "field": "application.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-214",
+   "field": "application.pan",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-214",
+   "field": "application.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-214",
+   "field": "application.application_date",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-214",
+   "field": "application.loan_amount",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-214",
+   "field": "application.tenure_months",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-214",
+   "field": "application.declared_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-214",
+   "field": "application.years_in_business",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-214",
+   "field": "bank_statement.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-214",
+   "field": "bank_statement.period_from",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-214",
+   "field": "bank_statement.period_to",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-214",
+   "field": "gst_summary.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-214",
+   "field": "gst_summary.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-214",
+   "field": "gst_summary.turnover",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-214",
+   "field": "financials.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-214",
+   "field": "financials.sales",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-214",
+   "field": "financials.net_profit",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-214",
+   "field": "financials.depreciation",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-214",
+   "field": "financials.interest",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-214",
+   "field": "credit_report.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-214",
+   "field": "credit_report.score",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-214",
+   "field": "credit_report.active_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-214",
+   "field": "credit_report.overdue",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-115",
+   "field": "application.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-115",
+   "field": "application.pan",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-115",
+   "field": "application.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-115",
+   "field": "application.application_date",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-115",
+   "field": "application.loan_amount",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-115",
+   "field": "application.tenure_months",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-115",
+   "field": "application.declared_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-115",
+   "field": "application.years_in_business",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-115",
+   "field": "bank_statement.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-115",
+   "field": "bank_statement.period_from",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-115",
+   "field": "bank_statement.period_to",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-115",
+   "field": "gst_summary.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-115",
+   "field": "gst_summary.gstin",
+   "status": "single",
+   "right": true
+  },
+  {
+   "file": "LF-115",
+   "field": "gst_summary.turnover",
+   "status": "missing",
+   "right": false
+  },
+  {
+   "file": "LF-115",
+   "field": "financials.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-115",
+   "field": "financials.sales",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-115",
+   "field": "financials.net_profit",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-115",
+   "field": "financials.depreciation",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-115",
+   "field": "financials.interest",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-115",
+   "field": "credit_report.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-115",
+   "field": "credit_report.score",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-115",
+   "field": "credit_report.active_emi",
+   "status": "single",
+   "right": true
+  },
+  {
+   "file": "LF-115",
+   "field": "credit_report.overdue",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-215",
+   "field": "application.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-215",
+   "field": "application.pan",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-215",
+   "field": "application.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-215",
+   "field": "application.application_date",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-215",
+   "field": "application.loan_amount",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-215",
+   "field": "application.tenure_months",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-215",
+   "field": "application.declared_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-215",
+   "field": "application.years_in_business",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-215",
+   "field": "bank_statement.business_name",
+   "status": "single",
+   "right": true
+  },
+  {
+   "file": "LF-215",
+   "field": "bank_statement.period_from",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-215",
+   "field": "bank_statement.period_to",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-215",
+   "field": "gst_summary.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-215",
+   "field": "gst_summary.gstin",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-215",
+   "field": "gst_summary.turnover",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-215",
+   "field": "financials.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-215",
+   "field": "financials.sales",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-215",
+   "field": "financials.net_profit",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-215",
+   "field": "financials.depreciation",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-215",
+   "field": "financials.interest",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-215",
+   "field": "credit_report.business_name",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-215",
+   "field": "credit_report.score",
+   "status": "unproven",
+   "right": true
+  },
+  {
+   "file": "LF-215",
+   "field": "credit_report.active_emi",
+   "status": "agreed",
+   "right": true
+  },
+  {
+   "file": "LF-215",
+   "field": "credit_report.overdue",
+   "status": "unproven",
+   "right": true
+  }
+ ],
+ "documents": [
+  {
+   "file": "LF-100",
+   "kind": "application",
+   "known": true,
+   "seconds": 22.21
+  },
+  {
+   "file": "LF-100",
+   "kind": "bank_statement",
+   "known": true,
+   "seconds": 13.33
+  },
+  {
+   "file": "LF-100",
+   "kind": "gst_summary",
+   "known": true,
+   "seconds": 24.82
+  },
+  {
+   "file": "LF-100",
+   "kind": "financials",
+   "known": true,
+   "seconds": 20.15
+  },
+  {
+   "file": "LF-100",
+   "kind": "credit_report",
+   "known": true,
+   "seconds": 11.07
+  },
+  {
+   "file": "LF-200",
+   "kind": "application",
+   "known": false,
+   "seconds": 126.58
+  },
+  {
+   "file": "LF-200",
+   "kind": "bank_statement",
+   "known": false,
+   "seconds": 36.66
+  },
+  {
+   "file": "LF-200",
+   "kind": "gst_summary",
+   "known": false,
+   "seconds": 41.47
+  },
+  {
+   "file": "LF-200",
+   "kind": "financials",
+   "known": false,
+   "seconds": 46.47
+  },
+  {
+   "file": "LF-200",
+   "kind": "credit_report",
+   "known": false,
+   "seconds": 21.59
+  },
+  {
+   "file": "LF-101",
+   "kind": "application",
+   "known": true,
+   "seconds": 32.29
+  },
+  {
+   "file": "LF-101",
+   "kind": "bank_statement",
+   "known": true,
+   "seconds": 18.53
+  },
+  {
+   "file": "LF-101",
+   "kind": "gst_summary",
+   "known": true,
+   "seconds": 10.85
+  },
+  {
+   "file": "LF-101",
+   "kind": "financials",
+   "known": true,
+   "seconds": 15.36
+  },
+  {
+   "file": "LF-101",
+   "kind": "credit_report",
+   "known": true,
+   "seconds": 7.48
+  },
+  {
+   "file": "LF-201",
+   "kind": "application",
+   "known": false,
+   "seconds": 93.26
+  },
+  {
+   "file": "LF-201",
+   "kind": "bank_statement",
+   "known": false,
+   "seconds": 49.43
+  },
+  {
+   "file": "LF-201",
+   "kind": "gst_summary",
+   "known": false,
+   "seconds": 34.37
+  },
+  {
+   "file": "LF-201",
+   "kind": "financials",
+   "known": false,
+   "seconds": 29.21
+  },
+  {
+   "file": "LF-201",
+   "kind": "credit_report",
+   "known": false,
+   "seconds": 21.6
+  },
+  {
+   "file": "LF-102",
+   "kind": "application",
+   "known": true,
+   "seconds": 24.06
+  },
+  {
+   "file": "LF-102",
+   "kind": "bank_statement",
+   "known": true,
+   "seconds": 13.23
+  },
+  {
+   "file": "LF-102",
+   "kind": "gst_summary",
+   "known": true,
+   "seconds": 11.4
+  },
+  {
+   "file": "LF-102",
+   "kind": "financials",
+   "known": true,
+   "seconds": 17.11
+  },
+  {
+   "file": "LF-102",
+   "kind": "credit_report",
+   "known": true,
+   "seconds": 9.6
+  },
+  {
+   "file": "LF-202",
+   "kind": "application",
+   "known": false,
+   "seconds": 58.47
+  },
+  {
+   "file": "LF-202",
+   "kind": "bank_statement",
+   "known": false,
+   "seconds": 39.02
+  },
+  {
+   "file": "LF-202",
+   "kind": "gst_summary",
+   "known": false,
+   "seconds": 24.42
+  },
+  {
+   "file": "LF-202",
+   "kind": "financials",
+   "known": false,
+   "seconds": 29.16
+  },
+  {
+   "file": "LF-202",
+   "kind": "credit_report",
+   "known": false,
+   "seconds": 18.08
+  },
+  {
+   "file": "LF-103",
+   "kind": "application",
+   "known": true,
+   "seconds": 17.97
+  },
+  {
+   "file": "LF-103",
+   "kind": "bank_statement",
+   "known": true,
+   "seconds": 10.33
+  },
+  {
+   "file": "LF-103",
+   "kind": "gst_summary",
+   "known": true,
+   "seconds": 9.93
+  },
+  {
+   "file": "LF-103",
+   "kind": "financials",
+   "known": true,
+   "seconds": 13.55
+  },
+  {
+   "file": "LF-103",
+   "kind": "credit_report",
+   "known": true,
+   "seconds": 8.93
+  },
+  {
+   "file": "LF-203",
+   "kind": "application",
+   "known": false,
+   "seconds": 47.94
+  },
+  {
+   "file": "LF-203",
+   "kind": "bank_statement",
+   "known": false,
+   "seconds": 37.84
+  },
+  {
+   "file": "LF-203",
+   "kind": "gst_summary",
+   "known": false,
+   "seconds": 21.92
+  },
+  {
+   "file": "LF-203",
+   "kind": "financials",
+   "known": false,
+   "seconds": 37.26
+  },
+  {
+   "file": "LF-203",
+   "kind": "credit_report",
+   "known": false,
+   "seconds": 20.01
+  },
+  {
+   "file": "LF-104",
+   "kind": "application",
+   "known": true,
+   "seconds": 24.57
+  },
+  {
+   "file": "LF-104",
+   "kind": "bank_statement",
+   "known": true,
+   "seconds": 15.69
+  },
+  {
+   "file": "LF-104",
+   "kind": "gst_summary",
+   "known": true,
+   "seconds": 11.54
+  },
+  {
+   "file": "LF-104",
+   "kind": "financials",
+   "known": true,
+   "seconds": 19.65
+  },
+  {
+   "file": "LF-104",
+   "kind": "credit_report",
+   "known": true,
+   "seconds": 10.11
+  },
+  {
+   "file": "LF-204",
+   "kind": "application",
+   "known": false,
+   "seconds": 47.6
+  },
+  {
+   "file": "LF-204",
+   "kind": "bank_statement",
+   "known": false,
+   "seconds": 34.55
+  },
+  {
+   "file": "LF-204",
+   "kind": "gst_summary",
+   "known": false,
+   "seconds": 23.65
+  },
+  {
+   "file": "LF-204",
+   "kind": "financials",
+   "known": false,
+   "seconds": 28.99
+  },
+  {
+   "file": "LF-204",
+   "kind": "credit_report",
+   "known": false,
+   "seconds": 22.57
+  },
+  {
+   "file": "LF-105",
+   "kind": "application",
+   "known": true,
+   "seconds": 22.62
+  },
+  {
+   "file": "LF-105",
+   "kind": "bank_statement",
+   "known": true,
+   "seconds": 12.62
+  },
+  {
+   "file": "LF-105",
+   "kind": "gst_summary",
+   "known": true,
+   "seconds": 17.7
+  },
+  {
+   "file": "LF-105",
+   "kind": "financials",
+   "known": true,
+   "seconds": 16.32
+  },
+  {
+   "file": "LF-105",
+   "kind": "credit_report",
+   "known": true,
+   "seconds": 7.97
+  },
+  {
+   "file": "LF-205",
+   "kind": "application",
+   "known": false,
+   "seconds": 51.91
+  },
+  {
+   "file": "LF-205",
+   "kind": "bank_statement",
+   "known": false,
+   "seconds": 34.62
+  },
+  {
+   "file": "LF-205",
+   "kind": "gst_summary",
+   "known": false,
+   "seconds": 25.24
+  },
+  {
+   "file": "LF-205",
+   "kind": "financials",
+   "known": false,
+   "seconds": 33.9
+  },
+  {
+   "file": "LF-205",
+   "kind": "credit_report",
+   "known": false,
+   "seconds": 20.63
+  },
+  {
+   "file": "LF-106",
+   "kind": "application",
+   "known": true,
+   "seconds": 23.47
+  },
+  {
+   "file": "LF-106",
+   "kind": "bank_statement",
+   "known": true,
+   "seconds": 11.66
+  },
+  {
+   "file": "LF-106",
+   "kind": "gst_summary",
+   "known": true,
+   "seconds": 10.97
+  },
+  {
+   "file": "LF-106",
+   "kind": "financials",
+   "known": true,
+   "seconds": 27.83
+  },
+  {
+   "file": "LF-106",
+   "kind": "credit_report",
+   "known": true,
+   "seconds": 14.0
+  },
+  {
+   "file": "LF-206",
+   "kind": "application",
+   "known": false,
+   "seconds": 47.19
+  },
+  {
+   "file": "LF-206",
+   "kind": "bank_statement",
+   "known": false,
+   "seconds": 32.53
+  },
+  {
+   "file": "LF-206",
+   "kind": "gst_summary",
+   "known": false,
+   "seconds": 25.51
+  },
+  {
+   "file": "LF-206",
+   "kind": "financials",
+   "known": false,
+   "seconds": 27.36
+  },
+  {
+   "file": "LF-206",
+   "kind": "credit_report",
+   "known": false,
+   "seconds": 19.57
+  },
+  {
+   "file": "LF-107",
+   "kind": "application",
+   "known": true,
+   "seconds": 14.02
+  },
+  {
+   "file": "LF-107",
+   "kind": "bank_statement",
+   "known": true,
+   "seconds": 11.16
+  },
+  {
+   "file": "LF-107",
+   "kind": "gst_summary",
+   "known": true,
+   "seconds": 10.86
+  },
+  {
+   "file": "LF-107",
+   "kind": "financials",
+   "known": true,
+   "seconds": 13.77
+  },
+  {
+   "file": "LF-107",
+   "kind": "credit_report",
+   "known": true,
+   "seconds": 7.11
+  },
+  {
+   "file": "LF-207",
+   "kind": "application",
+   "known": false,
+   "seconds": 45.38
+  },
+  {
+   "file": "LF-207",
+   "kind": "bank_statement",
+   "known": false,
+   "seconds": 33.31
+  },
+  {
+   "file": "LF-207",
+   "kind": "gst_summary",
+   "known": false,
+   "seconds": 25.36
+  },
+  {
+   "file": "LF-207",
+   "kind": "financials",
+   "known": false,
+   "seconds": 35.4
+  },
+  {
+   "file": "LF-207",
+   "kind": "credit_report",
+   "known": false,
+   "seconds": 22.76
+  },
+  {
+   "file": "LF-108",
+   "kind": "application",
+   "known": true,
+   "seconds": 22.83
+  },
+  {
+   "file": "LF-108",
+   "kind": "bank_statement",
+   "known": true,
+   "seconds": 11.74
+  },
+  {
+   "file": "LF-108",
+   "kind": "gst_summary",
+   "known": true,
+   "seconds": 10.8
+  },
+  {
+   "file": "LF-108",
+   "kind": "financials",
+   "known": true,
+   "seconds": 19.81
+  },
+  {
+   "file": "LF-108",
+   "kind": "credit_report",
+   "known": true,
+   "seconds": 9.68
+  },
+  {
+   "file": "LF-208",
+   "kind": "application",
+   "known": false,
+   "seconds": 42.14
+  },
+  {
+   "file": "LF-208",
+   "kind": "bank_statement",
+   "known": false,
+   "seconds": 30.92
+  },
+  {
+   "file": "LF-208",
+   "kind": "gst_summary",
+   "known": false,
+   "seconds": 23.1
+  },
+  {
+   "file": "LF-208",
+   "kind": "financials",
+   "known": false,
+   "seconds": 27.82
+  },
+  {
+   "file": "LF-208",
+   "kind": "credit_report",
+   "known": false,
+   "seconds": 19.14
+  },
+  {
+   "file": "LF-109",
+   "kind": "application",
+   "known": true,
+   "seconds": 19.76
+  },
+  {
+   "file": "LF-109",
+   "kind": "bank_statement",
+   "known": true,
+   "seconds": 11.64
+  },
+  {
+   "file": "LF-109",
+   "kind": "gst_summary",
+   "known": true,
+   "seconds": 9.9
+  },
+  {
+   "file": "LF-109",
+   "kind": "financials",
+   "known": true,
+   "seconds": 13.09
+  },
+  {
+   "file": "LF-109",
+   "kind": "credit_report",
+   "known": true,
+   "seconds": 7.02
+  },
+  {
+   "file": "LF-209",
+   "kind": "application",
+   "known": false,
+   "seconds": 55.06
+  },
+  {
+   "file": "LF-209",
+   "kind": "bank_statement",
+   "known": false,
+   "seconds": 33.27
+  },
+  {
+   "file": "LF-209",
+   "kind": "gst_summary",
+   "known": false,
+   "seconds": 22.63
+  },
+  {
+   "file": "LF-209",
+   "kind": "financials",
+   "known": false,
+   "seconds": 35.59
+  },
+  {
+   "file": "LF-209",
+   "kind": "credit_report",
+   "known": false,
+   "seconds": 23.21
+  },
+  {
+   "file": "LF-110",
+   "kind": "application",
+   "known": true,
+   "seconds": 22.98
+  },
+  {
+   "file": "LF-110",
+   "kind": "bank_statement",
+   "known": true,
+   "seconds": 12.41
+  },
+  {
+   "file": "LF-110",
+   "kind": "gst_summary",
+   "known": true,
+   "seconds": 9.08
+  },
+  {
+   "file": "LF-110",
+   "kind": "financials",
+   "known": true,
+   "seconds": 17.06
+  },
+  {
+   "file": "LF-110",
+   "kind": "credit_report",
+   "known": true,
+   "seconds": 8.53
+  },
+  {
+   "file": "LF-210",
+   "kind": "application",
+   "known": false,
+   "seconds": 44.12
+  },
+  {
+   "file": "LF-210",
+   "kind": "bank_statement",
+   "known": false,
+   "seconds": 31.96
+  },
+  {
+   "file": "LF-210",
+   "kind": "gst_summary",
+   "known": false,
+   "seconds": 24.89
+  },
+  {
+   "file": "LF-210",
+   "kind": "financials",
+   "known": false,
+   "seconds": 30.19
+  },
+  {
+   "file": "LF-210",
+   "kind": "credit_report",
+   "known": false,
+   "seconds": 20.24
+  },
+  {
+   "file": "LF-111",
+   "kind": "application",
+   "known": true,
+   "seconds": 15.37
+  },
+  {
+   "file": "LF-111",
+   "kind": "bank_statement",
+   "known": true,
+   "seconds": 11.2
+  },
+  {
+   "file": "LF-111",
+   "kind": "gst_summary",
+   "known": true,
+   "seconds": 9.76
+  },
+  {
+   "file": "LF-111",
+   "kind": "financials",
+   "known": true,
+   "seconds": 15.25
+  },
+  {
+   "file": "LF-111",
+   "kind": "credit_report",
+   "known": true,
+   "seconds": 7.55
+  },
+  {
+   "file": "LF-211",
+   "kind": "application",
+   "known": false,
+   "seconds": 45.91
+  },
+  {
+   "file": "LF-211",
+   "kind": "bank_statement",
+   "known": false,
+   "seconds": 31.02
+  },
+  {
+   "file": "LF-211",
+   "kind": "gst_summary",
+   "known": false,
+   "seconds": 23.28
+  },
+  {
+   "file": "LF-211",
+   "kind": "financials",
+   "known": false,
+   "seconds": 37.44
+  },
+  {
+   "file": "LF-211",
+   "kind": "credit_report",
+   "known": false,
+   "seconds": 20.4
+  },
+  {
+   "file": "LF-112",
+   "kind": "application",
+   "known": true,
+   "seconds": 21.76
+  },
+  {
+   "file": "LF-112",
+   "kind": "bank_statement",
+   "known": true,
+   "seconds": 11.74
+  },
+  {
+   "file": "LF-112",
+   "kind": "gst_summary",
+   "known": true,
+   "seconds": 10.6
+  },
+  {
+   "file": "LF-112",
+   "kind": "credit_report",
+   "known": true,
+   "seconds": 8.35
+  },
+  {
+   "file": "LF-212",
+   "kind": "application",
+   "known": false,
+   "seconds": 44.99
+  },
+  {
+   "file": "LF-212",
+   "kind": "bank_statement",
+   "known": false,
+   "seconds": 30.1
+  },
+  {
+   "file": "LF-212",
+   "kind": "gst_summary",
+   "known": false,
+   "seconds": 21.28
+  },
+  {
+   "file": "LF-212",
+   "kind": "credit_report",
+   "known": false,
+   "seconds": 18.39
+  },
+  {
+   "file": "LF-113",
+   "kind": "application",
+   "known": true,
+   "seconds": 18.18
+  },
+  {
+   "file": "LF-113",
+   "kind": "bank_statement",
+   "known": true,
+   "seconds": 12.48
+  },
+  {
+   "file": "LF-113",
+   "kind": "gst_summary",
+   "known": true,
+   "seconds": 10.08
+  },
+  {
+   "file": "LF-113",
+   "kind": "financials",
+   "known": true,
+   "seconds": 12.42
+  },
+  {
+   "file": "LF-113",
+   "kind": "credit_report",
+   "known": true,
+   "seconds": 8.25
+  },
+  {
+   "file": "LF-213",
+   "kind": "application",
+   "known": false,
+   "seconds": 49.6
+  },
+  {
+   "file": "LF-213",
+   "kind": "bank_statement",
+   "known": false,
+   "seconds": 32.59
+  },
+  {
+   "file": "LF-213",
+   "kind": "gst_summary",
+   "known": false,
+   "seconds": 23.27
+  },
+  {
+   "file": "LF-213",
+   "kind": "financials",
+   "known": false,
+   "seconds": 35.72
+  },
+  {
+   "file": "LF-213",
+   "kind": "credit_report",
+   "known": false,
+   "seconds": 27.96
+  },
+  {
+   "file": "LF-114",
+   "kind": "application",
+   "known": true,
+   "seconds": 21.42
+  },
+  {
+   "file": "LF-114",
+   "kind": "bank_statement",
+   "known": true,
+   "seconds": 12.87
+  },
+  {
+   "file": "LF-114",
+   "kind": "gst_summary",
+   "known": true,
+   "seconds": 10.03
+  },
+  {
+   "file": "LF-114",
+   "kind": "financials",
+   "known": true,
+   "seconds": 18.17
+  },
+  {
+   "file": "LF-114",
+   "kind": "credit_report",
+   "known": true,
+   "seconds": 9.92
+  },
+  {
+   "file": "LF-214",
+   "kind": "application",
+   "known": false,
+   "seconds": 47.64
+  },
+  {
+   "file": "LF-214",
+   "kind": "bank_statement",
+   "known": false,
+   "seconds": 35.91
+  },
+  {
+   "file": "LF-214",
+   "kind": "gst_summary",
+   "known": false,
+   "seconds": 30.2
+  },
+  {
+   "file": "LF-214",
+   "kind": "financials",
+   "known": false,
+   "seconds": 32.2
+  },
+  {
+   "file": "LF-214",
+   "kind": "credit_report",
+   "known": false,
+   "seconds": 22.42
+  },
+  {
+   "file": "LF-115",
+   "kind": "application",
+   "known": true,
+   "seconds": 18.69
+  },
+  {
+   "file": "LF-115",
+   "kind": "bank_statement",
+   "known": true,
+   "seconds": 12.15
+  },
+  {
+   "file": "LF-115",
+   "kind": "gst_summary",
+   "known": true,
+   "seconds": 9.38
+  },
+  {
+   "file": "LF-115",
+   "kind": "financials",
+   "known": true,
+   "seconds": 13.68
+  },
+  {
+   "file": "LF-115",
+   "kind": "credit_report",
+   "known": true,
+   "seconds": 8.48
+  },
+  {
+   "file": "LF-215",
+   "kind": "application",
+   "known": false,
+   "seconds": 57.64
+  },
+  {
+   "file": "LF-215",
+   "kind": "bank_statement",
+   "known": false,
+   "seconds": 35.37
+  },
+  {
+   "file": "LF-215",
+   "kind": "gst_summary",
+   "known": false,
+   "seconds": 30.07
+  },
+  {
+   "file": "LF-215",
+   "kind": "financials",
+   "known": false,
+   "seconds": 36.86
+  },
+  {
+   "file": "LF-215",
+   "kind": "credit_report",
+   "known": false,
+   "seconds": 23.75
+  }
  ]
 }

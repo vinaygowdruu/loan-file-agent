@@ -1,0 +1,2406 @@
+{
+ "values": [
+  {
+   "file": "IN-A-clean",
+   "field": "invoice.seller",
+   "status": "agreed",
+   "right": true,
+   "read": "Kaveri Traders Pvt Ltd",
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-A-clean",
+   "field": "invoice.seller_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
+   "true": "29ABCDE1234F1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-A-clean",
+   "field": "invoice.buyer",
+   "status": "agreed",
+   "right": true,
+   "read": "Sample Exports Pvt Ltd",
+   "true": "Sample Exports Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-A-clean",
+   "field": "invoice.buyer_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "27LWLQA4445K1Z8",
+   "true": "27LWLQA4445K1Z8",
+   "why": null
+  },
+  {
+   "file": "IN-A-clean",
+   "field": "invoice.invoice_number",
+   "status": "agreed",
+   "right": true,
+   "read": "KT26278326",
+   "true": "KT/26-27/8326",
+   "why": null
+  },
+  {
+   "file": "IN-A-clean",
+   "field": "invoice.invoice_date",
+   "status": "agreed",
+   "right": true,
+   "read": "2026-10-30",
+   "true": "2026-10-30",
+   "why": null
+  },
+  {
+   "file": "IN-A-clean",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "INR",
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-A-clean",
+   "field": "invoice.subtotal",
+   "status": "agreed",
+   "right": true,
+   "read": 192575.6,
+   "true": 192575.6,
+   "why": null
+  },
+  {
+   "file": "IN-A-clean",
+   "field": "invoice.tax",
+   "status": "agreed",
+   "right": true,
+   "read": 34663.6,
+   "true": 34663.6,
+   "why": null
+  },
+  {
+   "file": "IN-A-clean",
+   "field": "invoice.total",
+   "status": "agreed",
+   "right": true,
+   "read": 227239.2,
+   "true": 227239.2,
+   "why": null
+  },
+  {
+   "file": "IN-A-long",
+   "field": "invoice.seller",
+   "status": "agreed",
+   "right": true,
+   "read": "Kaveri Traders Pvt Ltd",
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-A-long",
+   "field": "invoice.seller_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
+   "true": "29ABCDE1234F1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-A-long",
+   "field": "invoice.buyer",
+   "status": "agreed",
+   "right": true,
+   "read": "Sample Exports Pvt Ltd",
+   "true": "Sample Exports Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-A-long",
+   "field": "invoice.buyer_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "27RSXMX9075K1Z1",
+   "true": "27RSXMX9075K1Z1",
+   "why": null
+  },
+  {
+   "file": "IN-A-long",
+   "field": "invoice.invoice_number",
+   "status": "agreed",
+   "right": true,
+   "read": "KT26279960",
+   "true": "KT/26-27/9960",
+   "why": null
+  },
+  {
+   "file": "IN-A-long",
+   "field": "invoice.invoice_date",
+   "status": "agreed",
+   "right": true,
+   "read": "2026-11-12",
+   "true": "2026-11-12",
+   "why": null
+  },
+  {
+   "file": "IN-A-long",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "INR",
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-A-long",
+   "field": "invoice.subtotal",
+   "status": "agreed",
+   "right": true,
+   "read": 1017027.82,
+   "true": 1017027.82,
+   "why": null
+  },
+  {
+   "file": "IN-A-long",
+   "field": "invoice.tax",
+   "status": "agreed",
+   "right": true,
+   "read": 183065.0,
+   "true": 183065.0,
+   "why": null
+  },
+  {
+   "file": "IN-A-long",
+   "field": "invoice.total",
+   "status": "agreed",
+   "right": true,
+   "read": 1200092.82,
+   "true": 1200092.82,
+   "why": null
+  },
+  {
+   "file": "IN-A-wrong_total",
+   "field": "invoice.seller",
+   "status": "agreed",
+   "right": true,
+   "read": "Kaveri Traders Pvt Ltd",
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-A-wrong_total",
+   "field": "invoice.seller_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
+   "true": "29ABCDE1234F1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-A-wrong_total",
+   "field": "invoice.buyer",
+   "status": "agreed",
+   "right": true,
+   "read": "Sample Exports Pvt Ltd",
+   "true": "Sample Exports Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-A-wrong_total",
+   "field": "invoice.buyer_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "27WKCNZ5763K1Z3",
+   "true": "27WKCNZ5763K1Z3",
+   "why": null
+  },
+  {
+   "file": "IN-A-wrong_total",
+   "field": "invoice.invoice_number",
+   "status": "agreed",
+   "right": true,
+   "read": "KT26272829",
+   "true": "KT/26-27/2829",
+   "why": null
+  },
+  {
+   "file": "IN-A-wrong_total",
+   "field": "invoice.invoice_date",
+   "status": "agreed",
+   "right": true,
+   "read": "2026-11-22",
+   "true": "2026-11-22",
+   "why": null
+  },
+  {
+   "file": "IN-A-wrong_total",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "INR",
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-A-wrong_total",
+   "field": "invoice.subtotal",
+   "status": "unproven",
+   "right": true,
+   "read": 53272.23,
+   "true": 53272.23,
+   "why": "Readers agree, but subtotal and tax do not add up to the total on this page"
+  },
+  {
+   "file": "IN-A-wrong_total",
+   "field": "invoice.tax",
+   "status": "unproven",
+   "right": true,
+   "read": 9589.0,
+   "true": 9589.0,
+   "why": "Readers agree, but subtotal and tax do not add up to the total on this page"
+  },
+  {
+   "file": "IN-A-wrong_total",
+   "field": "invoice.total",
+   "status": "unproven",
+   "right": true,
+   "read": 71861.23,
+   "true": 71861.23,
+   "why": "Readers agree, but subtotal and tax do not add up to the total on this page"
+  },
+  {
+   "file": "IN-A-lines_off",
+   "field": "invoice.seller",
+   "status": "agreed",
+   "right": true,
+   "read": "Kaveri Traders Pvt Ltd",
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-A-lines_off",
+   "field": "invoice.seller_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
+   "true": "29ABCDE1234F1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-A-lines_off",
+   "field": "invoice.buyer",
+   "status": "agreed",
+   "right": true,
+   "read": "Sample Exports Pvt Ltd",
+   "true": "Sample Exports Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-A-lines_off",
+   "field": "invoice.buyer_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "27PVSPC5699K1Z2",
+   "true": "27PVSPC5699K1Z2",
+   "why": null
+  },
+  {
+   "file": "IN-A-lines_off",
+   "field": "invoice.invoice_number",
+   "status": "agreed",
+   "right": true,
+   "read": "KT2627869",
+   "true": "KT/26-27/869",
+   "why": null
+  },
+  {
+   "file": "IN-A-lines_off",
+   "field": "invoice.invoice_date",
+   "status": "agreed",
+   "right": true,
+   "read": "2026-11-02",
+   "true": "2026-11-02",
+   "why": null
+  },
+  {
+   "file": "IN-A-lines_off",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "INR",
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-A-lines_off",
+   "field": "invoice.subtotal",
+   "status": "agreed",
+   "right": true,
+   "read": 171945.59,
+   "true": 171945.59,
+   "why": null
+  },
+  {
+   "file": "IN-A-lines_off",
+   "field": "invoice.tax",
+   "status": "agreed",
+   "right": true,
+   "read": 30950.2,
+   "true": 30950.2,
+   "why": null
+  },
+  {
+   "file": "IN-A-lines_off",
+   "field": "invoice.total",
+   "status": "agreed",
+   "right": true,
+   "read": 202895.79,
+   "true": 202895.79,
+   "why": null
+  },
+  {
+   "file": "IN-A-foreign",
+   "field": "invoice.seller",
+   "status": "agreed",
+   "right": true,
+   "read": "Kaveri Traders Pvt Ltd",
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-A-foreign",
+   "field": "invoice.seller_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
+   "true": "29ABCDE1234F1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-A-foreign",
+   "field": "invoice.buyer",
+   "status": "agreed",
+   "right": true,
+   "read": "Trial Wholesale LLP",
+   "true": "Trial Wholesale LLP",
+   "why": null
+  },
+  {
+   "file": "IN-A-foreign",
+   "field": "invoice.buyer_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "27BYWGB4548K1Z3",
+   "true": "27BYWGB4548K1Z3",
+   "why": null
+  },
+  {
+   "file": "IN-A-foreign",
+   "field": "invoice.invoice_number",
+   "status": "agreed",
+   "right": true,
+   "read": "SB26272968",
+   "true": "SB/26-27/2968",
+   "why": null
+  },
+  {
+   "file": "IN-A-foreign",
+   "field": "invoice.invoice_date",
+   "status": "agreed",
+   "right": true,
+   "read": "2026-10-15",
+   "true": "2026-10-15",
+   "why": null
+  },
+  {
+   "file": "IN-A-foreign",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "USD",
+   "true": "USD",
+   "why": null
+  },
+  {
+   "file": "IN-A-foreign",
+   "field": "invoice.subtotal",
+   "status": "agreed",
+   "right": true,
+   "read": 143598.23,
+   "true": 143598.23,
+   "why": null
+  },
+  {
+   "file": "IN-A-foreign",
+   "field": "invoice.tax",
+   "status": "agreed",
+   "right": true,
+   "read": 25847.68,
+   "true": 25847.68,
+   "why": null
+  },
+  {
+   "file": "IN-A-foreign",
+   "field": "invoice.total",
+   "status": "agreed",
+   "right": true,
+   "read": 169445.91,
+   "true": 169445.91,
+   "why": null
+  },
+  {
+   "file": "IN-A-scan",
+   "field": "invoice.seller",
+   "status": "agreed",
+   "right": true,
+   "read": "KaveriTradersPvtLtd",
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-A-scan",
+   "field": "invoice.seller_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
+   "true": "29ABCDE1234F1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-A-scan",
+   "field": "invoice.buyer",
+   "status": "agreed",
+   "right": true,
+   "read": "SampleExportsPvtLtd",
+   "true": "Sample Exports Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-A-scan",
+   "field": "invoice.buyer_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "27VGJVW9269K1Z1",
+   "true": "27VGJVW9269K1Z1",
+   "why": null
+  },
+  {
+   "file": "IN-A-scan",
+   "field": "invoice.invoice_number",
+   "status": "agreed",
+   "right": true,
+   "read": "INV26279034",
+   "true": "INV/26-27/9034",
+   "why": null
+  },
+  {
+   "file": "IN-A-scan",
+   "field": "invoice.invoice_date",
+   "status": "agreed",
+   "right": true,
+   "read": "2026-11-23",
+   "true": "2026-11-23",
+   "why": null
+  },
+  {
+   "file": "IN-A-scan",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "INR",
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-A-scan",
+   "field": "invoice.subtotal",
+   "status": "agreed",
+   "right": true,
+   "read": 216250.42,
+   "true": 216250.42,
+   "why": null
+  },
+  {
+   "file": "IN-A-scan",
+   "field": "invoice.tax",
+   "status": "agreed",
+   "right": true,
+   "read": 38925.08,
+   "true": 38925.08,
+   "why": null
+  },
+  {
+   "file": "IN-A-scan",
+   "field": "invoice.total",
+   "status": "agreed",
+   "right": true,
+   "read": 255175.5,
+   "true": 255175.5,
+   "why": null
+  },
+  {
+   "file": "IN-B-clean",
+   "field": "invoice.seller",
+   "status": "agreed",
+   "right": true,
+   "read": "Kaveri Traders Pvt Ltd",
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-B-clean",
+   "field": "invoice.seller_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
+   "true": "29ABCDE1234F1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-B-clean",
+   "field": "invoice.buyer",
+   "status": "agreed",
+   "right": true,
+   "read": "Sample Exports Pvt Ltd",
+   "true": "Sample Exports Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-B-clean",
+   "field": "invoice.buyer_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "27XHDVP4685K1Z1",
+   "true": "27XHDVP4685K1Z1",
+   "why": null
+  },
+  {
+   "file": "IN-B-clean",
+   "field": "invoice.invoice_number",
+   "status": "agreed",
+   "right": true,
+   "read": "INV26277659",
+   "true": "INV/26-27/7659",
+   "why": null
+  },
+  {
+   "file": "IN-B-clean",
+   "field": "invoice.invoice_date",
+   "status": "agreed",
+   "right": true,
+   "read": "2026-11-20",
+   "true": "2026-11-20",
+   "why": null
+  },
+  {
+   "file": "IN-B-clean",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "INR",
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-B-clean",
+   "field": "invoice.subtotal",
+   "status": "agreed",
+   "right": true,
+   "read": 224658.49,
+   "true": 224658.49,
+   "why": null
+  },
+  {
+   "file": "IN-B-clean",
+   "field": "invoice.tax",
+   "status": "agreed",
+   "right": true,
+   "read": 40438.52,
+   "true": 40438.52,
+   "why": null
+  },
+  {
+   "file": "IN-B-clean",
+   "field": "invoice.total",
+   "status": "agreed",
+   "right": true,
+   "read": 265097.01,
+   "true": 265097.01,
+   "why": null
+  },
+  {
+   "file": "IN-B-long",
+   "field": "invoice.seller",
+   "status": "agreed",
+   "right": true,
+   "read": "Kaveri Traders Pvt Ltd",
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-B-long",
+   "field": "invoice.seller_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
+   "true": "29ABCDE1234F1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-B-long",
+   "field": "invoice.buyer",
+   "status": "agreed",
+   "right": true,
+   "read": "Example Stores",
+   "true": "Example Stores",
+   "why": null
+  },
+  {
+   "file": "IN-B-long",
+   "field": "invoice.buyer_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "27QPGVC2841K1Z7",
+   "true": "27QPGVC2841K1Z7",
+   "why": null
+  },
+  {
+   "file": "IN-B-long",
+   "field": "invoice.invoice_number",
+   "status": "agreed",
+   "right": true,
+   "read": "KT26276576",
+   "true": "KT/26-27/6576",
+   "why": null
+  },
+  {
+   "file": "IN-B-long",
+   "field": "invoice.invoice_date",
+   "status": "agreed",
+   "right": true,
+   "read": "2026-11-14",
+   "true": "2026-11-14",
+   "why": null
+  },
+  {
+   "file": "IN-B-long",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "INR",
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-B-long",
+   "field": "invoice.subtotal",
+   "status": "agreed",
+   "right": true,
+   "read": 1075477.74,
+   "true": 1075477.74,
+   "why": null
+  },
+  {
+   "file": "IN-B-long",
+   "field": "invoice.tax",
+   "status": "agreed",
+   "right": true,
+   "read": 193586.0,
+   "true": 193586.0,
+   "why": null
+  },
+  {
+   "file": "IN-B-long",
+   "field": "invoice.total",
+   "status": "agreed",
+   "right": true,
+   "read": 1269063.74,
+   "true": 1269063.74,
+   "why": null
+  },
+  {
+   "file": "IN-B-wrong_total",
+   "field": "invoice.seller",
+   "status": "agreed",
+   "right": true,
+   "read": "Kaveri Traders Pvt Ltd",
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-B-wrong_total",
+   "field": "invoice.seller_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
+   "true": "29ABCDE1234F1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-B-wrong_total",
+   "field": "invoice.buyer",
+   "status": "agreed",
+   "right": true,
+   "read": "Trial Wholesale LLP",
+   "true": "Trial Wholesale LLP",
+   "why": null
+  },
+  {
+   "file": "IN-B-wrong_total",
+   "field": "invoice.buyer_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "27WWWKR2380K1Z5",
+   "true": "27WWWKR2380K1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-B-wrong_total",
+   "field": "invoice.invoice_number",
+   "status": "agreed",
+   "right": true,
+   "read": "KT26276586",
+   "true": "KT/26-27/6586",
+   "why": null
+  },
+  {
+   "file": "IN-B-wrong_total",
+   "field": "invoice.invoice_date",
+   "status": "agreed",
+   "right": true,
+   "read": "2026-11-19",
+   "true": "2026-11-19",
+   "why": null
+  },
+  {
+   "file": "IN-B-wrong_total",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "INR",
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-B-wrong_total",
+   "field": "invoice.subtotal",
+   "status": "unproven",
+   "right": true,
+   "read": 196461.3,
+   "true": 196461.3,
+   "why": "Readers agree, but subtotal and tax do not add up to the total on this page"
+  },
+  {
+   "file": "IN-B-wrong_total",
+   "field": "invoice.tax",
+   "status": "single",
+   "right": false,
+   "read": 17681.52,
+   "true": 35363.04,
+   "why": "Only one reader found this"
+  },
+  {
+   "file": "IN-B-wrong_total",
+   "field": "invoice.total",
+   "status": "unproven",
+   "right": true,
+   "read": 240824.34,
+   "true": 240824.34,
+   "why": "Readers agree, but subtotal and tax do not add up to the total on this page"
+  },
+  {
+   "file": "IN-B-lines_off",
+   "field": "invoice.seller",
+   "status": "agreed",
+   "right": true,
+   "read": "Kaveri Traders Pvt Ltd",
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-B-lines_off",
+   "field": "invoice.seller_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
+   "true": "29ABCDE1234F1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-B-lines_off",
+   "field": "invoice.buyer",
+   "status": "agreed",
+   "right": true,
+   "read": "Demo Retail Mart",
+   "true": "Demo Retail Mart",
+   "why": null
+  },
+  {
+   "file": "IN-B-lines_off",
+   "field": "invoice.buyer_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "27SNYSM9701K1Z7",
+   "true": "27SNYSM9701K1Z7",
+   "why": null
+  },
+  {
+   "file": "IN-B-lines_off",
+   "field": "invoice.invoice_number",
+   "status": "agreed",
+   "right": true,
+   "read": "KT26279701",
+   "true": "KT/26-27/9701",
+   "why": null
+  },
+  {
+   "file": "IN-B-lines_off",
+   "field": "invoice.invoice_date",
+   "status": "agreed",
+   "right": true,
+   "read": "2026-10-19",
+   "true": "2026-10-19",
+   "why": null
+  },
+  {
+   "file": "IN-B-lines_off",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "INR",
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-B-lines_off",
+   "field": "invoice.subtotal",
+   "status": "agreed",
+   "right": true,
+   "read": 186107.8,
+   "true": 186107.8,
+   "why": null
+  },
+  {
+   "file": "IN-B-lines_off",
+   "field": "invoice.tax",
+   "status": "agreed",
+   "right": true,
+   "read": 33499.4,
+   "true": 33499.4,
+   "why": null
+  },
+  {
+   "file": "IN-B-lines_off",
+   "field": "invoice.total",
+   "status": "agreed",
+   "right": true,
+   "read": 219607.2,
+   "true": 219607.2,
+   "why": null
+  },
+  {
+   "file": "IN-B-foreign",
+   "field": "invoice.seller",
+   "status": "agreed",
+   "right": true,
+   "read": "Kaveri Traders Pvt Ltd",
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-B-foreign",
+   "field": "invoice.seller_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
+   "true": "29ABCDE1234F1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-B-foreign",
+   "field": "invoice.buyer",
+   "status": "agreed",
+   "right": true,
+   "read": "Example Stores",
+   "true": "Example Stores",
+   "why": null
+  },
+  {
+   "file": "IN-B-foreign",
+   "field": "invoice.buyer_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "27FCMER4478K1Z8",
+   "true": "27FCMER4478K1Z8",
+   "why": null
+  },
+  {
+   "file": "IN-B-foreign",
+   "field": "invoice.invoice_number",
+   "status": "agreed",
+   "right": true,
+   "read": "SB26273736",
+   "true": "SB/26-27/3736",
+   "why": null
+  },
+  {
+   "file": "IN-B-foreign",
+   "field": "invoice.invoice_date",
+   "status": "agreed",
+   "right": true,
+   "read": "2026-10-23",
+   "true": "2026-10-23",
+   "why": null
+  },
+  {
+   "file": "IN-B-foreign",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "USD",
+   "true": "USD",
+   "why": null
+  },
+  {
+   "file": "IN-B-foreign",
+   "field": "invoice.subtotal",
+   "status": "agreed",
+   "right": true,
+   "read": 83963.05,
+   "true": 83963.05,
+   "why": null
+  },
+  {
+   "file": "IN-B-foreign",
+   "field": "invoice.tax",
+   "status": "agreed",
+   "right": true,
+   "read": 15113.34,
+   "true": 15113.34,
+   "why": null
+  },
+  {
+   "file": "IN-B-foreign",
+   "field": "invoice.total",
+   "status": "agreed",
+   "right": true,
+   "read": 99076.39,
+   "true": 99076.39,
+   "why": null
+  },
+  {
+   "file": "IN-B-scan",
+   "field": "invoice.seller",
+   "status": "agreed",
+   "right": true,
+   "read": "KaveriTradersPvtLtd",
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-B-scan",
+   "field": "invoice.seller_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
+   "true": "29ABCDE1234F1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-B-scan",
+   "field": "invoice.buyer",
+   "status": "agreed",
+   "right": true,
+   "read": "Trial WholesaleLLP",
+   "true": "Trial Wholesale LLP",
+   "why": null
+  },
+  {
+   "file": "IN-B-scan",
+   "field": "invoice.buyer_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "27AAKSG1274K1Z4",
+   "true": "27AAKSG1274K1Z4",
+   "why": null
+  },
+  {
+   "file": "IN-B-scan",
+   "field": "invoice.invoice_number",
+   "status": "conflict",
+   "right": false,
+   "read": null,
+   "true": "KT/26-27/4530",
+   "why": "Readers disagree: KT/26- or KT/26- 6-27/4530"
+  },
+  {
+   "file": "IN-B-scan",
+   "field": "invoice.invoice_date",
+   "status": "agreed",
+   "right": true,
+   "read": "2026-10-04",
+   "true": "2026-10-04",
+   "why": null
+  },
+  {
+   "file": "IN-B-scan",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "INR",
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-B-scan",
+   "field": "invoice.subtotal",
+   "status": "agreed",
+   "right": true,
+   "read": 104240.1,
+   "true": 104240.1,
+   "why": null
+  },
+  {
+   "file": "IN-B-scan",
+   "field": "invoice.tax",
+   "status": "agreed",
+   "right": true,
+   "read": 18763.22,
+   "true": 18763.22,
+   "why": null
+  },
+  {
+   "file": "IN-B-scan",
+   "field": "invoice.total",
+   "status": "agreed",
+   "right": true,
+   "read": 123003.32,
+   "true": 123003.32,
+   "why": null
+  },
+  {
+   "file": "IN-C-clean",
+   "field": "invoice.seller",
+   "status": "agreed",
+   "right": true,
+   "read": "Kaveri Traders Pvt Ltd",
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-C-clean",
+   "field": "invoice.seller_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
+   "true": "29ABCDE1234F1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-C-clean",
+   "field": "invoice.buyer",
+   "status": "agreed",
+   "right": true,
+   "read": "Trial Wholesale LLP",
+   "true": "Trial Wholesale LLP",
+   "why": null
+  },
+  {
+   "file": "IN-C-clean",
+   "field": "invoice.buyer_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "27BJNRB9140K1Z4",
+   "true": "27BJNRB9140K1Z4",
+   "why": null
+  },
+  {
+   "file": "IN-C-clean",
+   "field": "invoice.invoice_number",
+   "status": "single",
+   "right": true,
+   "read": "SB26278847",
+   "true": "SB/26-27/8847",
+   "why": "Only one reader found this"
+  },
+  {
+   "file": "IN-C-clean",
+   "field": "invoice.invoice_date",
+   "status": "agreed",
+   "right": true,
+   "read": "2026-11-20",
+   "true": "2026-11-20",
+   "why": null
+  },
+  {
+   "file": "IN-C-clean",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "INR",
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-C-clean",
+   "field": "invoice.subtotal",
+   "status": "agreed",
+   "right": true,
+   "read": 61010.67,
+   "true": 61010.67,
+   "why": null
+  },
+  {
+   "file": "IN-C-clean",
+   "field": "invoice.tax",
+   "status": "agreed",
+   "right": true,
+   "read": 10981.92,
+   "true": 10981.92,
+   "why": null
+  },
+  {
+   "file": "IN-C-clean",
+   "field": "invoice.total",
+   "status": "agreed",
+   "right": true,
+   "read": 71992.59,
+   "true": 71992.59,
+   "why": null
+  },
+  {
+   "file": "IN-C-long",
+   "field": "invoice.seller",
+   "status": "unproven",
+   "right": false,
+   "read": "Kaveri Traders Pvt Ltd Example Stores",
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": "Readers agree, but this joins words from two columns"
+  },
+  {
+   "file": "IN-C-long",
+   "field": "invoice.seller_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
+   "true": "29ABCDE1234F1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-C-long",
+   "field": "invoice.buyer",
+   "status": "conflict",
+   "right": false,
+   "read": null,
+   "true": "Example Stores",
+   "why": "Readers disagree: Synthetic Sample or Shipped and billed to"
+  },
+  {
+   "file": "IN-C-long",
+   "field": "invoice.buyer_gstin",
+   "status": "single",
+   "right": true,
+   "read": "27QLSSZ7383K1Z4",
+   "true": "27QLSSZ7383K1Z4",
+   "why": "Only one reader found this"
+  },
+  {
+   "file": "IN-C-long",
+   "field": "invoice.invoice_number",
+   "status": "agreed",
+   "right": true,
+   "read": "SB26274649",
+   "true": "SB/26-27/4649",
+   "why": null
+  },
+  {
+   "file": "IN-C-long",
+   "field": "invoice.invoice_date",
+   "status": "agreed",
+   "right": true,
+   "read": "2026-10-13",
+   "true": "2026-10-13",
+   "why": null
+  },
+  {
+   "file": "IN-C-long",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "INR",
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-C-long",
+   "field": "invoice.subtotal",
+   "status": "agreed",
+   "right": true,
+   "read": 1072891.95,
+   "true": 1072891.95,
+   "why": null
+  },
+  {
+   "file": "IN-C-long",
+   "field": "invoice.tax",
+   "status": "agreed",
+   "right": true,
+   "read": 193120.56,
+   "true": 193120.56,
+   "why": null
+  },
+  {
+   "file": "IN-C-long",
+   "field": "invoice.total",
+   "status": "agreed",
+   "right": true,
+   "read": 1266012.51,
+   "true": 1266012.51,
+   "why": null
+  },
+  {
+   "file": "IN-C-wrong_total",
+   "field": "invoice.seller",
+   "status": "unproven",
+   "right": false,
+   "read": "Kaveri Traders Pvt Ltd Demo Retail Mart",
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": "Readers agree, but this joins words from two columns"
+  },
+  {
+   "file": "IN-C-wrong_total",
+   "field": "invoice.seller_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
+   "true": "29ABCDE1234F1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-C-wrong_total",
+   "field": "invoice.buyer",
+   "status": "single",
+   "right": false,
+   "read": "Shipped and billed to",
+   "true": "Demo Retail Mart",
+   "why": "Only one reader found this"
+  },
+  {
+   "file": "IN-C-wrong_total",
+   "field": "invoice.buyer_gstin",
+   "status": "single",
+   "right": true,
+   "read": "27DSQWF3534K1Z5",
+   "true": "27DSQWF3534K1Z5",
+   "why": "Only one reader found this"
+  },
+  {
+   "file": "IN-C-wrong_total",
+   "field": "invoice.invoice_number",
+   "status": "single",
+   "right": true,
+   "read": "KT26274722",
+   "true": "KT/26-27/4722",
+   "why": "Only one reader found this"
+  },
+  {
+   "file": "IN-C-wrong_total",
+   "field": "invoice.invoice_date",
+   "status": "agreed",
+   "right": true,
+   "read": "2026-10-21",
+   "true": "2026-10-21",
+   "why": null
+  },
+  {
+   "file": "IN-C-wrong_total",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "INR",
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-C-wrong_total",
+   "field": "invoice.subtotal",
+   "status": "unproven",
+   "right": true,
+   "read": 174622.83,
+   "true": 174622.83,
+   "why": "Readers agree, but subtotal and tax do not add up to the total on this page"
+  },
+  {
+   "file": "IN-C-wrong_total",
+   "field": "invoice.tax",
+   "status": "unproven",
+   "right": false,
+   "read": 15716.05,
+   "true": 31432.1,
+   "why": "Readers agree, but subtotal and tax do not add up to the total on this page"
+  },
+  {
+   "file": "IN-C-wrong_total",
+   "field": "invoice.total",
+   "status": "unproven",
+   "right": true,
+   "read": 215054.93,
+   "true": 215054.93,
+   "why": "Readers agree, but subtotal and tax do not add up to the total on this page"
+  },
+  {
+   "file": "IN-C-lines_off",
+   "field": "invoice.seller",
+   "status": "conflict",
+   "right": false,
+   "read": null,
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": "Readers disagree: Kaveri Traders Pvt Ltd Sample Exports Pvt Ltd or Kaveri Traders Pvt Ltd"
+  },
+  {
+   "file": "IN-C-lines_off",
+   "field": "invoice.seller_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
+   "true": "29ABCDE1234F1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-C-lines_off",
+   "field": "invoice.buyer",
+   "status": "conflict",
+   "right": false,
+   "read": null,
+   "true": "Sample Exports Pvt Ltd",
+   "why": "Readers disagree: Synthetic Sample or Sample Exports Pvt Ltd"
+  },
+  {
+   "file": "IN-C-lines_off",
+   "field": "invoice.buyer_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "27KCVXW6954K1Z7",
+   "true": "27KCVXW6954K1Z7",
+   "why": null
+  },
+  {
+   "file": "IN-C-lines_off",
+   "field": "invoice.invoice_number",
+   "status": "agreed",
+   "right": true,
+   "read": "SB2627193",
+   "true": "SB/26-27/193",
+   "why": null
+  },
+  {
+   "file": "IN-C-lines_off",
+   "field": "invoice.invoice_date",
+   "status": "agreed",
+   "right": true,
+   "read": "2026-11-11",
+   "true": "2026-11-11",
+   "why": null
+  },
+  {
+   "file": "IN-C-lines_off",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "INR",
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-C-lines_off",
+   "field": "invoice.subtotal",
+   "status": "agreed",
+   "right": true,
+   "read": 102241.08,
+   "true": 102241.08,
+   "why": null
+  },
+  {
+   "file": "IN-C-lines_off",
+   "field": "invoice.tax",
+   "status": "agreed",
+   "right": true,
+   "read": 18403.4,
+   "true": 18403.4,
+   "why": null
+  },
+  {
+   "file": "IN-C-lines_off",
+   "field": "invoice.total",
+   "status": "agreed",
+   "right": true,
+   "read": 120644.48,
+   "true": 120644.48,
+   "why": null
+  },
+  {
+   "file": "IN-C-foreign",
+   "field": "invoice.seller",
+   "status": "agreed",
+   "right": true,
+   "read": "Kaveri Traders Pvt Ltd",
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-C-foreign",
+   "field": "invoice.seller_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
+   "true": "29ABCDE1234F1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-C-foreign",
+   "field": "invoice.buyer",
+   "status": "agreed",
+   "right": true,
+   "read": "Trial Wholesale LLP",
+   "true": "Trial Wholesale LLP",
+   "why": null
+  },
+  {
+   "file": "IN-C-foreign",
+   "field": "invoice.buyer_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "27DQTQJ4134K1Z5",
+   "true": "27DQTQJ4134K1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-C-foreign",
+   "field": "invoice.invoice_number",
+   "status": "agreed",
+   "right": true,
+   "read": "SB26277907",
+   "true": "SB/26-27/7907",
+   "why": null
+  },
+  {
+   "file": "IN-C-foreign",
+   "field": "invoice.invoice_date",
+   "status": "agreed",
+   "right": true,
+   "read": "2026-10-26",
+   "true": "2026-10-26",
+   "why": null
+  },
+  {
+   "file": "IN-C-foreign",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "USD",
+   "true": "USD",
+   "why": null
+  },
+  {
+   "file": "IN-C-foreign",
+   "field": "invoice.subtotal",
+   "status": "agreed",
+   "right": true,
+   "read": 178496.66,
+   "true": 178496.66,
+   "why": null
+  },
+  {
+   "file": "IN-C-foreign",
+   "field": "invoice.tax",
+   "status": "agreed",
+   "right": true,
+   "read": 32129.4,
+   "true": 32129.4,
+   "why": null
+  },
+  {
+   "file": "IN-C-foreign",
+   "field": "invoice.total",
+   "status": "agreed",
+   "right": true,
+   "read": 210626.06,
+   "true": 210626.06,
+   "why": null
+  },
+  {
+   "file": "IN-C-scan",
+   "field": "invoice.seller",
+   "status": "agreed",
+   "right": true,
+   "read": "KaveriTradersPvtLtd",
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-C-scan",
+   "field": "invoice.seller_gstin",
+   "status": "conflict",
+   "right": false,
+   "read": null,
+   "true": "29ABCDE1234F1Z5",
+   "why": "Readers disagree: GSTregn29ABCDE1234F1Z5 or 29ABCDE1234F1Z5"
+  },
+  {
+   "file": "IN-C-scan",
+   "field": "invoice.buyer",
+   "status": "agreed",
+   "right": true,
+   "read": "SampleExportsPvtLtd",
+   "true": "Sample Exports Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-C-scan",
+   "field": "invoice.buyer_gstin",
+   "status": "conflict",
+   "right": false,
+   "read": null,
+   "true": "27WVMQL5504K1Z3",
+   "why": "Readers disagree: GSTregn27WVMQL5504K1Z3 or 27WVMQL5504K1Z3"
+  },
+  {
+   "file": "IN-C-scan",
+   "field": "invoice.invoice_number",
+   "status": "conflict",
+   "right": false,
+   "read": null,
+   "true": "SB/26-27/7455",
+   "why": "Readers disagree: RefSB/26-27/7455 or SB/26-27/7455"
+  },
+  {
+   "file": "IN-C-scan",
+   "field": "invoice.invoice_date",
+   "status": "agreed",
+   "right": true,
+   "read": "2026-11-23",
+   "true": "2026-11-23",
+   "why": null
+  },
+  {
+   "file": "IN-C-scan",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "INR",
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-C-scan",
+   "field": "invoice.subtotal",
+   "status": "agreed",
+   "right": true,
+   "read": 132674.39,
+   "true": 132674.39,
+   "why": null
+  },
+  {
+   "file": "IN-C-scan",
+   "field": "invoice.tax",
+   "status": "agreed",
+   "right": true,
+   "read": 23881.4,
+   "true": 23881.4,
+   "why": null
+  },
+  {
+   "file": "IN-C-scan",
+   "field": "invoice.total",
+   "status": "agreed",
+   "right": true,
+   "read": 156555.79,
+   "true": 156555.79,
+   "why": null
+  },
+  {
+   "file": "IN-D-clean",
+   "field": "invoice.seller",
+   "status": "agreed",
+   "right": true,
+   "read": "Kaveri Traders Pvt Ltd",
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-D-clean",
+   "field": "invoice.seller_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
+   "true": "29ABCDE1234F1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-D-clean",
+   "field": "invoice.buyer",
+   "status": "agreed",
+   "right": true,
+   "read": "Example Stores",
+   "true": "Example Stores",
+   "why": null
+  },
+  {
+   "file": "IN-D-clean",
+   "field": "invoice.buyer_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "27SYBVT8765K1Z8",
+   "true": "27SYBVT8765K1Z8",
+   "why": null
+  },
+  {
+   "file": "IN-D-clean",
+   "field": "invoice.invoice_number",
+   "status": "agreed",
+   "right": true,
+   "read": "INV26274685",
+   "true": "INV/26-27/4685",
+   "why": null
+  },
+  {
+   "file": "IN-D-clean",
+   "field": "invoice.invoice_date",
+   "status": "agreed",
+   "right": true,
+   "read": "2026-11-08",
+   "true": "2026-11-08",
+   "why": null
+  },
+  {
+   "file": "IN-D-clean",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "INR",
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-D-clean",
+   "field": "invoice.subtotal",
+   "status": "agreed",
+   "right": true,
+   "read": 21351.44,
+   "true": 21351.44,
+   "why": null
+  },
+  {
+   "file": "IN-D-clean",
+   "field": "invoice.tax",
+   "status": "agreed",
+   "right": true,
+   "read": 3843.26,
+   "true": 3843.26,
+   "why": null
+  },
+  {
+   "file": "IN-D-clean",
+   "field": "invoice.total",
+   "status": "agreed",
+   "right": true,
+   "read": 25194.7,
+   "true": 25194.7,
+   "why": null
+  },
+  {
+   "file": "IN-D-long",
+   "field": "invoice.seller",
+   "status": "agreed",
+   "right": true,
+   "read": "Kaveri Traders Pvt Ltd",
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-D-long",
+   "field": "invoice.seller_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
+   "true": "29ABCDE1234F1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-D-long",
+   "field": "invoice.buyer",
+   "status": "agreed",
+   "right": true,
+   "read": "Demo Retail Mart",
+   "true": "Demo Retail Mart",
+   "why": null
+  },
+  {
+   "file": "IN-D-long",
+   "field": "invoice.buyer_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "27WUFUM4846K1Z6",
+   "true": "27WUFUM4846K1Z6",
+   "why": null
+  },
+  {
+   "file": "IN-D-long",
+   "field": "invoice.invoice_number",
+   "status": "agreed",
+   "right": true,
+   "read": "INV26272122",
+   "true": "INV/26-27/2122",
+   "why": null
+  },
+  {
+   "file": "IN-D-long",
+   "field": "invoice.invoice_date",
+   "status": "agreed",
+   "right": true,
+   "read": "2026-10-18",
+   "true": "2026-10-18",
+   "why": null
+  },
+  {
+   "file": "IN-D-long",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "INR",
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-D-long",
+   "field": "invoice.subtotal",
+   "status": "agreed",
+   "right": true,
+   "read": 1234440.68,
+   "true": 1234440.68,
+   "why": null
+  },
+  {
+   "file": "IN-D-long",
+   "field": "invoice.tax",
+   "status": "agreed",
+   "right": true,
+   "read": 222199.32,
+   "true": 222199.32,
+   "why": null
+  },
+  {
+   "file": "IN-D-long",
+   "field": "invoice.total",
+   "status": "agreed",
+   "right": true,
+   "read": 1456640.0,
+   "true": 1456640.0,
+   "why": null
+  },
+  {
+   "file": "IN-D-wrong_total",
+   "field": "invoice.seller",
+   "status": "agreed",
+   "right": true,
+   "read": "Kaveri Traders Pvt Ltd",
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-D-wrong_total",
+   "field": "invoice.seller_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
+   "true": "29ABCDE1234F1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-D-wrong_total",
+   "field": "invoice.buyer",
+   "status": "agreed",
+   "right": true,
+   "read": "Example Stores",
+   "true": "Example Stores",
+   "why": null
+  },
+  {
+   "file": "IN-D-wrong_total",
+   "field": "invoice.buyer_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "27ZUCFJ1953K1Z1",
+   "true": "27ZUCFJ1953K1Z1",
+   "why": null
+  },
+  {
+   "file": "IN-D-wrong_total",
+   "field": "invoice.invoice_number",
+   "status": "agreed",
+   "right": true,
+   "read": "SB2627817",
+   "true": "SB/26-27/817",
+   "why": null
+  },
+  {
+   "file": "IN-D-wrong_total",
+   "field": "invoice.invoice_date",
+   "status": "agreed",
+   "right": true,
+   "read": "2026-11-06",
+   "true": "2026-11-06",
+   "why": null
+  },
+  {
+   "file": "IN-D-wrong_total",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "INR",
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-D-wrong_total",
+   "field": "invoice.subtotal",
+   "status": "unproven",
+   "right": true,
+   "read": 90682.8,
+   "true": 90682.8,
+   "why": "Readers agree, but subtotal and tax do not add up to the total on this page"
+  },
+  {
+   "file": "IN-D-wrong_total",
+   "field": "invoice.tax",
+   "status": "unproven",
+   "right": true,
+   "read": 16322.9,
+   "true": 16322.9,
+   "why": "Readers agree, but subtotal and tax do not add up to the total on this page"
+  },
+  {
+   "file": "IN-D-wrong_total",
+   "field": "invoice.total",
+   "status": "unproven",
+   "right": true,
+   "read": 116005.7,
+   "true": 116005.7,
+   "why": "Readers agree, but subtotal and tax do not add up to the total on this page"
+  },
+  {
+   "file": "IN-D-lines_off",
+   "field": "invoice.seller",
+   "status": "agreed",
+   "right": true,
+   "read": "Kaveri Traders Pvt Ltd",
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-D-lines_off",
+   "field": "invoice.seller_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
+   "true": "29ABCDE1234F1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-D-lines_off",
+   "field": "invoice.buyer",
+   "status": "agreed",
+   "right": true,
+   "read": "Example Stores",
+   "true": "Example Stores",
+   "why": null
+  },
+  {
+   "file": "IN-D-lines_off",
+   "field": "invoice.buyer_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "27AEBTG8260K1Z6",
+   "true": "27AEBTG8260K1Z6",
+   "why": null
+  },
+  {
+   "file": "IN-D-lines_off",
+   "field": "invoice.invoice_number",
+   "status": "agreed",
+   "right": true,
+   "read": "KT26271570",
+   "true": "KT/26-27/1570",
+   "why": null
+  },
+  {
+   "file": "IN-D-lines_off",
+   "field": "invoice.invoice_date",
+   "status": "agreed",
+   "right": true,
+   "read": "2026-11-28",
+   "true": "2026-11-28",
+   "why": null
+  },
+  {
+   "file": "IN-D-lines_off",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "INR",
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-D-lines_off",
+   "field": "invoice.subtotal",
+   "status": "agreed",
+   "right": true,
+   "read": 51635.7,
+   "true": 51635.7,
+   "why": null
+  },
+  {
+   "file": "IN-D-lines_off",
+   "field": "invoice.tax",
+   "status": "agreed",
+   "right": true,
+   "read": 9294.42,
+   "true": 9294.42,
+   "why": null
+  },
+  {
+   "file": "IN-D-lines_off",
+   "field": "invoice.total",
+   "status": "agreed",
+   "right": true,
+   "read": 60930.12,
+   "true": 60930.12,
+   "why": null
+  },
+  {
+   "file": "IN-D-foreign",
+   "field": "invoice.seller",
+   "status": "agreed",
+   "right": true,
+   "read": "Kaveri Traders Pvt Ltd",
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-D-foreign",
+   "field": "invoice.seller_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
+   "true": "29ABCDE1234F1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-D-foreign",
+   "field": "invoice.buyer",
+   "status": "unproven",
+   "right": false,
+   "read": "Wholesale LLP",
+   "true": "Trial Wholesale LLP",
+   "why": "Readers agree, but the name seems to start on the line above"
+  },
+  {
+   "file": "IN-D-foreign",
+   "field": "invoice.buyer_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "27GNVZE6934K1Z6",
+   "true": "27GNVZE6934K1Z6",
+   "why": null
+  },
+  {
+   "file": "IN-D-foreign",
+   "field": "invoice.invoice_number",
+   "status": "conflict",
+   "right": false,
+   "read": null,
+   "true": "KT/26-27/3954",
+   "why": "Readers disagree: Bill KT/26-27/3954 of 28 October 2026 or KT/26-27/3954"
+  },
+  {
+   "file": "IN-D-foreign",
+   "field": "invoice.invoice_date",
+   "status": "agreed",
+   "right": true,
+   "read": "2026-10-28",
+   "true": "2026-10-28",
+   "why": null
+  },
+  {
+   "file": "IN-D-foreign",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "USD",
+   "true": "USD",
+   "why": null
+  },
+  {
+   "file": "IN-D-foreign",
+   "field": "invoice.subtotal",
+   "status": "agreed",
+   "right": true,
+   "read": 99197.84,
+   "true": 99197.84,
+   "why": null
+  },
+  {
+   "file": "IN-D-foreign",
+   "field": "invoice.tax",
+   "status": "agreed",
+   "right": true,
+   "read": 17855.62,
+   "true": 17855.62,
+   "why": null
+  },
+  {
+   "file": "IN-D-foreign",
+   "field": "invoice.total",
+   "status": "agreed",
+   "right": true,
+   "read": 117053.46,
+   "true": 117053.46,
+   "why": null
+  },
+  {
+   "file": "IN-D-scan",
+   "field": "invoice.seller",
+   "status": "unproven",
+   "right": true,
+   "read": "KaveriTradersPvtLtd",
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": "About 22% of the print on this scan could not be read, so compare every value on it"
+  },
+  {
+   "file": "IN-D-scan",
+   "field": "invoice.seller_gstin",
+   "status": "conflict",
+   "right": false,
+   "read": null,
+   "true": "29ABCDE1234F1Z5",
+   "why": "Readers disagree: GSTIN27RPRMV5018K1Z1 or 27RPRMV5018K1Z1"
+  },
+  {
+   "file": "IN-D-scan",
+   "field": "invoice.buyer",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "Example Stores",
+   "why": "A reader gave a value that is not in the document"
+  },
+  {
+   "file": "IN-D-scan",
+   "field": "invoice.buyer_gstin",
+   "status": "single",
+   "right": false,
+   "read": "GSTIN27RPRMV5018K1Z1",
+   "true": "27RPRMV5018K1Z1",
+   "why": "Only one reader found this"
+  },
+  {
+   "file": "IN-D-scan",
+   "field": "invoice.invoice_number",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "KT/26-27/1588",
+   "why": "A reader gave a value that is not in the document"
+  },
+  {
+   "file": "IN-D-scan",
+   "field": "invoice.invoice_date",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "2026-11-25",
+   "why": "A reader gave a value that is not in the document"
+  },
+  {
+   "file": "IN-D-scan",
+   "field": "invoice.currency",
+   "status": "unproven",
+   "right": true,
+   "read": "INR",
+   "true": "INR",
+   "why": "About 22% of the print on this scan could not be read, so compare every value on it"
+  },
+  {
+   "file": "IN-D-scan",
+   "field": "invoice.subtotal",
+   "status": "unproven",
+   "right": true,
+   "read": 159750.76,
+   "true": 159750.76,
+   "why": "About 22% of the print on this scan could not be read, so compare every value on it"
+  },
+  {
+   "file": "IN-D-scan",
+   "field": "invoice.tax",
+   "status": "unproven",
+   "right": true,
+   "read": 28755.14,
+   "true": 28755.14,
+   "why": "About 22% of the print on this scan could not be read, so compare every value on it"
+  },
+  {
+   "file": "IN-D-scan",
+   "field": "invoice.total",
+   "status": "unproven",
+   "right": true,
+   "read": 188505.9,
+   "true": 188505.9,
+   "why": "About 22% of the print on this scan could not be read, so compare every value on it"
+  }
+ ],
+ "documents": [
+  {
+   "file": "IN-A-clean",
+   "kind": "invoice",
+   "known": true,
+   "seconds": 64.23,
+   "failed": 0,
+   "rows": 5,
+   "cells_right": 15,
+   "cells": 15
+  },
+  {
+   "file": "IN-A-long",
+   "kind": "invoice",
+   "known": true,
+   "seconds": 37.14,
+   "failed": 0,
+   "rows": 53,
+   "cells_right": 159,
+   "cells": 159
+  },
+  {
+   "file": "IN-A-wrong_total",
+   "kind": "invoice",
+   "known": true,
+   "seconds": 35.38,
+   "failed": 0,
+   "rows": 4,
+   "cells_right": 12,
+   "cells": 12
+  },
+  {
+   "file": "IN-A-lines_off",
+   "kind": "invoice",
+   "known": true,
+   "seconds": 34.95,
+   "failed": 0,
+   "rows": 4,
+   "cells_right": 12,
+   "cells": 12
+  },
+  {
+   "file": "IN-A-foreign",
+   "kind": "invoice",
+   "known": true,
+   "seconds": 37.5,
+   "failed": 0,
+   "rows": 8,
+   "cells_right": 24,
+   "cells": 24
+  },
+  {
+   "file": "IN-A-scan",
+   "kind": "invoice",
+   "known": true,
+   "seconds": 40.48,
+   "failed": 0,
+   "rows": 6,
+   "cells_right": 18,
+   "cells": 18
+  },
+  {
+   "file": "IN-B-clean",
+   "kind": "invoice",
+   "known": true,
+   "seconds": 28.63,
+   "failed": 0,
+   "rows": 7,
+   "cells_right": 21,
+   "cells": 21
+  },
+  {
+   "file": "IN-B-long",
+   "kind": "invoice",
+   "known": true,
+   "seconds": 31.39,
+   "failed": 0,
+   "rows": 54,
+   "cells_right": 162,
+   "cells": 162
+  },
+  {
+   "file": "IN-B-wrong_total",
+   "kind": "invoice",
+   "known": true,
+   "seconds": 33.55,
+   "failed": 0,
+   "rows": 6,
+   "cells_right": 18,
+   "cells": 18
+  },
+  {
+   "file": "IN-B-lines_off",
+   "kind": "invoice",
+   "known": true,
+   "seconds": 40.47,
+   "failed": 0,
+   "rows": 5,
+   "cells_right": 15,
+   "cells": 15
+  },
+  {
+   "file": "IN-B-foreign",
+   "kind": "invoice",
+   "known": true,
+   "seconds": 46.32,
+   "failed": 0,
+   "rows": 4,
+   "cells_right": 12,
+   "cells": 12
+  },
+  {
+   "file": "IN-B-scan",
+   "kind": "invoice",
+   "known": true,
+   "seconds": 113.13,
+   "failed": 0,
+   "rows": 6,
+   "cells_right": 18,
+   "cells": 18
+  },
+  {
+   "file": "IN-C-clean",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 220.88,
+   "failed": 0,
+   "rows": 5,
+   "cells_right": 15,
+   "cells": 15
+  },
+  {
+   "file": "IN-C-long",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 85.33,
+   "failed": 0,
+   "rows": 56,
+   "cells_right": 168,
+   "cells": 168
+  },
+  {
+   "file": "IN-C-wrong_total",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 78.7,
+   "failed": 0,
+   "rows": 8,
+   "cells_right": 24,
+   "cells": 24
+  },
+  {
+   "file": "IN-C-lines_off",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 104.11,
+   "failed": 0,
+   "rows": 6,
+   "cells_right": 18,
+   "cells": 18
+  },
+  {
+   "file": "IN-C-foreign",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 85.37,
+   "failed": 0,
+   "rows": 6,
+   "cells_right": 18,
+   "cells": 18
+  },
+  {
+   "file": "IN-C-scan",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 100.7,
+   "failed": 0,
+   "rows": 5,
+   "cells_right": 15,
+   "cells": 15
+  },
+  {
+   "file": "IN-D-clean",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 84.05,
+   "failed": 0,
+   "rows": 3,
+   "cells_right": 9,
+   "cells": 9
+  },
+  {
+   "file": "IN-D-long",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 109.46000000000001,
+   "failed": 0,
+   "rows": 55,
+   "cells_right": 165,
+   "cells": 165
+  },
+  {
+   "file": "IN-D-wrong_total",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 94.77,
+   "failed": 0,
+   "rows": 3,
+   "cells_right": 9,
+   "cells": 9
+  },
+  {
+   "file": "IN-D-lines_off",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 95.42,
+   "failed": 0,
+   "rows": 5,
+   "cells_right": 15,
+   "cells": 15
+  },
+  {
+   "file": "IN-D-foreign",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 75.62,
+   "failed": 0,
+   "rows": 6,
+   "cells_right": 18,
+   "cells": 18
+  },
+  {
+   "file": "IN-D-scan",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 68.74,
+   "failed": 0,
+   "rows": 8,
+   "cells_right": 24,
+   "cells": 24
+  }
+ ]
+}

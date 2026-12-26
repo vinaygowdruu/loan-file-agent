@@ -12,13 +12,14 @@ from langgraph.graph import END, START, StateGraph
 from langgraph.types import Command, interrupt
 
 from loan_file_agent.checks import run_checks, suggest, to_confirm
-from loan_file_agent.fields import FIELDS
+from loan_file_agent.fields import FIELDS, OPTIONAL, kind_of
 from loan_file_agent.memo import write_note
-from loan_file_agent.proof import known_layout, prove_across
+from loan_file_agent.proof import known_layout, prove_across, prove_invoice
 from loan_file_agent.readers import Model, classify, combine, read_with_model, read_with_patterns
 from loan_file_agent.reading import Doc, read_pdf
 from loan_file_agent.statement import facts, transactions
 from loan_file_agent.store import Store
+from loan_file_agent.table import as_dicts, line_items
 
 
 class State(TypedDict, total=False):
@@ -49,6 +50,9 @@ def build(store: Store, model: Model | None, saver: BaseCheckpointSaver[Any], se
                 extra.append(f"{name}: cannot be opened ({type(exc).__name__})")
                 continue
             kind = classify(doc)
+            if kind in OPTIONAL:
+                same = sum(kind_of(k) == kind for k in docs)
+                kind = f"{kind}-{same + 1}" if same else kind
             if kind is None or kind in docs:
                 extra.append(
                     f"{name}: "
@@ -62,6 +66,17 @@ def build(store: Store, model: Model | None, saver: BaseCheckpointSaver[Any], se
                 "text": doc.text,
                 "hidden": doc.hidden,
                 "scanned": any(p.scanned for p in doc.pages),
+                "routes": [
+                    {
+                        "page": p.number,
+                        "route": p.route,
+                        "reason": p.reason,
+                        "quality": p.quality,
+                        "unread": p.unread,
+                        "dpi": p.dpi,
+                    }
+                    for p in doc.pages
+                ],
                 "_doc": [p.__dict__ for p in doc.pages],
             }
         return {"docs": docs, "extra": extra, "steps": timed(state, "read", started, documents=len(docs))}
@@ -69,23 +84,31 @@ def build(store: Store, model: Model | None, saver: BaseCheckpointSaver[Any], se
     def extract(state: State) -> dict[str, Any]:
         started = time.perf_counter()
         docs, tokens_in, tokens_out, failed = {}, 0, 0, []
-        for kind, d in state["docs"].items():
+        for key, d in state["docs"].items():
+            kind = kind_of(key)
             from loan_file_agent.reading import Page
 
             doc = Doc(d["name"], [Page(**p) for p in d["_doc"]])
+            items, rest = line_items(doc) if kind == "invoice" else ([], doc.text)
             by_pattern = read_with_patterns(kind, doc.text)
             answers: list[dict[str, str | None]] = [{}, {}]
+            seconds = 0.0
             for i, reader in enumerate((model, None if known_layout(kind, by_pattern) else second)):
                 if not reader:
                     continue
                 try:
-                    answers[i], used = read_with_model(reader, kind, doc.text)
+                    answers[i], used = read_with_model(reader, kind, rest)
                     tokens_in, tokens_out = tokens_in + used["tokens_in"], tokens_out + used["tokens_out"]
+                    seconds += used["seconds"]
                 except Exception as exc:  # noqa: BLE001 - without the model, a person confirms more
-                    failed.append(f"{kind}, {reader.name}: {type(exc).__name__}")
-            docs[kind] = {k: v for k, v in d.items() if k != "_doc"}
-            docs[kind]["fields"] = combine(kind, doc, by_pattern, *answers)
-            docs[kind]["known_layout"] = known_layout(kind, by_pattern)
+                    failed.append(f"{key}, {reader.name}: {type(exc).__name__}")
+            docs[key] = {k: v for k, v in d.items() if k != "_doc"}
+            docs[key]["fields"] = combine(kind, doc, by_pattern, *answers)
+            docs[key]["model_seconds"] = round(seconds, 2)
+            docs[key]["known_layout"] = known_layout(kind, by_pattern)
+            if kind == "invoice":
+                prove_invoice(doc, docs[key]["fields"])
+                docs[key]["lines"] = as_dicts(items)
             if kind == "bank_statement":
                 docs[kind]["statement"] = facts(transactions(doc))
         prove_across(docs)
@@ -150,4 +173,4 @@ def build(store: Store, model: Model | None, saver: BaseCheckpointSaver[Any], se
 
 def known_field(ref: str) -> bool:
     kind, _, name = ref.partition(".")
-    return name in FIELDS.get(kind, {})
+    return name in FIELDS.get(kind_of(kind), {})

@@ -39,14 +39,40 @@ FIELDS: dict[str, dict[str, tuple[str, str]]] = {
         "active_emi": ("money", "total monthly EMI of all active loans"),
         "overdue": ("money", "amount overdue now"),
     },
+    "invoice": {
+        "seller": ("text", "name of the business that sells and sends the invoice"),
+        "seller_gstin": ("id", "GSTIN of the seller"),
+        "buyer": ("text", "name of the customer who buys"),
+        "buyer_gstin": ("id", "GSTIN of the buyer"),
+        "invoice_number": ("id", "number of the invoice"),
+        "invoice_date": ("date", "date of the invoice"),
+        "currency": ("currency", "currency of the amounts"),
+        "subtotal": ("money", "value of all goods before tax"),
+        "tax": ("money", "total tax, only if it is printed as one amount"),
+        "total": ("money", "final amount to pay, with tax"),
+    },
 }
+OPTIONAL = ("invoice",)  # a loan file is complete without these, and may hold several
+BY_CODE = ("currency",)  # kinds of value that no model is asked for
 DOC_NAMES = {
     "application": "Loan application",
     "bank_statement": "Bank statement",
     "gst_summary": "GST summary",
     "financials": "Profit and loss",
     "credit_report": "Credit report",
+    "invoice": "Invoice",
 }
+
+
+def kind_of(key: str) -> str:
+    """'invoice-2' -> 'invoice'. Only invoices can come more than once."""
+    return key.split("-")[0]
+
+
+def doc_name(key: str) -> str:
+    _, _, number = key.partition("-")
+    return DOC_NAMES[kind_of(key)] + (f" {number}" if number else "")
+
 
 _UNITS = {"thousand": 1_000, "lakh": 100_000, "lac": 100_000, "crore": 10_000_000}
 _PAGE_UNIT = re.compile(r"\b(?:rs\.?|inr|amounts?|figures|rupees)\s*(?:are\s+)?in\s+(thousand|lakh|lac|crore)s?", re.I)
@@ -78,9 +104,26 @@ _WHOLE = re.compile(r"\d+|\d{1,3}(,\d{2})*,\d{3}|\d{1,3}(,\d{3})+")
 
 
 def well_formed(printed: str) -> bool:
-    """False for '1,87' or '1,87 92 2,300': a scan damaged the number, so nobody should use it."""
+    """False for '1,87', '1,87 92 2,300' or '38.300': a scan damaged the number, so nobody should use it."""
+    if re.search(r"\d\.\d{3}", printed):
+        return False  # money has two decimals, so this dot was a comma
     number = re.search(r"\d[\d, ]*", printed)
     return bool(number and _WHOLE.fullmatch(number.group().strip()))
+
+
+_CURRENCY = {
+    "INR": r"₹|\brs\b\.?|\binr\b|\brupees?\b",
+    "USD": r"\$|\busd\b|\bdollars?\b",
+    "EUR": r"€|\beur\b|\beuros?\b",
+    "GBP": r"£|\bgbp\b|\bpounds?\b",
+    "AED": r"\baed\b|\bdirhams?\b",
+}
+
+
+def currencies(text: str) -> list[str]:
+    """Every currency named on the page. More than one, or none, is for a person."""
+    text = re.sub(r"(?<=[a-z.])(?=\d)", " ", text, flags=re.I)  # 'Rs.1,000' and 'USD500' in scans
+    return [code for code, rx in _CURRENCY.items() if re.search(rx, text, re.I)]
 
 
 def day(printed: str) -> date | None:
@@ -106,6 +149,9 @@ def parse(kind: str, printed: str | None, unit: int = 1) -> str | int | float | 
     if kind == "date":
         d = day(s)
         return d.isoformat() if d else None
+    if kind == "currency":
+        found = currencies(s)
+        return found[0] if len(found) == 1 else None
     if kind == "id":
         return re.sub(r"[^A-Z0-9]", "", s.upper()) or None
     return re.sub(r"\s+", " ", s)[:80]

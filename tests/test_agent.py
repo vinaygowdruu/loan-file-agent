@@ -84,6 +84,7 @@ def test_money(printed, unit, value):
         ("Rs. 15 lakh", True),
         ("Rs. 5,000/-", True),
         ("1,87", False),
+        ("38.300", False),
         ("1,87 92 2,300", False),
         ("2,03, 1,600", False),
     ],

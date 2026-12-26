@@ -80,11 +80,17 @@ def score(cases: list[tuple[Case, dict[str, Any]]], model: Model | None, second:
     status: Counter[str] = Counter()
     status_right: Counter[str] = Counter()
     files, wrong, reader_failed = [], [], []
+    values: list[dict[str, Any]] = []
+    papers: list[dict[str, Any]] = []
     for case, s in cases:
         group = "known layouts" if case.layout in "AB" else "new layouts"
         reader_failed += next(x for x in s["steps"] if x["step"] == "extract")["model_failed"]
         for kind, truth in case.truth.items():
             d = s["docs"].get(kind)
+            if d:
+                papers.append(
+                    {"file": case.id, "kind": kind, "known": d["known_layout"], "seconds": d["model_seconds"]}
+                )
             by_model: dict[str, Any] = {}
             if d and model:
                 try:
@@ -107,6 +113,7 @@ def score(cases: list[tuple[Case, dict[str, Any]]], model: Model | None, second:
                 f = d["fields"][name] if d else {"status": "missing", "value": None}
                 ok = same(k, f["value"], value)
                 status[f["status"]] += 1
+                values.append({"file": case.id, "field": f"{kind}.{name}", "status": f["status"], "right": bool(ok)})
                 status_right[f["status"]] += ok
                 if f["value"] is not None and not ok:
                     wrong.append(
@@ -152,6 +159,8 @@ def score(cases: list[tuple[Case, dict[str, Any]]], model: Model | None, second:
         "planted_problem_found": f"{sum(f['problem_found'] for f in problem)}/{len(problem)}",
         "unsafe": [f["file"] for f in problem if f["suggested"] == "within_policy"],
         "details": files,
+        "values": values,
+        "documents": papers,
     }
 
 
@@ -186,7 +195,7 @@ def main() -> int:
     if second:
         name += "+" + second.name.replace(" (recorded)", "").replace(":", "-")
     (REPORTS / f"{name}.json").write_text(json.dumps(report, indent=1), encoding="utf-8")
-    print("\n" + json.dumps({k: v for k, v in report.items() if k != "details"}, indent=1))
+    print("\n" + json.dumps({k: v for k, v in report.items() if k not in ("details", "values", "documents")}, indent=1))
     for f in report["details"]:
         if not f["right"] or not f["problem_found"]:
             print(

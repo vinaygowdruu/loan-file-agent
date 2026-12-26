@@ -161,3 +161,35 @@ def test_no_added_line_is_accepted_even_when_every_model_believes_it():
 
 def test_a_stray_small_number_is_not_a_tax():
     assert sum_on_page(page("GSTIN 29ABCDE1234F1Z1", "Gross 1,18,000", "Serial 1"), 118000) is None
+
+
+def line_of(text, y=0.1, x=0.1, space=0.005):
+    out = []
+    for w in text.split(" "):
+        if not w:
+            x += 0.2  # two spaces: the next column
+            continue
+        out.append((w, x, y, x + 0.01 * len(w), y + 0.01))
+        x += 0.01 * len(w) + space
+    return out
+
+
+@pytest.mark.parametrize(
+    ("rows", "name", "trouble"),
+    [
+        (["Kaveri Traders Pvt Ltd  Example Stores"], "Kaveri Traders Pvt Ltd Example Stores", "two columns"),
+        (["Kaveri Traders Pvt Ltd  Example Stores"], "Kaveri Traders Pvt Ltd", None),
+        (["raised on Trial Wholesale LLP (GSTIN 27)"], "Wholesale LLP", "start earlier"),
+        (["raised on Trial Wholesale LLP (GSTIN 27)"], "Trial Wholesale LLP", None),
+        (["Buyer:  Sample Exports India today"], "Sample Exports", "go on"),
+        (["M/s Lotus Packaging Pvt Ltd | A/c 5502"], "Lotus Packaging Pvt Ltd", None),
+        (["Seller:  Kaveri Traders Pvt Ltd"], "Kaveri Traders", None),  # Pvt Ltd is not part of the comparison
+        (["Bill 7 of 6 October raised by Kaveri Traders Pvt Ltd on this day for Trial", "Wholesale LLP (GSTIN 27)"], "Wholesale LLP", "line above"),
+    ],
+)  # fmt: skip
+def test_a_name_must_be_whole(rows, name, trouble):
+    from loan_file_agent.proof import broken_name
+
+    words = [w for i, r in enumerate(rows) for w in line_of(r, 0.1 + 0.03 * i)]
+    got = broken_name(Doc("x", [Page(1, words, "")]), name)
+    assert (got is None) if trouble is None else (got and trouble in got)

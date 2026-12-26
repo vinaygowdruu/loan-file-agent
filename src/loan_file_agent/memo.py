@@ -18,6 +18,11 @@ _ASK = {
     "BANK-2": "Please send the statement directly from net banking.",
     "TURN-1": "Do you use other bank accounts? Please send those statements too.",
     "TURN-2": "Why do sales in the accounts differ from the GST returns?",
+    "INV-1": "Please send a corrected invoice, or explain the difference in its amounts.",
+    "INV-2": "Please send a corrected invoice with the right total.",
+    "INV-3": "In which currency was the invoice paid, and how much came in rupees?",
+    "INV-4": "How is the seller on the invoice related to your business?",
+    "INV-5": "Two invoices have the same number. Please send the right one.",
     "DEBT-1": "Please list every running loan with its EMI.",
 }
 
