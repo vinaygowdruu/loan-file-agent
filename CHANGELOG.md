@@ -1,5 +1,11 @@
 # Changelog
 
+## Second locked and real test - 27 December 2026
+
+Fixed after the first test, each with a test in the repository: an adviser's name taken as the business name, white titles on dark bars removed as hidden text, amounts in lakh, crore and million with the rupee sign, units inside quantity cells, and last year's column taken for this year's.
+
+Then frozen as v2-frozen-2 and measured on new documents. No wrong value was accepted on the locked set. One was accepted on a real page, and the review target was missed, so there is no release. Details: docs/v2-results-2.md
+
 ## First locked and real test - 27 December 2026
 
 No product code changed since the tag v2-frozen. One wrong value was accepted and the review target was missed, so there is no release. Details: docs/v2-results-1.md

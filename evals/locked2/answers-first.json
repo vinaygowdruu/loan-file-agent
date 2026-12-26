@@ -1,0 +1,365 @@
+{
+"answers": {
+"006891c71b40c16c0cace2cf": [
+"{\n  \"business_name\": \"Chamundi Furniture LLP\",\n  \"score\": \"772\",\n  \"active_emi\": \"\u20b926,900\",\n  \"overdue\": \"\u20b90\"\n}",
+229,
+48,
+10.18
+],
+"0f016e7c4b3a8f112195badd": [
+"{\n  \"business_name\": \"Tunga Engineering Works Enterprises\",\n  \"period_from\": \"01-06-2026\",\n  \"period_to\": \"30-11-2026\"\n}",
+539,
+49,
+14.96
+],
+"0fb2c269695c77a29f343dd4": [
+"{\n  \"business_name\": \"LOAN APPLICATION DEMO NBFC LTD\",\n  \"pan\": \"GPVPV7742W\",\n  \"gstin\": \"29GPVPV7742W1Z7\",\n  \"application_date\": \"11-Dec-2026\",\n  \"loan_amount\": \"INR 20,00,000\",\n  \"tenure_months\": \"But\",\n  \"declared_emi\": \"INR 13,400\",\n  \"years_in_business\": \"But\"\n}",
+338,
+122,
+25.01
+],
+"21280711c7b042f27e61e470": [
+"{\n  \"seller\": \"KaveriTraders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Example Stores\",\n  \"buyer_gstin\": \"27KDHEV7456K1Z7\",\n  \"invoice_number\": \"KT/26-27/7692\",\n  \"invoice_date\": \"19-0ct-2026\",\n  \"subtotal\": \"35,455.22\",\n  \"tax\": \"26,535.10\",\n  \"total\": \"1,73,952.28\"\n}",
+574,
+147,
+33.67
+],
+"2191b9bdfddb11a9cab3e058": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Sample Exports Pvt Ltd\",\n  \"buyer_gstin\": \"27KEMWR6875K1Z2\",\n  \"invoice_number\": \"INV/26-27/7899\",\n  \"invoice_date\": \"09/10/2026\",\n  \"subtotal\": \"\u20b91,17,778.30\",\n  \"tax\": \"\u20b921,200.10\",\n  \"total\": \"\u20b91,38,978.40\"\n}",
+377,
+155,
+29.64
+],
+"26d27c45f13f819fc5c1beec": [
+"{\n  \"seller\": \"KaveriTradersPvtLtd\",\n  \"seller_gstin\": \"INVOICENO KT/26-27/3875\",\n  \"buyer\": \"ExampleStores\",\n  \"buyer_gstin\": \"27TQLQL1463K1Z5\",\n  \"invoice_number\": \"KT/26-27/3875\",\n  \"invoice_date\": \"26/10/2026\",\n  \"subtotal\": \"1,21,921.93\",\n  \"tax\": \"21,945.94\",\n  \"total\": \"1,43,867.87\"\n}",
+532,
+155,
+38.65
+],
+"2bd12e10e7f9485bc886b132": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Trial Wholesale LLP\",\n  \"buyer_gstin\": \"27YKBHM5132K1Z6\",\n  \"invoice_number\": \"INV/26-27/6458\",\n  \"invoice_date\": \"Oct 5, 2026\",\n  \"subtotal\": \"Rs. 1,72,757.63\",\n  \"tax\": \"Rs. 15,548.19\",\n  \"total\": \"Rs. 2,12,854.01\"\n}",
+420,
+158,
+25.8
+],
+"2be4110cb556b8e192082ae7": [
+"{\n  \"business_name\": \"Kaveri Textiles Enterprises\",\n  \"gstin\": \"29GFHPU4569S1Z2\",\n  \"turnover\": \"Rs. 2,83,93,400.00\"\n}",
+301,
+60,
+15.16
+],
+"2cd812d72164b5d70357f608": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Demo Retail Mart\",\n  \"buyer_gstin\": \"27DRNCB1971K1Z2\",\n  \"invoice_number\": \"KT/26-27/5233\",\n  \"invoice_date\": \"Nov 3, 2026\",\n  \"subtotal\": \"Rs. 1,61,053.35\",\n  \"tax\": \"Rs. 14,494.80\",\n  \"total\": \"Rs. 1,90,042.95\"\n}",
+420,
+158,
+24.9
+],
+"39d3cf683d0ca73b00cb9da7": [
+"{\n  \"seller\": \"KaveriTradersPvtLtd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Kharidar/Buyer DemoRetail Mart\",\n  \"buyer_gstin\": \"27FTXFP7283K1Z5\",\n  \"invoice_number\": \"KT/26-27/3561\",\n  \"invoice_date\": \"05-10-2026\",\n  \"subtotal\": \"13,006.05\",\n  \"tax\": \"16,123.66\",\n  \"total\": \"1,05,699.56\"\n}",
+580,
+155,
+36.91
+],
+"3f4fc53f82e8b90d348cd6a1": [
+"{\n  \"business_name\": \"Tunga Engineering Works Enterprises\",\n  \"pan\": \"SGKFA5955B\",\n  \"gstin\": \"29SGKFA5955B1Z3\",\n  \"application_date\": \"09-12-2026\",\n  \"loan_amount\": \"39 lakh\",\n  \"tenure_months\": \"But\",\n  \"declared_emi\": \"48,200\",\n  \"years_in_business\": \"But\"\n}",
+364,
+109,
+26.8
+],
+"4098b0be22962c3acc6020e5": [
+"{\n  \"business_name\": \"Bluebell Agro Foods LLP\",\n  \"gstin\": \"29UMAPR6275M1Z9\",\n  \"turnover\": \"Rs. 2,23,54,500.00\"\n}",
+302,
+60,
+14.13
+],
+"40be615a76d3528af7af2030": [
+"{\n  \"business_name\": \"Sahyadri Printers Enterprises\",\n  \"sales\": \"INR 1,66,32,700\",\n  \"net_profit\": \"INR 13,09,500\",\n  \"depreciation\": \"INR 2,49,100\",\n  \"interest\": \"INR 2,43,900\"\n}",
+330,
+93,
+17.62
+],
+"42b82a5669975df004c76870": [
+"{\n  \"business_name\": \"Vyaparkanaam/Businessname SuvarnaTextilesLLP\",\n  \"score\": \"740\",\n  \"active_emi\": \"Rs39,800\",\n  \"overdue\": \"Rs0\"\n}",
+251,
+58,
+13.53
+],
+"440f4093640dac2a6fdcfdd1": [
+"{\n  \"business_name\": \"Bluebell Agro Foods LLP\",\n  \"pan\": \"UMAPR6275M\",\n  \"gstin\": \"29UMAPR6275M1Z9\",\n  \"application_date\": \"2026-12-15\",\n  \"loan_amount\": \"25,00,000.00\",\n  \"tenure_months\": \"/\",\n  \"declared_emi\": \"23,800.00\",\n  \"years_in_business\": \"/\"\n}",
+387,
+122,
+30.69
+],
+"45925b218ddfb680b4521b98": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Example Stores\",\n  \"buyer_gstin\": \"27GKQZU2582K1Z7\",\n  \"invoice_number\": \"SB/26-27/2998\",\n  \"invoice_date\": \"26/10/2026\",\n  \"subtotal\": \"\u20b910,35,406.22\",\n  \"tax\": \"\u20b91,86,373.12\",\n  \"total\": \"\u20b912,21,779.34\"\n}",
+380,
+158,
+29.16
+],
+"474655057a2274ea3fa59f81": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Example Stores\",\n  \"buyer_gstin\": \"27GBMGY96667K1Z1\",\n  \"invoice_number\": \"KT/26-27/1987\",\n  \"invoice_date\": \"13-Oct-2026\",\n  \"subtotal\": \"1,41,643.96\",\n  \"tax\": \"25,495.92\",\n  \"total\": \"1,67,139.88\"\n}",
+365,
+148,
+30.6
+],
+"4f7d8a67ecff4d35ccdcd3f4": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Demo Retail Mart\",\n  \"buyer_gstin\": \"27MFELT4985K1Z3\",\n  \"invoice_number\": \"INV/26-27/7855\",\n  \"invoice_date\": \"11-11-2026\",\n  \"subtotal\": \"70,909.52\",\n  \"tax\": \"32,609.16\",\n  \"total\": \"2,13,771.16\"\n}",
+490,
+148,
+33.68
+],
+"5b262cff91af644ba6afe13d": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Sample Exports Pvt Ltd\",\n  \"buyer_gstin\": \"27JSTZR3861K1Z5\",\n  \"invoice_number\": \"INV/26-27/8794\",\n  \"invoice_date\": \"04-10-2026\",\n  \"subtotal\": \"1,97,381.85\",\n  \"tax\": \"35,528.74\",\n  \"total\": \"2,32,910.59\"\n}",
+525,
+152,
+34.87
+],
+"60a5746a9825afbcda508fc1": [
+"{\n  \"business_name\": \"Lotus Auto Parts LLP\",\n  \"period_from\": \"01-Jun-2026\",\n  \"period_to\": \"30-Nov-2026\"\n}",
+658,
+45,
+17.32
+],
+"62cbc7c60857d90ff02f4bd4": [
+"{\n  \"business_name\": \"Lotus Auto Parts LLP\",\n  \"sales\": \"INR 1,30,43,200\",\n  \"net_profit\": \"INR 17,01,310\",\n  \"depreciation\": \"INR 2,52,600\",\n  \"interest\": \"INR 1,15,300\"\n}",
+327,
+90,
+18.12
+],
+"690e6b7e3229bcda4b3289ff": [
+"{\n  \"business_name\": \"Bluebell Agro Foods LLP\",\n  \"score\": \"799\",\n  \"active_emi\": \"Rs. 23,800.00\",\n  \"overdue\": \"Rs. 0.00\"\n}",
+274,
+59,
+12.48
+],
+"69a445d62a386068f5c9a795": [
+"{\n  \"business_name\": \"Tunga Textiles LLP\",\n  \"gstin\": \"29GLYCS6606A1Z5\",\n  \"turnover\": \"3,78,95,800\"\n}",
+269,
+53,
+12.46
+],
+"6d6583f14d88a35180166a84": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Sample Exports Pvt Ltd\",\n  \"buyer_gstin\": \"27GLGZK5848K1Z6\",\n  \"invoice_number\": \"INV/26-27/7196\",\n  \"invoice_date\": \"14-11-2026\",\n  \"subtotal\": \"51,674.82\",\n  \"tax\": \"2,10,094.90\",\n  \"total\": \"13,77,288.82\"\n}",
+1768,
+154,
+63.89
+],
+"70047038b6176361aed4d3ae": [
+"{\n  \"business_name\": \"Lotus Auto Parts LLP\",\n  \"score\": \"{790}\",\n  \"active_emi\": \"INR 13,400\",\n  \"overdue\": \"INR 0\"\n}",
+229,
+53,
+11.56
+],
+"7c07b66cd27d15031db14ae3": [
+"{\n  \"business_name\": \"Sahyadri Printers Enterprises\",\n  \"score\": \"775\",\n  \"active_emi\": \"INR 24,700\",\n  \"overdue\": \"INR 0\"\n}",
+232,
+55,
+11.52
+],
+"7f4216b863f896fb3b5cb64f": [
+"{\n  \"business_name\": \"Kaveri Ceramics Traders\",\n  \"period_from\": \"01-06-2026\",\n  \"period_to\": \"30-11-2026\"\n}",
+541,
+51,
+15.25
+],
+"800638de7750af11702bd5da": [
+"{\n  \"business_name\": \"Demo Next Bank\",\n  \"period_from\": \"01/06/2026\",\n  \"period_to\": \"30/11/2026\"\n}",
+516,
+47,
+16.61
+],
+"8472aff84bc5d8072b33609d": [
+"{\n  \"business_name\": \"Sahyadri Printers Enterprises\",\n  \"period_from\": \"01-Jun-2026\",\n  \"period_to\": \"30-Nov-2026\"\n}",
+678,
+48,
+15.12
+],
+"87777bf6a2fa67fe0d690791": [
+"{\n  \"business_name\": \"Bluebell Agro Foods LLP\",\n  \"sales\": \"2,26,97,500\",\n  \"net_profit\": \"16,40,600\",\n  \"depreciation\": \"2,90,700\",\n  \"interest\": \"2,48,000\"\n}",
+345,
+79,
+17.19
+],
+"88c910a31192ec50d8a9d943": [
+"{\n  \"business_name\": \"Suvarna Textiles LLP\",\n  \"gstin\": \"29ZDTCK4210G1Z3\",\n  \"turnover\": \"Rs 3,26,06,468\"\n}",
+295,
+56,
+13.08
+],
+"938283245430e2654be7bc3f": [
+"{\n  \"business_name\": \"Kaveri Textiles Enterprises\",\n  \"period_from\": \"Jun 1, 2026\",\n  \"period_to\": \"Nov 30, 2026\"\n}",
+557,
+49,
+16.12
+],
+"954f0760507a70701690e14a": [
+"{\n  \"business_name\": \"Chamundi Furniture LLP\",\n  \"pan\": \"AUMPS3389R\",\n  \"gstin\": \"29AUMPS3389R1Z1\",\n  \"application_date\": \"11/12/2026\",\n  \"loan_amount\": \"\u20b929,50,000\",\n  \"tenure_months\": \"/36\",\n  \"declared_emi\": \"\u20b90\",\n  \"years_in_business\": \"/11\"\n}",
+335,
+116,
+23.07
+],
+"99248c3cbb8333345c029c33": [
+"{\n  \"business_name\": \"Kaveri Textiles Enterprises\",\n  \"sales\": \"2,85,18,400\",\n  \"net_profit\": \"21,79,400\",\n  \"depreciation\": \"4,12,700\",\n  \"interest\": \"4,59,600\"\n}",
+347,
+79,
+17.35
+],
+"99e783789412f924cb457a41": [
+"{\n  \"business_name\": \"KaveriTextilesEnterprises\",\n  \"pan\": \"GFHPU4569S\",\n  \"gstin\": \"29GFHPU4569S1Z2\",\n  \"application_date\": \"Dec16,2026\",\n  \"loan_amount\": \"Rs.28,50,000.00\",\n  \"tenure_months\": \"/\",\n  \"declared_emi\": \"Rs.33,800.00\",\n  \"years_in_business\": \"/\"\n}",
+354,
+125,
+23.07
+],
+"9b0d69174f9f42635366bba8": [
+"{\n  \"business_name\": \"Sahyadri Printers Enterprises\",\n  \"gstin\": \"29WDVFZ1480M1Z5\",\n  \"turnover\": \"1,68,18,800\"\n}",
+267,
+56,
+13.18
+],
+"b78c556f28bc6e240e011ccd": [
+"{\n  \"business_name\": \"Chamundi Furniture LLP\",\n  \"gstin\": \"29AUMPS3389R1Z1\",\n  \"turnover\": \"2,64,08,300\"\n}",
+266,
+53,
+13.64
+],
+"b9eda78c1ad2bcfc1963f861": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Demo Retail Mart\",\n  \"buyer_gstin\": \"27VAZDM8663K1Z8\",\n  \"invoice_number\": \"SB/26-27/5947\",\n  \"invoice_date\": \"05-Oct-2026\",\n  \"subtotal\": \"12,33,280.29\",\n  \"tax\": \"2,21,990.46\",\n  \"total\": \"14,55,270.75\"\n}",
+370,
+152,
+31.75
+],
+"bdf5963f6d3f602c8d2a90b9": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Demo Retail Mart\",\n  \"buyer_gstin\": \"27YGUKT4021K1Z2\",\n  \"invoice_number\": \"INV/26-27/7891\",\n  \"invoice_date\": \"06/10/2026\",\n  \"subtotal\": \"$83,896.51\",\n  \"tax\": \"$15,101.38\",\n  \"total\": \"$98,997.89\"\n}",
+371,
+146,
+33.36
+],
+"c16a8e0817b8d4f97cbd61ec": [
+"{\n  \"business_name\": \"Tunga Engineering Works Enterprises\",\n  \"sales\": \"3,92,08,100\",\n  \"net_profit\": \"29,71,800\",\n  \"depreciation\": \"4,73,700\",\n  \"interest\": \"7,69,800\"\n}",
+370,
+78,
+20.43
+],
+"c32d7dc00dd8dcd7d8e01745": [
+"{\n  \"business_name\": \"Tunga Textiles LLP\",\n  \"sales\": \"37,145\",\n  \"net_profit\": \"2,936\",\n  \"depreciation\": \"800\",\n  \"interest\": \"394\"\n}",
+393,
+59,
+16.11
+],
+"c5c411c44bca24c9f3a6aaa8": [
+"{\n  \"business_name\": \"Demo Growth Capital\",\n  \"pan\": \"GLYCS6606A\",\n  \"gstin\": \"29GLYCS6606A1Z5\",\n  \"application_date\": \"16/12/2026\",\n  \"loan_amount\": \"\u20b936,00,000\",\n  \"tenure_months\": \"But\",\n  \"declared_emi\": \"\u20b940,800\",\n  \"years_in_business\": \"5\"\n}",
+340,
+115,
+28.01
+],
+"c7ef9c0fc36be599e8ed75ca": [
+"{\n  \"business_name\": \"Suvarna Textiles LLP\",\n  \"pan\": \"ZDTCK4210G\",\n  \"gstin\": \"29ZDTCK4210G1Z3\",\n  \"application_date\": \"08-12-2026\",\n  \"loan_amount\": \"27.5 lakh\",\n  \"tenure_months\": \"But\",\n  \"declared_emi\": \"39,800\",\n  \"years_in_business\": \"But\"\n}",
+367,
+112,
+22.74
+],
+"ca9b4205f3c6b8ace3e0fddf": [
+"{\n  \"business_name\": \"Kaveri Textiles Enterprises\",\n  \"score\": \"807\",\n  \"active_emi\": \"Rs. 33,800.00\",\n  \"overdue\": \"Rs. 0.00\"\n}",
+274,
+59,
+14.73
+],
+"cbdb7d1e2de634b200eb4bd1": [
+"{\n  \"business_name\": \"Bluebell Agro Foods LLP\",\n  \"period_from\": \"Jun 1, 2026\",\n  \"period_to\": \"Nov 30, 2026\"\n}",
+553,
+49,
+17.58
+],
+"d2fab00e676097abd44aa9b6": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Sample Exports Pvt Ltd\",\n  \"buyer_gstin\": \"27LCHHW1388K1Z6\",\n  \"invoice_number\": \"SB/26-27/8782\",\n  \"invoice_date\": \"Oct 29, 2026\",\n  \"subtotal\": \"13,71,700.91\",\n  \"tax\": \"1,23,453.08\",\n  \"total\": \"16,18,607.07\"\n}",
+429,
+156,
+31.65
+],
+"d5970cc982b578815920c55b": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Trial Wholesale LLP\",\n  \"buyer_gstin\": \"27ZPEKV3636K1Z5\",\n  \"invoice_number\": \"SB/26-27/7697\",\n  \"invoice_date\": \"29-10-2026\",\n  \"subtotal\": \"Rs 58,567.69\",\n  \"tax\": \"Rs 10,542.18\",\n  \"total\": \"Rs 78,109.87\"\n}",
+392,
+152,
+33.35
+],
+"dc98ec1ce79ccd067f5af246": [
+"{\n  \"seller\": \"KaveriTradersPvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"DemoRetail Mart\",\n  \"buyer_gstin\": \"27GKGCP8479K1Z6\",\n  \"invoice_number\": \"KT/26-27/2223\",\n  \"invoice_date\": \"Nov7,2026\",\n  \"subtotal\": \"Rs.27,132.02\",\n  \"tax\": \"Rs.4,883.76\",\n  \"total\": \"Rs.32,015.78\"\n}",
+388,
+149,
+28.36
+],
+"df0158dcaeb37c28bfb5b4bd": [
+"{\n  \"business_name\": \"Chamundi Furniture LLP\",\n  \"sales\": \"27,044\",\n  \"net_profit\": \"2,787\",\n  \"depreciation\": \"663\",\n  \"interest\": \"275\"\n}",
+391,
+59,
+13.66
+],
+"e63e955bc930c6ba614c2a96": [
+"{\n  \"business_name\": \"Lotus Auto Parts LLP\",\n  \"gstin\": \"29GPVPV7742W1Z7\",\n  \"turnover\": \"1,29,93,600\"\n}",
+263,
+53,
+14.56
+],
+"eb536a4b866c93914d000614": [
+"{\n  \"business_name\": \"Chamundi Furniture LLP\",\n  \"period_from\": \"01/06/2026\",\n  \"period_to\": \"30/11/2026\"\n}",
+510,
+49,
+14.6
+],
+"ed30887c12161e046c12c689": [
+"{\n  \"business_name\": \"Tunga Engineering Works Enterprises\",\n  \"score\": \"770\",\n  \"active_emi\": \"Rs 48,200\",\n  \"overdue\": \"Rs 26,700\"\n}",
+254,
+55,
+14.08
+],
+"ef5fcc6a3881d9d7eabd6e8a": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Sample Exports Pvt Ltd\",\n  \"buyer_gstin\": \"27UCGCL2952K1Z5\",\n  \"invoice_number\": \"INV/26-27/3176\",\n  \"invoice_date\": \"22-Oct-2026\",\n  \"subtotal\": \"TAXABLE INR 93,950.53\",\n  \"tax\": \"IGST INR 16,911.10\",\n  \"total\": \"NET PAYABLE INR 1,19,861.63\"\n}",
+366,
+165,
+33.56
+],
+"f0b88cd407fbf00b239ad0ea": [
+"{\n  \"business_name\": \"Tunga Engineering Works Enterprises\",\n  \"gstin\": \"29SGKFA5955B1Z3\",\n  \"turnover\": \"Rs 4,54,92,186\"\n}",
+294,
+55,
+12.62
+],
+"f3d2e6aedd2c300fbb621f2a": [
+"{\n  \"business_name\": \"Suvarna Textiles LLP\",\n  \"sales\": \"2,74,39,200\",\n  \"net_profit\": \"24,15,900\",\n  \"depreciation\": \"7,85,100\",\n  \"interest\": \"3,11,600\"\n}",
+371,
+79,
+17.76
+],
+"f641f89a7fe5a50891cf9571": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Demo Retail Mart\",\n  \"buyer_gstin\": \"27CRYSY7329K1Z2\",\n  \"invoice_number\": \"SB/26-27/9804\",\n  \"invoice_date\": \"05/11/2026\",\n  \"subtotal\": \"\u20b91,17,734.45\",\n  \"tax\": \"\u20b921,192.20\",\n  \"total\": \"\u20b91,47,926.65\"\n}",
+375,
+153,
+28.44
+],
+"fb012ccb85b0cdaf1eb9fed1": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Sample Exports Pvt Ltd\",\n  \"buyer_gstin\": \"27KNGQV4806K1Z3\",\n  \"invoice_number\": \"KT/26-27/9755\",\n  \"invoice_date\": \"13-Oct-2026\",\n  \"subtotal\": \"USD 1,87,025.32\",\n  \"tax\": \"USD 33,664.56\",\n  \"total\": \"USD 2,20,689.88\"\n}",
+366,
+157,
+31.96
+],
+"fcc71588d1a7027cbb86f2cd": [
+"{\n  \"business_name\": \"Tunga Textiles LLP\",\n  \"score\": \"644\",\n  \"active_emi\": \"\u20b940,800\",\n  \"overdue\": \"\u20b90\"\n}",
+230,
+48,
+11.12
+],
+"ff658af8f47035404f8ed83d": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Trial Wholesale LLP\",\n  \"buyer_gstin\": \"27PUADP2664K1Z7\",\n  \"invoice_number\": \"KT/26-27/6610\",\n  \"invoice_date\": \"Oct 3, 2026\",\n  \"subtotal\": \"USD 98,704.22\",\n  \"tax\": \"USD 8,883.38\",\n  \"total\": \"USD 1,16,470.98\"\n}",
+413,
+152,
+29.43
+],
+"ffc8a5c737f6974950fbd95c": [
+"{\n  \"business_name\": \"Sahyadri Printers Enterprises\",\n  \"pan\": \"WDVFZ1480M\",\n  \"gstin\": \"29WDVFZ1480M1Z5\",\n  \"application_date\": \"12-Dec-2026\",\n  \"loan_amount\": \"14,00,000\",\n  \"tenure_months\": \"But\",\n  \"declared_emi\": \"24,700\",\n  \"years_in_business\": \"But\"\n}",
+342,
+116,
+24.67
+]
+},
+"model": "qwen3:1.7b"
+}

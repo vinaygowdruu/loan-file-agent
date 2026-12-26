@@ -29,9 +29,9 @@ Same 32 practice files, small models only:
 
 | | Version 1 | Version 2 so far |
 |---|---|---|
-| Values to confirm per file, new layouts | 22.7 | **6.4** (most: 9) |
-| Values to confirm per file, known layouts | 1.8 | 1.8 |
-| Wrong values accepted without a person | 0 of 334 | **0 of 594** |
+| Values to confirm per file, new layouts | 22.7 | **6.5** (most: 9) |
+| Values to confirm per file, known layouts | 1.8 | 1.9 |
+| Wrong values accepted without a person | 0 of 334 | **0 of 592** |
 | Right overall suggestion | 28 of 32 | **31 of 32** |
 | Attacks that fooled the checks | 1 of 18 | **0 of 18** |
 | New test: one false line per sensitive value | not tested | 0 of 34 accepted, though 9 fooled every reader |
@@ -40,15 +40,24 @@ Same 32 practice files, small models only:
 
 | | |
 |---|---|
-| Values accepted without a person | 202 of 240, **0 wrong** |
-| Values for a person, per invoice of 10 | 0.6 on known layouts, 2.6 on new ones |
+| Values accepted without a person | 203 of 240, **0 wrong** |
+| Values for a person, per invoice of 10 | 0.6 on known layouts, 2.5 on new ones |
 | Number cells read from the tables of goods, up to two pages long | 984 of 984 |
 
 Every field, with time per document: [practice report](evals/reports/practice.md).
 
-**New documents were much harder.** On 60 documents written after the rules were frozen, 1 of 193 accepted values was wrong and half of all values went to a person. On ten real company pages nothing wrong was accepted, but no money value was accepted either. Version 2 is therefore not released yet. See the [first locked and real test](docs/v2-results-1.md).
+**New documents, written after the rules were frozen, are the honest measure.** There were two rounds. After the first, five faults were fixed, and the second used a completely new set.
 
-**The tables above are practice results.** The rules were built on these files, so they are flattering. The real result will come from new documents that nobody has tuned to.
+| | First round | Second round |
+|---|---|---|
+| Wrong values accepted, 60 made-up documents | 1 of 193 | **0 of 271** |
+| Values for a person per loan file (target: 8 or fewer) | 14.6 | **9.8** |
+| Ten real company pages: figures shown to a person and right | 0 of 37 | **22 of 34** |
+| Ten real company pages: wrong values accepted | 0 of 8 | **1 of 6**, an auditor's name |
+
+Version 2 is therefore not released yet. Details: [first test](docs/v2-results-1.md), [second test](docs/v2-results-2.md).
+
+**The tables above are practice results.** The rules were built on these files, so they are flattering. The table above from new documents is the one to trust.
 
 The rest of this page describes version 1.
 

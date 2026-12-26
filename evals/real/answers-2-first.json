@@ -1,0 +1,65 @@
+{
+"answers": {
+"1da06f22c97c4482ecdd657e": [
+"{\n  \"business_name\": \"C&S Electric Limited\",\n  \"sales\": \"28,773.70\",\n  \"net_profit\": \"4,295.53\",\n  \"depreciation\": \"335.77\",\n  \"interest\": \"18.98\"\n}",
+1164,
+69,
+41.55
+],
+"231b405d02cd59645be67465": [
+"{\n  \"business_name\": \"PI Life Science Research Limited\",\n  \"sales\": \"201.60\",\n  \"net_profit\": \"180.23\",\n  \"depreciation\": \"0.20\",\n  \"interest\": \"24.91\"\n}",
+1318,
+63,
+31.28
+],
+"60e7aed11b59cc47db811568": [
+"{\n  \"business_name\": \"Tr Jeluri Hinlewndi rower Transmlston Umited\",\n  \"sales\": \"14 250.25\",\n  \"net_profit\": \"5.50\",\n  \"depreciation\": \"15 247.84\",\n  \"interest\": \"12\"\n}",
+692,
+76,
+26.81
+],
+"62680fae45376a1d7791d781": [
+"{\n  \"business_name\": \"STATEMENT OF PROFIT AND LOSS\",\n  \"sales\": \"17,623.26\",\n  \"net_profit\": \"343.05\",\n  \"depreciation\": \"46.14\",\n  \"interest\": \"101.27\"\n}",
+1019,
+70,
+27.34
+],
+"6e33c18be4f9bc94bdc45529": [
+"{\n  \"business_name\": \"Sangita Gupta & Associates\",\n  \"sales\": \"11,779.39\",\n  \"net_profit\": \"1,200.33\",\n  \"depreciation\": \"153.89\",\n  \"interest\": \"420.18\"\n}",
+898,
+72,
+26.86
+],
+"7bf1107bcd3253bf6475796b": [
+"{\n  \"business_name\": \"M S K A & Associates LLP (Formerly known as M S K A & Associates)\",\n  \"sales\": null,\n  \"net_profit\": \"Yes\",\n  \"depreciation\": \"Yes\",\n  \"interest\": null\n}",
+2335,
+57,
+45.26
+],
+"9757f3b8a1d3b717215b17bd": [
+"{\n  \"business_name\": \"Mundra & Co.\",\n  \"sales\": \"5,832.96\",\n  \"net_profit\": \"1,544.13\",\n  \"depreciation\": \"4.18\",\n  \"interest\": \"92.33\"\n}",
+951,
+67,
+30.72
+],
+"af008cf22917f92cec743249": [
+"{\n  \"business_name\": \"Subros Limited\",\n  \"sales\": \"3,79,416.50\",\n  \"net_profit\": \"16,577.75\",\n  \"depreciation\": \"12,492.86\",\n  \"interest\": \"5,451.23\"\n}",
+1195,
+77,
+24.75
+],
+"f72bed67eeba903e7d59d78e": [
+"{\n  \"business_name\": \"Griptronics Enterprises Private Limited\",\n  \"sales\": null,\n  \"net_profit\": null,\n  \"depreciation\": \"0.61\",\n  \"interest\": null\n}",
+574,
+48,
+16.94
+],
+"ffd512c2a97cdd83cacc3b5f": [
+"{\n  \"business_name\": \"MOS Utility Limited\",\n  \"sales\": \"24107.35\",\n  \"net_profit\": \"1486.69\",\n  \"depreciation\": \"387.58\",\n  \"interest\": \"430.82\"\n}",
+1060,
+68,
+30.7
+]
+},
+"model": "qwen3:1.7b"
+}

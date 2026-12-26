@@ -1,0 +1,65 @@
+{
+"answers": {
+"1da06f22c97c4482ecdd657e": [
+"{\n  \"business_name\": \"C&S Electric Limited\",\n  \"sales\": \"23,944.73 million\",\n  \"net_profit\": \"3,209.11 million\",\n  \"depreciation\": \"648.63 million\",\n  \"interest\": \"69.23 million\"\n}",
+961,
+61,
+47.2
+],
+"231b405d02cd59645be67465": [
+"{\n  \"business_name\": \"PI Life Science Research Limited\",\n  \"sales\": \"80.72 million\",\n  \"net_profit\": \"47.03 million\",\n  \"depreciation\": \"0.20 million\",\n  \"interest\": \"52.98 million\"\n}",
+1123,
+58,
+45.49
+],
+"60e7aed11b59cc47db811568": [
+"{\n  \"business_name\": \"Tr Jeluri Hinlewndi rower Transmlston Umited\",\n  \"sales\": \"250.25\",\n  \"net_profit\": \"5.50\",\n  \"depreciation\": \"8.12\",\n  \"interest\": \"12\"\n}",
+613,
+62,
+36.18
+],
+"62680fae45376a1d7791d781": [
+"{\n  \"business_name\": \"SIG MAC & Co.\",\n  \"sales\": \"17,929.28 lakh\",\n  \"net_profit\": \"256.13 lakh\",\n  \"depreciation\": \"46.14 lakh\",\n  \"interest\": \"101.27 lakh\"\n}",
+838,
+59,
+39.83
+],
+"6e33c18be4f9bc94bdc45529": [
+"{\n  \"business_name\": \"SANGITA GUPTA & ASSOCIATES\",\n  \"sales\": \"11,779.39\",\n  \"net_profit\": \"1,200.33\",\n  \"depreciation\": \"153.89\",\n  \"interest\": \"142.86\"\n}",
+763,
+63,
+36.42
+],
+"7bf1107bcd3253bf6475796b": [
+"{\n  \"business_name\": \"Chartered Accountants Midwest Limited (Formerly known as Midwest Private Limited)\",\n  \"sales\": \"4,217.71\",\n  \"net_profit\": \"976.28\",\n  \"depreciation\": \"190.30\",\n  \"interest\": \"84.17\"\n}",
+1860,
+65,
+75.71
+],
+"9757f3b8a1d3b717215b17bd": [
+"{\n  \"business_name\": \"Mundra & Co.\",\n  \"sales\": \"5,832.96 ` Lakhs\",\n  \"net_profit\": \"1,544.13 ` Lakhs\",\n  \"depreciation\": \"4.18 ` Lakhs\",\n  \"interest\": \"92.33 ` Lakhs\"\n}",
+800,
+69,
+34.2
+],
+"af008cf22917f92cec743249": [
+"{\n  \"business_name\": \"Subros Limited\",\n  \"sales\": \"3,79,416.50\",\n  \"net_profit\": \"16,577.75\",\n  \"depreciation\": \"12,492.86\",\n  \"interest\": \"963.06\"\n}",
+979,
+60,
+42.61
+],
+"f72bed67eeba903e7d59d78e": [
+"{\n  \"business_name\": \"Griptronics Enterprises Private Limited\",\n  \"sales\": null,\n  \"net_profit\": null,\n  \"depreciation\": \"0.61\",\n  \"interest\": \"- 0.08\"\n}",
+515,
+51,
+29.36
+],
+"ffd512c2a97cdd83cacc3b5f": [
+"{\n  \"business_name\": \"MOS Utility Limited\",\n  \"sales\": \"24760.96\",\n  \"net_profit\": \"1486.69\",\n  \"depreciation\": \"387.58\",\n  \"interest\": \"430.82\"\n}",
+870,
+55,
+45.02
+]
+},
+"model": "granite4:micro"
+}
