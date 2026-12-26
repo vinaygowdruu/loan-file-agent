@@ -1,0 +1,122 @@
+[
+ {
+  "file": "balaji",
+  "url": "https://nsearchives.nseindia.com/corporate/BALAJIPHOSPHATES_03092026211215_30TH_ANNUAL_REPORT.pdf",
+  "page": 122,
+  "truth": {
+   "business_name": null,
+   "sales": 1354764000.0,
+   "net_profit": 94369000.0,
+   "depreciation": 9965000.0,
+   "interest": 32181000.0
+  }
+ },
+ {
+  "file": "omnitech",
+  "url": "https://nsearchives.nseindia.com/annual_reports/AR_31159_OMNI_2025_2026_A_6301799_02092026200238.pdf",
+  "page": 104,
+  "truth": {
+   "business_name": "Omnitech Engineering Limited",
+   "sales": 5116820000.0,
+   "net_profit": 771970000.0,
+   "depreciation": 460330000.0,
+   "interest": 390580000.0
+  }
+ },
+ {
+  "file": "likhitha",
+  "url": "https://nsearchives.nseindia.com/corporate/LIKHITHA_05092026174146_Stock_Exchange.pdf",
+  "page": 142,
+  "truth": {
+   "business_name": null,
+   "sales": 4567344000.0,
+   "net_profit": 400210000.0,
+   "depreciation": 71217000.0,
+   "interest": 10653000.0
+  }
+ },
+ {
+  "file": "yudiz",
+  "url": "https://archives.nseindia.com/annual_reports/SME_AR_31158_YUDIZ_2025_2026_A_3837522_02092026194931.pdf",
+  "page": 57,
+  "truth": {
+   "business_name": "Yudiz Solutions Limited",
+   "sales": 217514000.0,
+   "net_profit": 3603000.0,
+   "depreciation": 3411000.0,
+   "interest": 344000.0
+  }
+ },
+ {
+  "file": "powergrid",
+  "url": "https://www.powergrid.in/sites/default/files/financial_results/FS%20for%20PKIICTL.pdf",
+  "page": 24,
+  "truth": {
+   "business_name": "POWERGRID Khavda II-C Transmission Limited",
+   "sales": 3086675000.0,
+   "net_profit": 525683000.0,
+   "depreciation": 95902000.0,
+   "interest": 2042645000.0
+  }
+ },
+ {
+  "file": "aaidea",
+  "url": "https://www.ril.com/sites/default/files/2026-05/Aaidea_Solutions_Limited.pdf",
+  "page": 15,
+  "truth": {
+   "business_name": "Aaidea Solutions Limited",
+   "sales": 581900000.0,
+   "net_profit": 48100000.0,
+   "depreciation": 52300000.0,
+   "interest": 45100000.0
+  }
+ },
+ {
+  "file": "mahindra",
+  "url": "https://mahindralogistics.com/tabs/cms/files/Subsidiary-Financial-Statements-FY26.pdf",
+  "page": 12,
+  "truth": {
+   "business_name": "2 X 2 Logistics Private Limited",
+   "sales": 1112060000.0,
+   "net_profit": 144123000.0,
+   "depreciation": 60876000.0,
+   "interest": 32824000.0
+  }
+ },
+ {
+  "file": "mahindra",
+  "url": "https://mahindralogistics.com/tabs/cms/files/Subsidiary-Financial-Statements-FY26.pdf",
+  "page": 130,
+  "truth": {
+   "business_name": "MLL Express Services Private Limited",
+   "sales": 4591558000.0,
+   "net_profit": -682670000.0,
+   "depreciation": 247650000.0,
+   "interest": 123501000.0
+  }
+ },
+ {
+  "file": "pillstrong-infra",
+  "url": "https://www.adaniports.com/-/media/project/ports/investors/fy25-26/pillstrong-infra-private-limited.pdf",
+  "page": 17,
+  "truth": {
+   "business_name": "Pillstrong Infra Private Limited",
+   "sales": 543000.0,
+   "net_profit": -196000.0,
+   "depreciation": null,
+   "interest": 587000.0
+  }
+ },
+ {
+  "file": "dependencia-logistics",
+  "url": "https://www.adaniports.com/-/media/project/ports/investors/fy25-26/dependencia-logistics-private-limited.pdf",
+  "page": 19,
+  "truth": {
+   "business_name": "Dependencia Logistics Private Limited",
+   "sales": null,
+   "net_profit": 245000.0,
+   "depreciation": null,
+   "interest": 0.0
+  }
+ }
+]
