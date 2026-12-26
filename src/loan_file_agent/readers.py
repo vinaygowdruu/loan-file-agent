@@ -14,9 +14,20 @@ from typing import Any, Protocol
 
 import httpx
 
-from loan_file_agent.fields import BY_CODE, DOC_NAMES, FIELDS, page_unit, parse, same, well_formed
-from loan_file_agent.proof import is_issuer, judge, judge_currency, known_layout, tidy_name
-from loan_file_agent.reading import Doc, find
+from loan_file_agent.columns import read_accounts, read_columns
+from loan_file_agent.fields import (
+    BY_CODE,
+    DOC_NAMES,
+    FIELDS,
+    only_number,
+    page_unit,
+    parse,
+    same,
+    well_formed,
+    without_unit,
+)
+from loan_file_agent.proof import is_issuer, judge, judge_currency, known_layout, nothing_printed, tidy_name
+from loan_file_agent.reading import Doc, find, segments
 
 PROMPT_VERSION = "extract-1"
 
@@ -85,7 +96,7 @@ _TITLES = {
 
 def classify(doc: Doc) -> str | None:
     """Document type from its heading. None when the heading is missing or unclear."""
-    head = "\n".join(doc.text.split("\n")[:6])
+    head = "\n".join(segments(doc.pages[0].words)[:10]) if doc.pages else ""
     hits = [k for k, rx in _TITLES.items() if re.search(rx.replace(" ", r"\s*"), head, re.I | re.M)]
     if "invoice" in hits:
         return "invoice"  # its rule wants the whole title line, so it is the surest
@@ -225,6 +236,18 @@ def read_with_model(model: Model, kind: str, text: str) -> tuple[dict[str, str |
 
 
 # ---------------------------------------------------------------- combining them
+def one_column(doc: Doc, options: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """One model says 'Kaveri Traders', the other 'Kaveri Traders held by', with the label of the next column.
+    When the shorter name fills a column by itself, the longer one is cut to it."""
+    short, long = sorted(options, key=lambda o: len(str(o["value"])))
+    pieces = [s for p in doc.pages for s in segments(p.words)]
+    a, b = (re.sub(r"\s+", "", str(o["value"])).lower() for o in (short, long))
+    alone = any(re.sub(r"\s+", "", s).lower() == a for s in pieces)
+    if a != b and alone and (b.startswith(a) or b.endswith(a)) and len(a) > 5:
+        long |= {k: short[k] for k in ("value", "printed", "page", "box") if k in short}
+    return options
+
+
 def combine(
     kind: str,
     doc: Doc,
@@ -243,6 +266,8 @@ def combine(
     if not known and (by_model or by_second):
         # On a new layout a pattern can only match by accident, or because someone planted its label.
         readers = [("model", by_model), ("second model", by_second or {})]
+    columns = read_columns(doc) if kind == "financials" and not known else None
+    accounts = read_accounts(doc, columns)
     out: dict[str, dict[str, Any]] = {}
     for name, (value_kind, _) in FIELDS[kind].items():
         if value_kind == "currency":
@@ -255,19 +280,36 @@ def combine(
                 printed = tidy_name(printed)
                 if printed and is_issuer(kind, doc, printed):
                     continue
+            if printed and value_kind == "money":
+                printed = without_unit(printed, unit)
+            if printed and value_kind == "int":
+                printed = only_number(printed)
             damaged = value_kind == "money" and printed and not well_formed(printed)
             where = find(doc, printed) if printed and not damaged else None
             value = parse(value_kind, printed, unit) if where else None
             if value is not None:
                 options.append({"reader": reader, "printed": printed, "value": value, **(where or {})})
+        if name in accounts:
+            figure, row = accounts[name]
+            if figure is None:  # the row is there, with a dash for this year: whatever a model says is from elsewhere
+                out[name] = nothing_printed(kind, name, options)
+                continue
+            w = columns.figure(row) if columns else None
+            if w and (value := parse("money", figure, unit)) is not None:
+                box = {"page": 1, "box": [round(b, 4) for b in w[1:]]}
+                options.insert(0, {"reader": "column", "printed": figure, "value": value, **box})
         invented = any(a.get(name) for r, a in readers if r != "patterns") and not options
-        if len(options) == 2 and same(value_kind, options[0]["value"], options[1]["value"]):
+        if value_kind == "text" and len(options) == 2:
+            options = one_column(doc, options)
+        votes = [[o for o in options if same(value_kind, o["value"], x["value"])] for x in options]
+        most = max(votes, key=len, default=[])
+        if len(most) >= 2:  # two of two, or two of three
             status = "agreed"
-        elif len(options) == 2:
+        elif len(options) >= 2:
             status = "conflict"
         else:
             status = "single" if options else "missing"
-        best = options[0] if options and status != "conflict" else {}
+        best = most[0] if most and status != "conflict" else {}
         field = {
             "status": status,
             "value": best.get("value"),
@@ -277,5 +319,5 @@ def combine(
             "options": options,
             "invented": invented,
         }
-        out[name] = judge(kind, doc, name, field, known)
+        out[name] = judge(kind, doc, name, field, known, columns)
     return out

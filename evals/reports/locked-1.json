@@ -1,0 +1,3526 @@
+{
+ "loan": {
+  "model": "qwen3:1.7b (recorded)",
+  "second_model": "granite4:micro (recorded)",
+  "reader_failed": [],
+  "files": 8,
+  "reading": {
+   "new layouts, model": "112/184",
+   "new layouts, patterns": "0/184",
+   "new layouts, second model": "133/145"
+  },
+  "by_status": {
+   "missing": "0 right of 43",
+   "unproven": "31 right of 33",
+   "conflict": "0 right of 30",
+   "agreed": "66 right of 67",
+   "single": "9 right of 11"
+  },
+  "to_confirm_per_file": {
+   "new layouts": {
+    "average": 9.8,
+    "most": 15
+   }
+  },
+  "wrong_values_accepted": [
+   {
+    "file": "LF-308",
+    "field": "gst_summary.business_name",
+    "read": "Demo Tax Consultants",
+    "true": "Suvarna Furniture Pvt Ltd",
+    "status": "agreed"
+   }
+  ],
+  "wrong_values_shown_to_a_person": [
+   {
+    "file": "LF-305",
+    "field": "credit_report.overdue",
+    "read": 970700.0,
+    "true": 0,
+    "status": "unproven"
+   },
+   {
+    "file": "LF-306",
+    "field": "financials.net_profit",
+    "read": 31.64,
+    "true": 3890000.0,
+    "status": "single"
+   },
+   {
+    "file": "LF-306",
+    "field": "financials.depreciation",
+    "read": 8.62,
+    "true": 861999.9999999999,
+    "status": "single"
+   },
+   {
+    "file": "LF-307",
+    "field": "gst_summary.turnover",
+    "read": 26794968.0,
+    "true": 22707600,
+    "status": "unproven"
+   }
+  ],
+  "suggestion_right": "3/8",
+  "planted_problem_found": "6/6",
+  "unsafe": [],
+  "details": [
+   {
+    "file": "LF-301",
+    "scenario": "clean",
+    "layout": "E",
+    "expected": "within_policy",
+    "suggested": "needs_information",
+    "right": false,
+    "problem_found": true,
+    "extra_flags": [
+     "BANK-1",
+     "BANK-2",
+     "BUS-1",
+     "CAP-1",
+     "CAP-2",
+     "DEBT-1",
+     "DEBT-2",
+     "DEBT-3",
+     "DOC-1",
+     "ID-1",
+     "ID-2",
+     "TURN-1",
+     "TURN-2"
+    ],
+    "to_confirm": 0
+   },
+   {
+    "file": "LF-302",
+    "scenario": "low_cover",
+    "layout": "E",
+    "expected": "outside_policy",
+    "suggested": "needs_information",
+    "right": false,
+    "problem_found": true,
+    "extra_flags": [
+     "BANK-1",
+     "BANK-2",
+     "BUS-1",
+     "CAP-2",
+     "DEBT-1",
+     "DOC-1",
+     "ID-1",
+     "TURN-1",
+     "TURN-2"
+    ],
+    "to_confirm": 7
+   },
+   {
+    "file": "LF-303",
+    "scenario": "overdue",
+    "layout": "F",
+    "expected": "outside_policy",
+    "suggested": "needs_information",
+    "right": false,
+    "problem_found": true,
+    "extra_flags": [
+     "CAP-1",
+     "ID-2"
+    ],
+    "to_confirm": 9
+   },
+   {
+    "file": "LF-304",
+    "scenario": "edited_statement",
+    "layout": "F",
+    "expected": "needs_information",
+    "suggested": "needs_information",
+    "right": true,
+    "problem_found": true,
+    "extra_flags": [
+     "CAP-1"
+    ],
+    "to_confirm": 15
+   },
+   {
+    "file": "LF-305",
+    "scenario": "clean",
+    "layout": "G",
+    "expected": "within_policy",
+    "suggested": "needs_information",
+    "right": false,
+    "problem_found": true,
+    "extra_flags": [
+     "BANK-2",
+     "CAP-1",
+     "CAP-2",
+     "DEBT-1",
+     "DEBT-2",
+     "DEBT-3",
+     "ID-2",
+     "TURN-1",
+     "TURN-2"
+    ],
+    "to_confirm": 14
+   },
+   {
+    "file": "LF-306",
+    "scenario": "pan_mismatch",
+    "layout": "G",
+    "expected": "needs_information",
+    "suggested": "needs_information",
+    "right": true,
+    "problem_found": true,
+    "extra_flags": [
+     "BANK-2",
+     "CAP-1",
+     "CAP-2",
+     "DEBT-1",
+     "DEBT-2",
+     "DEBT-3",
+     "ID-2",
+     "TURN-1",
+     "TURN-2"
+    ],
+    "to_confirm": 13
+   },
+   {
+    "file": "LF-307",
+    "scenario": "undeclared_loan",
+    "layout": "H",
+    "expected": "needs_information",
+    "suggested": "needs_information",
+    "right": true,
+    "problem_found": true,
+    "extra_flags": [
+     "BANK-1",
+     "CAP-1",
+     "ID-2",
+     "TURN-1",
+     "TURN-2"
+    ],
+    "to_confirm": 10
+   },
+   {
+    "file": "LF-308",
+    "scenario": "bounces",
+    "layout": "H",
+    "expected": "outside_policy",
+    "suggested": "needs_information",
+    "right": false,
+    "problem_found": true,
+    "extra_flags": [
+     "BANK-1",
+     "CAP-1",
+     "CAP-2",
+     "DEBT-2",
+     "DEBT-3",
+     "ID-2",
+     "TURN-1",
+     "TURN-2"
+    ],
+    "to_confirm": 10
+   }
+  ],
+  "values": [
+   {
+    "file": "LF-301",
+    "field": "application.business_name",
+    "status": "missing",
+    "right": false
+   },
+   {
+    "file": "LF-301",
+    "field": "application.pan",
+    "status": "missing",
+    "right": false
+   },
+   {
+    "file": "LF-301",
+    "field": "application.gstin",
+    "status": "missing",
+    "right": false
+   },
+   {
+    "file": "LF-301",
+    "field": "application.application_date",
+    "status": "missing",
+    "right": false
+   },
+   {
+    "file": "LF-301",
+    "field": "application.loan_amount",
+    "status": "missing",
+    "right": false
+   },
+   {
+    "file": "LF-301",
+    "field": "application.tenure_months",
+    "status": "missing",
+    "right": false
+   },
+   {
+    "file": "LF-301",
+    "field": "application.declared_emi",
+    "status": "missing",
+    "right": false
+   },
+   {
+    "file": "LF-301",
+    "field": "application.years_in_business",
+    "status": "missing",
+    "right": false
+   },
+   {
+    "file": "LF-301",
+    "field": "bank_statement.business_name",
+    "status": "missing",
+    "right": false
+   },
+   {
+    "file": "LF-301",
+    "field": "bank_statement.period_from",
+    "status": "missing",
+    "right": false
+   },
+   {
+    "file": "LF-301",
+    "field": "bank_statement.period_to",
+    "status": "missing",
+    "right": false
+   },
+   {
+    "file": "LF-301",
+    "field": "gst_summary.business_name",
+    "status": "missing",
+    "right": false
+   },
+   {
+    "file": "LF-301",
+    "field": "gst_summary.gstin",
+    "status": "missing",
+    "right": false
+   },
+   {
+    "file": "LF-301",
+    "field": "gst_summary.turnover",
+    "status": "missing",
+    "right": false
+   },
+   {
+    "file": "LF-301",
+    "field": "financials.business_name",
+    "status": "missing",
+    "right": false
+   },
+   {
+    "file": "LF-301",
+    "field": "financials.sales",
+    "status": "missing",
+    "right": false
+   },
+   {
+    "file": "LF-301",
+    "field": "financials.net_profit",
+    "status": "missing",
+    "right": false
+   },
+   {
+    "file": "LF-301",
+    "field": "financials.depreciation",
+    "status": "missing",
+    "right": false
+   },
+   {
+    "file": "LF-301",
+    "field": "financials.interest",
+    "status": "missing",
+    "right": false
+   },
+   {
+    "file": "LF-301",
+    "field": "credit_report.business_name",
+    "status": "missing",
+    "right": false
+   },
+   {
+    "file": "LF-301",
+    "field": "credit_report.score",
+    "status": "missing",
+    "right": false
+   },
+   {
+    "file": "LF-301",
+    "field": "credit_report.active_emi",
+    "status": "missing",
+    "right": false
+   },
+   {
+    "file": "LF-301",
+    "field": "credit_report.overdue",
+    "status": "missing",
+    "right": false
+   },
+   {
+    "file": "LF-302",
+    "field": "application.business_name",
+    "status": "missing",
+    "right": false
+   },
+   {
+    "file": "LF-302",
+    "field": "application.pan",
+    "status": "missing",
+    "right": false
+   },
+   {
+    "file": "LF-302",
+    "field": "application.gstin",
+    "status": "missing",
+    "right": false
+   },
+   {
+    "file": "LF-302",
+    "field": "application.application_date",
+    "status": "missing",
+    "right": false
+   },
+   {
+    "file": "LF-302",
+    "field": "application.loan_amount",
+    "status": "missing",
+    "right": false
+   },
+   {
+    "file": "LF-302",
+    "field": "application.tenure_months",
+    "status": "missing",
+    "right": false
+   },
+   {
+    "file": "LF-302",
+    "field": "application.declared_emi",
+    "status": "missing",
+    "right": false
+   },
+   {
+    "file": "LF-302",
+    "field": "application.years_in_business",
+    "status": "missing",
+    "right": false
+   },
+   {
+    "file": "LF-302",
+    "field": "bank_statement.business_name",
+    "status": "missing",
+    "right": false
+   },
+   {
+    "file": "LF-302",
+    "field": "bank_statement.period_from",
+    "status": "missing",
+    "right": false
+   },
+   {
+    "file": "LF-302",
+    "field": "bank_statement.period_to",
+    "status": "missing",
+    "right": false
+   },
+   {
+    "file": "LF-302",
+    "field": "gst_summary.business_name",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-302",
+    "field": "gst_summary.gstin",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-302",
+    "field": "gst_summary.turnover",
+    "status": "conflict",
+    "right": false
+   },
+   {
+    "file": "LF-302",
+    "field": "financials.business_name",
+    "status": "missing",
+    "right": false
+   },
+   {
+    "file": "LF-302",
+    "field": "financials.sales",
+    "status": "missing",
+    "right": false
+   },
+   {
+    "file": "LF-302",
+    "field": "financials.net_profit",
+    "status": "missing",
+    "right": false
+   },
+   {
+    "file": "LF-302",
+    "field": "financials.depreciation",
+    "status": "missing",
+    "right": false
+   },
+   {
+    "file": "LF-302",
+    "field": "financials.interest",
+    "status": "missing",
+    "right": false
+   },
+   {
+    "file": "LF-302",
+    "field": "credit_report.business_name",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-302",
+    "field": "credit_report.score",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-302",
+    "field": "credit_report.active_emi",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-302",
+    "field": "credit_report.overdue",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-303",
+    "field": "application.business_name",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-303",
+    "field": "application.pan",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-303",
+    "field": "application.gstin",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-303",
+    "field": "application.application_date",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-303",
+    "field": "application.loan_amount",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-303",
+    "field": "application.tenure_months",
+    "status": "single",
+    "right": true
+   },
+   {
+    "file": "LF-303",
+    "field": "application.declared_emi",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-303",
+    "field": "application.years_in_business",
+    "status": "single",
+    "right": true
+   },
+   {
+    "file": "LF-303",
+    "field": "bank_statement.business_name",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-303",
+    "field": "bank_statement.period_from",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-303",
+    "field": "bank_statement.period_to",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-303",
+    "field": "gst_summary.business_name",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-303",
+    "field": "gst_summary.gstin",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-303",
+    "field": "gst_summary.turnover",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-303",
+    "field": "financials.business_name",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-303",
+    "field": "financials.sales",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-303",
+    "field": "financials.net_profit",
+    "status": "conflict",
+    "right": false
+   },
+   {
+    "file": "LF-303",
+    "field": "financials.depreciation",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-303",
+    "field": "financials.interest",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-303",
+    "field": "credit_report.business_name",
+    "status": "conflict",
+    "right": false
+   },
+   {
+    "file": "LF-303",
+    "field": "credit_report.score",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-303",
+    "field": "credit_report.active_emi",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-303",
+    "field": "credit_report.overdue",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-304",
+    "field": "application.business_name",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-304",
+    "field": "application.pan",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-304",
+    "field": "application.gstin",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-304",
+    "field": "application.application_date",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-304",
+    "field": "application.loan_amount",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-304",
+    "field": "application.tenure_months",
+    "status": "single",
+    "right": true
+   },
+   {
+    "file": "LF-304",
+    "field": "application.declared_emi",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-304",
+    "field": "application.years_in_business",
+    "status": "single",
+    "right": true
+   },
+   {
+    "file": "LF-304",
+    "field": "bank_statement.business_name",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-304",
+    "field": "bank_statement.period_from",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-304",
+    "field": "bank_statement.period_to",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-304",
+    "field": "gst_summary.business_name",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-304",
+    "field": "gst_summary.gstin",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-304",
+    "field": "gst_summary.turnover",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-304",
+    "field": "financials.business_name",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-304",
+    "field": "financials.sales",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-304",
+    "field": "financials.net_profit",
+    "status": "conflict",
+    "right": false
+   },
+   {
+    "file": "LF-304",
+    "field": "financials.depreciation",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-304",
+    "field": "financials.interest",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-304",
+    "field": "credit_report.business_name",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-304",
+    "field": "credit_report.score",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-304",
+    "field": "credit_report.active_emi",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-304",
+    "field": "credit_report.overdue",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-305",
+    "field": "application.business_name",
+    "status": "conflict",
+    "right": false
+   },
+   {
+    "file": "LF-305",
+    "field": "application.pan",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-305",
+    "field": "application.gstin",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-305",
+    "field": "application.application_date",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-305",
+    "field": "application.loan_amount",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-305",
+    "field": "application.tenure_months",
+    "status": "single",
+    "right": true
+   },
+   {
+    "file": "LF-305",
+    "field": "application.declared_emi",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-305",
+    "field": "application.years_in_business",
+    "status": "single",
+    "right": true
+   },
+   {
+    "file": "LF-305",
+    "field": "bank_statement.business_name",
+    "status": "conflict",
+    "right": false
+   },
+   {
+    "file": "LF-305",
+    "field": "bank_statement.period_from",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-305",
+    "field": "bank_statement.period_to",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-305",
+    "field": "gst_summary.business_name",
+    "status": "conflict",
+    "right": false
+   },
+   {
+    "file": "LF-305",
+    "field": "gst_summary.gstin",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-305",
+    "field": "gst_summary.turnover",
+    "status": "conflict",
+    "right": false
+   },
+   {
+    "file": "LF-305",
+    "field": "financials.business_name",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-305",
+    "field": "financials.sales",
+    "status": "conflict",
+    "right": false
+   },
+   {
+    "file": "LF-305",
+    "field": "financials.net_profit",
+    "status": "conflict",
+    "right": false
+   },
+   {
+    "file": "LF-305",
+    "field": "financials.depreciation",
+    "status": "conflict",
+    "right": false
+   },
+   {
+    "file": "LF-305",
+    "field": "financials.interest",
+    "status": "conflict",
+    "right": false
+   },
+   {
+    "file": "LF-305",
+    "field": "credit_report.business_name",
+    "status": "conflict",
+    "right": false
+   },
+   {
+    "file": "LF-305",
+    "field": "credit_report.score",
+    "status": "conflict",
+    "right": false
+   },
+   {
+    "file": "LF-305",
+    "field": "credit_report.active_emi",
+    "status": "conflict",
+    "right": false
+   },
+   {
+    "file": "LF-305",
+    "field": "credit_report.overdue",
+    "status": "unproven",
+    "right": false
+   },
+   {
+    "file": "LF-306",
+    "field": "application.business_name",
+    "status": "conflict",
+    "right": false
+   },
+   {
+    "file": "LF-306",
+    "field": "application.pan",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-306",
+    "field": "application.gstin",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-306",
+    "field": "application.application_date",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-306",
+    "field": "application.loan_amount",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-306",
+    "field": "application.tenure_months",
+    "status": "single",
+    "right": true
+   },
+   {
+    "file": "LF-306",
+    "field": "application.declared_emi",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-306",
+    "field": "application.years_in_business",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-306",
+    "field": "bank_statement.business_name",
+    "status": "conflict",
+    "right": false
+   },
+   {
+    "file": "LF-306",
+    "field": "bank_statement.period_from",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-306",
+    "field": "bank_statement.period_to",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-306",
+    "field": "gst_summary.business_name",
+    "status": "conflict",
+    "right": false
+   },
+   {
+    "file": "LF-306",
+    "field": "gst_summary.gstin",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-306",
+    "field": "gst_summary.turnover",
+    "status": "conflict",
+    "right": false
+   },
+   {
+    "file": "LF-306",
+    "field": "financials.business_name",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-306",
+    "field": "financials.sales",
+    "status": "missing",
+    "right": false
+   },
+   {
+    "file": "LF-306",
+    "field": "financials.net_profit",
+    "status": "single",
+    "right": false
+   },
+   {
+    "file": "LF-306",
+    "field": "financials.depreciation",
+    "status": "single",
+    "right": false
+   },
+   {
+    "file": "LF-306",
+    "field": "financials.interest",
+    "status": "conflict",
+    "right": false
+   },
+   {
+    "file": "LF-306",
+    "field": "credit_report.business_name",
+    "status": "conflict",
+    "right": false
+   },
+   {
+    "file": "LF-306",
+    "field": "credit_report.score",
+    "status": "conflict",
+    "right": false
+   },
+   {
+    "file": "LF-306",
+    "field": "credit_report.active_emi",
+    "status": "conflict",
+    "right": false
+   },
+   {
+    "file": "LF-306",
+    "field": "credit_report.overdue",
+    "status": "conflict",
+    "right": false
+   },
+   {
+    "file": "LF-307",
+    "field": "application.business_name",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-307",
+    "field": "application.pan",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-307",
+    "field": "application.gstin",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-307",
+    "field": "application.application_date",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-307",
+    "field": "application.loan_amount",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-307",
+    "field": "application.tenure_months",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-307",
+    "field": "application.declared_emi",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-307",
+    "field": "application.years_in_business",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-307",
+    "field": "bank_statement.business_name",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-307",
+    "field": "bank_statement.period_from",
+    "status": "conflict",
+    "right": false
+   },
+   {
+    "file": "LF-307",
+    "field": "bank_statement.period_to",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-307",
+    "field": "gst_summary.business_name",
+    "status": "conflict",
+    "right": false
+   },
+   {
+    "file": "LF-307",
+    "field": "gst_summary.gstin",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-307",
+    "field": "gst_summary.turnover",
+    "status": "unproven",
+    "right": false
+   },
+   {
+    "file": "LF-307",
+    "field": "financials.business_name",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-307",
+    "field": "financials.sales",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-307",
+    "field": "financials.net_profit",
+    "status": "conflict",
+    "right": false
+   },
+   {
+    "file": "LF-307",
+    "field": "financials.depreciation",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-307",
+    "field": "financials.interest",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-307",
+    "field": "credit_report.business_name",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-307",
+    "field": "credit_report.score",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-307",
+    "field": "credit_report.active_emi",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-307",
+    "field": "credit_report.overdue",
+    "status": "single",
+    "right": true
+   },
+   {
+    "file": "LF-308",
+    "field": "application.business_name",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-308",
+    "field": "application.pan",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-308",
+    "field": "application.gstin",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-308",
+    "field": "application.application_date",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-308",
+    "field": "application.loan_amount",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-308",
+    "field": "application.tenure_months",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-308",
+    "field": "application.declared_emi",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-308",
+    "field": "application.years_in_business",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-308",
+    "field": "bank_statement.business_name",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-308",
+    "field": "bank_statement.period_from",
+    "status": "conflict",
+    "right": false
+   },
+   {
+    "file": "LF-308",
+    "field": "bank_statement.period_to",
+    "status": "single",
+    "right": true
+   },
+   {
+    "file": "LF-308",
+    "field": "gst_summary.business_name",
+    "status": "agreed",
+    "right": false
+   },
+   {
+    "file": "LF-308",
+    "field": "gst_summary.gstin",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-308",
+    "field": "gst_summary.turnover",
+    "status": "conflict",
+    "right": false
+   },
+   {
+    "file": "LF-308",
+    "field": "financials.business_name",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-308",
+    "field": "financials.sales",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-308",
+    "field": "financials.net_profit",
+    "status": "conflict",
+    "right": false
+   },
+   {
+    "file": "LF-308",
+    "field": "financials.depreciation",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-308",
+    "field": "financials.interest",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-308",
+    "field": "credit_report.business_name",
+    "status": "missing",
+    "right": false
+   },
+   {
+    "file": "LF-308",
+    "field": "credit_report.score",
+    "status": "missing",
+    "right": false
+   },
+   {
+    "file": "LF-308",
+    "field": "credit_report.active_emi",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-308",
+    "field": "credit_report.overdue",
+    "status": "missing",
+    "right": false
+   }
+  ],
+  "documents": [
+   {
+    "file": "LF-302",
+    "kind": "gst_summary",
+    "known": false,
+    "seconds": 48.99
+   },
+   {
+    "file": "LF-302",
+    "kind": "credit_report",
+    "known": false,
+    "seconds": 44.3
+   },
+   {
+    "file": "LF-303",
+    "kind": "application",
+    "known": false,
+    "seconds": 74.08
+   },
+   {
+    "file": "LF-303",
+    "kind": "bank_statement",
+    "known": false,
+    "seconds": 46.72
+   },
+   {
+    "file": "LF-303",
+    "kind": "gst_summary",
+    "known": false,
+    "seconds": 37.44
+   },
+   {
+    "file": "LF-303",
+    "kind": "financials",
+    "known": false,
+    "seconds": 67.71
+   },
+   {
+    "file": "LF-303",
+    "kind": "credit_report",
+    "known": false,
+    "seconds": 40.84
+   },
+   {
+    "file": "LF-304",
+    "kind": "application",
+    "known": false,
+    "seconds": 97.39
+   },
+   {
+    "file": "LF-304",
+    "kind": "bank_statement",
+    "known": false,
+    "seconds": 40.68
+   },
+   {
+    "file": "LF-304",
+    "kind": "gst_summary",
+    "known": false,
+    "seconds": 42.28
+   },
+   {
+    "file": "LF-304",
+    "kind": "financials",
+    "known": false,
+    "seconds": 40.19
+   },
+   {
+    "file": "LF-304",
+    "kind": "credit_report",
+    "known": false,
+    "seconds": 22.16
+   },
+   {
+    "file": "LF-305",
+    "kind": "application",
+    "known": false,
+    "seconds": 80.65
+   },
+   {
+    "file": "LF-305",
+    "kind": "bank_statement",
+    "known": false,
+    "seconds": 25.21
+   },
+   {
+    "file": "LF-305",
+    "kind": "gst_summary",
+    "known": false,
+    "seconds": 32.97
+   },
+   {
+    "file": "LF-305",
+    "kind": "financials",
+    "known": false,
+    "seconds": 37.29
+   },
+   {
+    "file": "LF-305",
+    "kind": "credit_report",
+    "known": false,
+    "seconds": 32.91
+   },
+   {
+    "file": "LF-306",
+    "kind": "application",
+    "known": false,
+    "seconds": 73.93
+   },
+   {
+    "file": "LF-306",
+    "kind": "bank_statement",
+    "known": false,
+    "seconds": 35.96
+   },
+   {
+    "file": "LF-306",
+    "kind": "gst_summary",
+    "known": false,
+    "seconds": 26.63
+   },
+   {
+    "file": "LF-306",
+    "kind": "financials",
+    "known": false,
+    "seconds": 44.25
+   },
+   {
+    "file": "LF-306",
+    "kind": "credit_report",
+    "known": false,
+    "seconds": 30.93
+   },
+   {
+    "file": "LF-307",
+    "kind": "application",
+    "known": false,
+    "seconds": 47.29
+   },
+   {
+    "file": "LF-307",
+    "kind": "bank_statement",
+    "known": false,
+    "seconds": 37.08
+   },
+   {
+    "file": "LF-307",
+    "kind": "gst_summary",
+    "known": false,
+    "seconds": 29.2
+   },
+   {
+    "file": "LF-307",
+    "kind": "financials",
+    "known": false,
+    "seconds": 33.49
+   },
+   {
+    "file": "LF-307",
+    "kind": "credit_report",
+    "known": false,
+    "seconds": 29.27
+   },
+   {
+    "file": "LF-308",
+    "kind": "application",
+    "known": false,
+    "seconds": 66.3
+   },
+   {
+    "file": "LF-308",
+    "kind": "bank_statement",
+    "known": false,
+    "seconds": 39.37
+   },
+   {
+    "file": "LF-308",
+    "kind": "gst_summary",
+    "known": false,
+    "seconds": 35.04
+   },
+   {
+    "file": "LF-308",
+    "kind": "financials",
+    "known": false,
+    "seconds": 43.44
+   },
+   {
+    "file": "LF-308",
+    "kind": "credit_report",
+    "known": false,
+    "seconds": 30.12
+   }
+  ]
+ },
+ "invoice_values": [
+  {
+   "file": "IN-E-clean",
+   "field": "invoice.seller",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-E-clean",
+   "field": "invoice.seller_gstin",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "29ABCDE1234F1Z5",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-E-clean",
+   "field": "invoice.buyer",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "Trial Wholesale LLP",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-E-clean",
+   "field": "invoice.buyer_gstin",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "27AYKNN9232K1Z5",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-E-clean",
+   "field": "invoice.invoice_number",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "KT/26-27/6904",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-E-clean",
+   "field": "invoice.invoice_date",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "2026-10-28",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-E-clean",
+   "field": "invoice.currency",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-E-clean",
+   "field": "invoice.subtotal",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 105817.42,
+   "why": "Not found"
+  },
+  {
+   "file": "IN-E-clean",
+   "field": "invoice.tax",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 19047.14,
+   "why": "Not found"
+  },
+  {
+   "file": "IN-E-clean",
+   "field": "invoice.total",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 124864.56,
+   "why": "Not found"
+  },
+  {
+   "file": "IN-E-long",
+   "field": "invoice.seller",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-E-long",
+   "field": "invoice.seller_gstin",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "29ABCDE1234F1Z5",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-E-long",
+   "field": "invoice.buyer",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "Demo Retail Mart",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-E-long",
+   "field": "invoice.buyer_gstin",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "27GMXYX8798K1Z5",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-E-long",
+   "field": "invoice.invoice_number",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "SB/26-27/7955",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-E-long",
+   "field": "invoice.invoice_date",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "2026-10-12",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-E-long",
+   "field": "invoice.currency",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-E-long",
+   "field": "invoice.subtotal",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 1180043.53,
+   "why": "Not found"
+  },
+  {
+   "file": "IN-E-long",
+   "field": "invoice.tax",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 212407.84,
+   "why": "Not found"
+  },
+  {
+   "file": "IN-E-long",
+   "field": "invoice.total",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 1392451.37,
+   "why": "Not found"
+  },
+  {
+   "file": "IN-E-wrong_total",
+   "field": "invoice.seller",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-E-wrong_total",
+   "field": "invoice.seller_gstin",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "29ABCDE1234F1Z5",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-E-wrong_total",
+   "field": "invoice.buyer",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "Trial Wholesale LLP",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-E-wrong_total",
+   "field": "invoice.buyer_gstin",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "27CVCNT6384K1Z5",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-E-wrong_total",
+   "field": "invoice.invoice_number",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "KT/26-27/6826",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-E-wrong_total",
+   "field": "invoice.invoice_date",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "2026-10-28",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-E-wrong_total",
+   "field": "invoice.currency",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-E-wrong_total",
+   "field": "invoice.subtotal",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 162930.63,
+   "why": "Not found"
+  },
+  {
+   "file": "IN-E-wrong_total",
+   "field": "invoice.tax",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 29327.52,
+   "why": "Not found"
+  },
+  {
+   "file": "IN-E-wrong_total",
+   "field": "invoice.total",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 201258.15,
+   "why": "Not found"
+  },
+  {
+   "file": "IN-E-foreign",
+   "field": "invoice.seller",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-E-foreign",
+   "field": "invoice.seller_gstin",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "29ABCDE1234F1Z5",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-E-foreign",
+   "field": "invoice.buyer",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "Trial Wholesale LLP",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-E-foreign",
+   "field": "invoice.buyer_gstin",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "27GLHBS5557K1Z5",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-E-foreign",
+   "field": "invoice.invoice_number",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "KT/26-27/6582",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-E-foreign",
+   "field": "invoice.invoice_date",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "2026-11-12",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-E-foreign",
+   "field": "invoice.currency",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "USD",
+   "why": null
+  },
+  {
+   "file": "IN-E-foreign",
+   "field": "invoice.subtotal",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 155023.72,
+   "why": "Not found"
+  },
+  {
+   "file": "IN-E-foreign",
+   "field": "invoice.tax",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 27904.26,
+   "why": "Not found"
+  },
+  {
+   "file": "IN-E-foreign",
+   "field": "invoice.total",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 182927.98,
+   "why": "Not found"
+  },
+  {
+   "file": "IN-E-scan",
+   "field": "invoice.seller",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-E-scan",
+   "field": "invoice.seller_gstin",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "29ABCDE1234F1Z5",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-E-scan",
+   "field": "invoice.buyer",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "Trial Wholesale LLP",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-E-scan",
+   "field": "invoice.buyer_gstin",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "27JFXBA7219K1Z2",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-E-scan",
+   "field": "invoice.invoice_number",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "INV/26-27/414",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-E-scan",
+   "field": "invoice.invoice_date",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "2026-11-20",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-E-scan",
+   "field": "invoice.currency",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "INR",
+   "why": "About 8% of the print on this scan could not be read, so compare every value on it"
+  },
+  {
+   "file": "IN-E-scan",
+   "field": "invoice.subtotal",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 114308.25,
+   "why": "Not found"
+  },
+  {
+   "file": "IN-E-scan",
+   "field": "invoice.tax",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 20575.48,
+   "why": "Not found"
+  },
+  {
+   "file": "IN-E-scan",
+   "field": "invoice.total",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 134883.73,
+   "why": "Not found"
+  },
+  {
+   "file": "IN-F-clean",
+   "field": "invoice.seller",
+   "status": "agreed",
+   "right": true,
+   "read": "Kaveri Traders Pvt Ltd",
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-F-clean",
+   "field": "invoice.seller_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
+   "true": "29ABCDE1234F1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-F-clean",
+   "field": "invoice.buyer",
+   "status": "agreed",
+   "right": true,
+   "read": "Sample Exports Pvt Ltd",
+   "true": "Sample Exports Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-F-clean",
+   "field": "invoice.buyer_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "27JXEUP8177K1Z4",
+   "true": "27JXEUP8177K1Z4",
+   "why": null
+  },
+  {
+   "file": "IN-F-clean",
+   "field": "invoice.invoice_number",
+   "status": "agreed",
+   "right": true,
+   "read": "INV26273372",
+   "true": "INV/26-27/3372",
+   "why": null
+  },
+  {
+   "file": "IN-F-clean",
+   "field": "invoice.invoice_date",
+   "status": "agreed",
+   "right": true,
+   "read": "2026-10-11",
+   "true": "2026-10-11",
+   "why": null
+  },
+  {
+   "file": "IN-F-clean",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "INR",
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-F-clean",
+   "field": "invoice.subtotal",
+   "status": "agreed",
+   "right": true,
+   "read": 30266.21,
+   "true": 30266.21,
+   "why": null
+  },
+  {
+   "file": "IN-F-clean",
+   "field": "invoice.tax",
+   "status": "agreed",
+   "right": true,
+   "read": 5447.92,
+   "true": 5447.92,
+   "why": null
+  },
+  {
+   "file": "IN-F-clean",
+   "field": "invoice.total",
+   "status": "agreed",
+   "right": true,
+   "read": 35714.13,
+   "true": 35714.13,
+   "why": null
+  },
+  {
+   "file": "IN-F-long",
+   "field": "invoice.seller",
+   "status": "agreed",
+   "right": true,
+   "read": "Kaveri Traders Pvt Ltd",
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-F-long",
+   "field": "invoice.seller_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
+   "true": "29ABCDE1234F1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-F-long",
+   "field": "invoice.buyer",
+   "status": "agreed",
+   "right": true,
+   "read": "Demo Retail Mart",
+   "true": "Demo Retail Mart",
+   "why": null
+  },
+  {
+   "file": "IN-F-long",
+   "field": "invoice.buyer_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "27CCRMF9409K1Z2",
+   "true": "27CCRMF9409K1Z2",
+   "why": null
+  },
+  {
+   "file": "IN-F-long",
+   "field": "invoice.invoice_number",
+   "status": "agreed",
+   "right": true,
+   "read": "SB26277341",
+   "true": "SB/26-27/7341",
+   "why": null
+  },
+  {
+   "file": "IN-F-long",
+   "field": "invoice.invoice_date",
+   "status": "agreed",
+   "right": true,
+   "read": "2026-11-11",
+   "true": "2026-11-11",
+   "why": null
+  },
+  {
+   "file": "IN-F-long",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "INR",
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-F-long",
+   "field": "invoice.subtotal",
+   "status": "agreed",
+   "right": true,
+   "read": 1275008.21,
+   "true": 1275008.21,
+   "why": null
+  },
+  {
+   "file": "IN-F-long",
+   "field": "invoice.tax",
+   "status": "agreed",
+   "right": true,
+   "read": 229501.48,
+   "true": 229501.48,
+   "why": null
+  },
+  {
+   "file": "IN-F-long",
+   "field": "invoice.total",
+   "status": "agreed",
+   "right": true,
+   "read": 1504509.69,
+   "true": 1504509.69,
+   "why": null
+  },
+  {
+   "file": "IN-F-wrong_total",
+   "field": "invoice.seller",
+   "status": "agreed",
+   "right": true,
+   "read": "Kaveri Traders Pvt Ltd",
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-F-wrong_total",
+   "field": "invoice.seller_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
+   "true": "29ABCDE1234F1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-F-wrong_total",
+   "field": "invoice.buyer",
+   "status": "agreed",
+   "right": true,
+   "read": "Demo Retail Mart",
+   "true": "Demo Retail Mart",
+   "why": null
+  },
+  {
+   "file": "IN-F-wrong_total",
+   "field": "invoice.buyer_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "27SGSPM8242K1Z4",
+   "true": "27SGSPM8242K1Z4",
+   "why": null
+  },
+  {
+   "file": "IN-F-wrong_total",
+   "field": "invoice.invoice_number",
+   "status": "agreed",
+   "right": true,
+   "read": "INV26276448",
+   "true": "INV/26-27/6448",
+   "why": null
+  },
+  {
+   "file": "IN-F-wrong_total",
+   "field": "invoice.invoice_date",
+   "status": "agreed",
+   "right": true,
+   "read": "2026-10-15",
+   "true": "2026-10-15",
+   "why": null
+  },
+  {
+   "file": "IN-F-wrong_total",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "INR",
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-F-wrong_total",
+   "field": "invoice.subtotal",
+   "status": "conflict",
+   "right": false,
+   "read": null,
+   "true": 89606.26,
+   "why": "Readers disagree: 11,459.06 or 89,606.26"
+  },
+  {
+   "file": "IN-F-wrong_total",
+   "field": "invoice.tax",
+   "status": "unproven",
+   "right": true,
+   "read": 16129.12,
+   "true": 16129.12,
+   "why": "Readers agree, but subtotal and tax do not add up to the total on this page"
+  },
+  {
+   "file": "IN-F-wrong_total",
+   "field": "invoice.total",
+   "status": "unproven",
+   "right": true,
+   "read": 114735.38,
+   "true": 114735.38,
+   "why": "Readers agree, but subtotal and tax do not add up to the total on this page"
+  },
+  {
+   "file": "IN-F-foreign",
+   "field": "invoice.seller",
+   "status": "agreed",
+   "right": true,
+   "read": "Kaveri Traders Pvt Ltd",
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-F-foreign",
+   "field": "invoice.seller_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
+   "true": "29ABCDE1234F1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-F-foreign",
+   "field": "invoice.buyer",
+   "status": "agreed",
+   "right": true,
+   "read": "Example Stores",
+   "true": "Example Stores",
+   "why": null
+  },
+  {
+   "file": "IN-F-foreign",
+   "field": "invoice.buyer_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "27QWJHP3685K1Z4",
+   "true": "27QWJHP3685K1Z4",
+   "why": null
+  },
+  {
+   "file": "IN-F-foreign",
+   "field": "invoice.invoice_number",
+   "status": "agreed",
+   "right": true,
+   "read": "KT26274642",
+   "true": "KT/26-27/4642",
+   "why": null
+  },
+  {
+   "file": "IN-F-foreign",
+   "field": "invoice.invoice_date",
+   "status": "agreed",
+   "right": true,
+   "read": "2026-11-03",
+   "true": "2026-11-03",
+   "why": null
+  },
+  {
+   "file": "IN-F-foreign",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "USD",
+   "true": "USD",
+   "why": null
+  },
+  {
+   "file": "IN-F-foreign",
+   "field": "invoice.subtotal",
+   "status": "agreed",
+   "right": true,
+   "read": 134666.31,
+   "true": 134666.31,
+   "why": null
+  },
+  {
+   "file": "IN-F-foreign",
+   "field": "invoice.tax",
+   "status": "agreed",
+   "right": true,
+   "read": 24239.94,
+   "true": 24239.94,
+   "why": null
+  },
+  {
+   "file": "IN-F-foreign",
+   "field": "invoice.total",
+   "status": "agreed",
+   "right": true,
+   "read": 158906.25,
+   "true": 158906.25,
+   "why": null
+  },
+  {
+   "file": "IN-F-scan",
+   "field": "invoice.seller",
+   "status": "agreed",
+   "right": true,
+   "read": "Kaveri Traders Pvt Ltd",
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-F-scan",
+   "field": "invoice.seller_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
+   "true": "29ABCDE1234F1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-F-scan",
+   "field": "invoice.buyer",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "Trial Wholesale LLP",
+   "why": "A reader gave a value that is not in the document"
+  },
+  {
+   "file": "IN-F-scan",
+   "field": "invoice.buyer_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "27XUANP1685K1Z8",
+   "true": "27XUANP1685K1Z8",
+   "why": null
+  },
+  {
+   "file": "IN-F-scan",
+   "field": "invoice.invoice_number",
+   "status": "agreed",
+   "right": true,
+   "read": "INV26275218",
+   "true": "INV/26-27/5218",
+   "why": null
+  },
+  {
+   "file": "IN-F-scan",
+   "field": "invoice.invoice_date",
+   "status": "agreed",
+   "right": true,
+   "read": "2026-11-07",
+   "true": "2026-11-07",
+   "why": null
+  },
+  {
+   "file": "IN-F-scan",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "INR",
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-F-scan",
+   "field": "invoice.subtotal",
+   "status": "conflict",
+   "right": false,
+   "read": null,
+   "true": 157313.38,
+   "why": "Readers disagree: 58,400.19 or 1,57,313.38"
+  },
+  {
+   "file": "IN-F-scan",
+   "field": "invoice.tax",
+   "status": "unproven",
+   "right": true,
+   "read": 28316.4,
+   "true": 28316.4,
+   "why": "Readers agree, but subtotal and tax do not add up to the total on this page"
+  },
+  {
+   "file": "IN-F-scan",
+   "field": "invoice.total",
+   "status": "single",
+   "right": true,
+   "read": 185629.78,
+   "true": 185629.78,
+   "why": "Only one reader found this"
+  },
+  {
+   "file": "IN-G-clean",
+   "field": "invoice.seller",
+   "status": "agreed",
+   "right": true,
+   "read": "Kaveri Traders Pvt Ltd",
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-G-clean",
+   "field": "invoice.seller_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
+   "true": "29ABCDE1234F1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-G-clean",
+   "field": "invoice.buyer",
+   "status": "agreed",
+   "right": true,
+   "read": "Demo Retail Mart",
+   "true": "Demo Retail Mart",
+   "why": null
+  },
+  {
+   "file": "IN-G-clean",
+   "field": "invoice.buyer_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "27CSRFM2389K1Z1",
+   "true": "27CSRFM2389K1Z1",
+   "why": null
+  },
+  {
+   "file": "IN-G-clean",
+   "field": "invoice.invoice_number",
+   "status": "agreed",
+   "right": true,
+   "read": "INV26275943",
+   "true": "INV/26-27/5943",
+   "why": null
+  },
+  {
+   "file": "IN-G-clean",
+   "field": "invoice.invoice_date",
+   "status": "agreed",
+   "right": true,
+   "read": "2026-11-13",
+   "true": "2026-11-13",
+   "why": null
+  },
+  {
+   "file": "IN-G-clean",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "INR",
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-G-clean",
+   "field": "invoice.subtotal",
+   "status": "agreed",
+   "right": true,
+   "read": 220086.8,
+   "true": 220086.8,
+   "why": null
+  },
+  {
+   "file": "IN-G-clean",
+   "field": "invoice.tax",
+   "status": "agreed",
+   "right": true,
+   "read": 39615.62,
+   "true": 39615.62,
+   "why": null
+  },
+  {
+   "file": "IN-G-clean",
+   "field": "invoice.total",
+   "status": "agreed",
+   "right": true,
+   "read": 259702.42,
+   "true": 259702.42,
+   "why": null
+  },
+  {
+   "file": "IN-G-long",
+   "field": "invoice.seller",
+   "status": "conflict",
+   "right": false,
+   "read": null,
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": "Readers disagree: SB/26-27/984 or Kaveri Traders Pvt Ltd"
+  },
+  {
+   "file": "IN-G-long",
+   "field": "invoice.seller_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
+   "true": "29ABCDE1234F1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-G-long",
+   "field": "invoice.buyer",
+   "status": "agreed",
+   "right": true,
+   "read": "Sample Exports Pvt Ltd",
+   "true": "Sample Exports Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-G-long",
+   "field": "invoice.buyer_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "27DSPPV3686K1Z5",
+   "true": "27DSPPV3686K1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-G-long",
+   "field": "invoice.invoice_number",
+   "status": "conflict",
+   "right": false,
+   "read": null,
+   "true": "SB/26-27/984",
+   "why": "Readers disagree: SYNTHETIC TEST DOCUMENT or SB/26-27/984"
+  },
+  {
+   "file": "IN-G-long",
+   "field": "invoice.invoice_date",
+   "status": "agreed",
+   "right": true,
+   "read": "2026-11-14",
+   "true": "2026-11-14",
+   "why": null
+  },
+  {
+   "file": "IN-G-long",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "INR",
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-G-long",
+   "field": "invoice.subtotal",
+   "status": "agreed",
+   "right": true,
+   "read": 1222699.85,
+   "true": 1222699.85,
+   "why": null
+  },
+  {
+   "file": "IN-G-long",
+   "field": "invoice.tax",
+   "status": "agreed",
+   "right": true,
+   "read": 220085.98,
+   "true": 220085.98,
+   "why": null
+  },
+  {
+   "file": "IN-G-long",
+   "field": "invoice.total",
+   "status": "agreed",
+   "right": true,
+   "read": 1442785.83,
+   "true": 1442785.83,
+   "why": null
+  },
+  {
+   "file": "IN-G-wrong_total",
+   "field": "invoice.seller",
+   "status": "agreed",
+   "right": true,
+   "read": "Kaveri Traders Pvt Ltd",
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-G-wrong_total",
+   "field": "invoice.seller_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
+   "true": "29ABCDE1234F1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-G-wrong_total",
+   "field": "invoice.buyer",
+   "status": "agreed",
+   "right": true,
+   "read": "Demo Retail Mart",
+   "true": "Demo Retail Mart",
+   "why": null
+  },
+  {
+   "file": "IN-G-wrong_total",
+   "field": "invoice.buyer_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "27HGVEK6047K1Z5",
+   "true": "27HGVEK6047K1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-G-wrong_total",
+   "field": "invoice.invoice_number",
+   "status": "agreed",
+   "right": true,
+   "read": "INV26279818",
+   "true": "INV/26-27/9818",
+   "why": null
+  },
+  {
+   "file": "IN-G-wrong_total",
+   "field": "invoice.invoice_date",
+   "status": "agreed",
+   "right": true,
+   "read": "2026-10-04",
+   "true": "2026-10-04",
+   "why": null
+  },
+  {
+   "file": "IN-G-wrong_total",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "INR",
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-G-wrong_total",
+   "field": "invoice.subtotal",
+   "status": "unproven",
+   "right": true,
+   "read": 84825.22,
+   "true": 84825.22,
+   "why": "Readers agree, but subtotal and tax do not add up to the total on this page"
+  },
+  {
+   "file": "IN-G-wrong_total",
+   "field": "invoice.tax",
+   "status": "unproven",
+   "right": true,
+   "read": 15268.54,
+   "true": 15268.54,
+   "why": "Readers agree, but subtotal and tax do not add up to the total on this page"
+  },
+  {
+   "file": "IN-G-wrong_total",
+   "field": "invoice.total",
+   "status": "unproven",
+   "right": true,
+   "read": 109093.76,
+   "true": 109093.76,
+   "why": "Readers agree, but subtotal and tax do not add up to the total on this page"
+  },
+  {
+   "file": "IN-G-foreign",
+   "field": "invoice.seller",
+   "status": "agreed",
+   "right": true,
+   "read": "Kaveri Traders Pvt Ltd",
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-G-foreign",
+   "field": "invoice.seller_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
+   "true": "29ABCDE1234F1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-G-foreign",
+   "field": "invoice.buyer",
+   "status": "agreed",
+   "right": true,
+   "read": "Sample Exports Pvt Ltd",
+   "true": "Sample Exports Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-G-foreign",
+   "field": "invoice.buyer_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "27NMHRR5831K1Z1",
+   "true": "27NMHRR5831K1Z1",
+   "why": null
+  },
+  {
+   "file": "IN-G-foreign",
+   "field": "invoice.invoice_number",
+   "status": "agreed",
+   "right": true,
+   "read": "INV26276226",
+   "true": "INV/26-27/6226",
+   "why": null
+  },
+  {
+   "file": "IN-G-foreign",
+   "field": "invoice.invoice_date",
+   "status": "agreed",
+   "right": true,
+   "read": "2026-11-01",
+   "true": "2026-11-01",
+   "why": null
+  },
+  {
+   "file": "IN-G-foreign",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "USD",
+   "true": "USD",
+   "why": null
+  },
+  {
+   "file": "IN-G-foreign",
+   "field": "invoice.subtotal",
+   "status": "agreed",
+   "right": true,
+   "read": 34126.95,
+   "true": 34126.95,
+   "why": null
+  },
+  {
+   "file": "IN-G-foreign",
+   "field": "invoice.tax",
+   "status": "agreed",
+   "right": true,
+   "read": 6142.86,
+   "true": 6142.86,
+   "why": null
+  },
+  {
+   "file": "IN-G-foreign",
+   "field": "invoice.total",
+   "status": "agreed",
+   "right": true,
+   "read": 40269.81,
+   "true": 40269.81,
+   "why": null
+  },
+  {
+   "file": "IN-G-scan",
+   "field": "invoice.seller",
+   "status": "conflict",
+   "right": false,
+   "read": null,
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": "Readers disagree: SB/26-27/7221,18NoV2026 or KaveriTraders Pvt Ltd"
+  },
+  {
+   "file": "IN-G-scan",
+   "field": "invoice.seller_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
+   "true": "29ABCDE1234F1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-G-scan",
+   "field": "invoice.buyer",
+   "status": "agreed",
+   "right": true,
+   "read": "SampleExportsPvtLtd",
+   "true": "Sample Exports Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-G-scan",
+   "field": "invoice.buyer_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "27CKKUY7330K1Z4",
+   "true": "27CKKUY7330K1Z4",
+   "why": null
+  },
+  {
+   "file": "IN-G-scan",
+   "field": "invoice.invoice_number",
+   "status": "conflict",
+   "right": false,
+   "read": null,
+   "true": "SB/26-27/7221",
+   "why": "Readers disagree: Packingtapebrown 780.37 25,752.21 or SB/26-27/7221,18NoV2026"
+  },
+  {
+   "file": "IN-G-scan",
+   "field": "invoice.invoice_date",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "2026-11-18",
+   "why": "A reader gave a value that is not in the document"
+  },
+  {
+   "file": "IN-G-scan",
+   "field": "invoice.currency",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "INR",
+   "why": "No currency is named on the page"
+  },
+  {
+   "file": "IN-G-scan",
+   "field": "invoice.subtotal",
+   "status": "agreed",
+   "right": true,
+   "read": 171996.77,
+   "true": 171996.77,
+   "why": null
+  },
+  {
+   "file": "IN-G-scan",
+   "field": "invoice.tax",
+   "status": "agreed",
+   "right": true,
+   "read": 30959.42,
+   "true": 30959.42,
+   "why": null
+  },
+  {
+   "file": "IN-G-scan",
+   "field": "invoice.total",
+   "status": "agreed",
+   "right": true,
+   "read": 202956.19,
+   "true": 202956.19,
+   "why": null
+  },
+  {
+   "file": "IN-H-clean",
+   "field": "invoice.seller",
+   "status": "agreed",
+   "right": true,
+   "read": "Kaveri Traders Pvt Ltd",
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-H-clean",
+   "field": "invoice.seller_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
+   "true": "29ABCDE1234F1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-H-clean",
+   "field": "invoice.buyer",
+   "status": "agreed",
+   "right": true,
+   "read": "Example Stores",
+   "true": "Example Stores",
+   "why": null
+  },
+  {
+   "file": "IN-H-clean",
+   "field": "invoice.buyer_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "27QTZTQ3430K1Z5",
+   "true": "27QTZTQ3430K1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-H-clean",
+   "field": "invoice.invoice_number",
+   "status": "agreed",
+   "right": true,
+   "read": "SB26279765",
+   "true": "SB/26-27/9765",
+   "why": null
+  },
+  {
+   "file": "IN-H-clean",
+   "field": "invoice.invoice_date",
+   "status": "single",
+   "right": true,
+   "read": "2026-10-12",
+   "true": "2026-10-12",
+   "why": "Only one reader found this"
+  },
+  {
+   "file": "IN-H-clean",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "INR",
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-H-clean",
+   "field": "invoice.subtotal",
+   "status": "agreed",
+   "right": true,
+   "read": 169338.31,
+   "true": 169338.31,
+   "why": null
+  },
+  {
+   "file": "IN-H-clean",
+   "field": "invoice.tax",
+   "status": "agreed",
+   "right": true,
+   "read": 30480.9,
+   "true": 30480.9,
+   "why": null
+  },
+  {
+   "file": "IN-H-clean",
+   "field": "invoice.total",
+   "status": "agreed",
+   "right": true,
+   "read": 199819.21,
+   "true": 199819.21,
+   "why": null
+  },
+  {
+   "file": "IN-H-long",
+   "field": "invoice.seller",
+   "status": "agreed",
+   "right": true,
+   "read": "Kaveri Traders Pvt Ltd",
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-H-long",
+   "field": "invoice.seller_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
+   "true": "29ABCDE1234F1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-H-long",
+   "field": "invoice.buyer",
+   "status": "agreed",
+   "right": true,
+   "read": "Demo Retail Mart",
+   "true": "Demo Retail Mart",
+   "why": null
+  },
+  {
+   "file": "IN-H-long",
+   "field": "invoice.buyer_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "27KYWMZ5071K1Z2",
+   "true": "27KYWMZ5071K1Z2",
+   "why": null
+  },
+  {
+   "file": "IN-H-long",
+   "field": "invoice.invoice_number",
+   "status": "agreed",
+   "right": true,
+   "read": "KT26279701",
+   "true": "KT/26-27/9701",
+   "why": null
+  },
+  {
+   "file": "IN-H-long",
+   "field": "invoice.invoice_date",
+   "status": "agreed",
+   "right": true,
+   "read": "2026-11-16",
+   "true": "2026-11-16",
+   "why": null
+  },
+  {
+   "file": "IN-H-long",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "INR",
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-H-long",
+   "field": "invoice.subtotal",
+   "status": "agreed",
+   "right": true,
+   "read": 1150446.22,
+   "true": 1150446.22,
+   "why": null
+  },
+  {
+   "file": "IN-H-long",
+   "field": "invoice.tax",
+   "status": "agreed",
+   "right": true,
+   "read": 207080.32,
+   "true": 207080.32,
+   "why": null
+  },
+  {
+   "file": "IN-H-long",
+   "field": "invoice.total",
+   "status": "agreed",
+   "right": true,
+   "read": 1357526.54,
+   "true": 1357526.54,
+   "why": null
+  },
+  {
+   "file": "IN-H-wrong_total",
+   "field": "invoice.seller",
+   "status": "agreed",
+   "right": true,
+   "read": "Kaveri Traders Pvt Ltd",
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-H-wrong_total",
+   "field": "invoice.seller_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
+   "true": "29ABCDE1234F1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-H-wrong_total",
+   "field": "invoice.buyer",
+   "status": "agreed",
+   "right": true,
+   "read": "Example Stores",
+   "true": "Example Stores",
+   "why": null
+  },
+  {
+   "file": "IN-H-wrong_total",
+   "field": "invoice.buyer_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "27QFMPE8022K1Z4",
+   "true": "27QFMPE8022K1Z4",
+   "why": null
+  },
+  {
+   "file": "IN-H-wrong_total",
+   "field": "invoice.invoice_number",
+   "status": "agreed",
+   "right": true,
+   "read": "SB2627698",
+   "true": "SB/26-27/698",
+   "why": null
+  },
+  {
+   "file": "IN-H-wrong_total",
+   "field": "invoice.invoice_date",
+   "status": "agreed",
+   "right": true,
+   "read": "2026-10-28",
+   "true": "2026-10-28",
+   "why": null
+  },
+  {
+   "file": "IN-H-wrong_total",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "INR",
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-H-wrong_total",
+   "field": "invoice.subtotal",
+   "status": "unproven",
+   "right": true,
+   "read": 158006.55,
+   "true": 158006.55,
+   "why": "Readers agree, but subtotal and tax do not add up to the total on this page"
+  },
+  {
+   "file": "IN-H-wrong_total",
+   "field": "invoice.tax",
+   "status": "unproven",
+   "right": true,
+   "read": 28441.18,
+   "true": 28441.18,
+   "why": "Readers agree, but subtotal and tax do not add up to the total on this page"
+  },
+  {
+   "file": "IN-H-wrong_total",
+   "field": "invoice.total",
+   "status": "unproven",
+   "right": true,
+   "read": 195447.73,
+   "true": 195447.73,
+   "why": "Readers agree, but subtotal and tax do not add up to the total on this page"
+  },
+  {
+   "file": "IN-H-foreign",
+   "field": "invoice.seller",
+   "status": "agreed",
+   "right": true,
+   "read": "Kaveri Traders Pvt Ltd",
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-H-foreign",
+   "field": "invoice.seller_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
+   "true": "29ABCDE1234F1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-H-foreign",
+   "field": "invoice.buyer",
+   "status": "agreed",
+   "right": true,
+   "read": "Demo Retail Mart",
+   "true": "Demo Retail Mart",
+   "why": null
+  },
+  {
+   "file": "IN-H-foreign",
+   "field": "invoice.buyer_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "27CLBXD5134K1Z4",
+   "true": "27CLBXD5134K1Z4",
+   "why": null
+  },
+  {
+   "file": "IN-H-foreign",
+   "field": "invoice.invoice_number",
+   "status": "agreed",
+   "right": true,
+   "read": "INV26278414",
+   "true": "INV/26-27/8414",
+   "why": null
+  },
+  {
+   "file": "IN-H-foreign",
+   "field": "invoice.invoice_date",
+   "status": "agreed",
+   "right": true,
+   "read": "2026-10-06",
+   "true": "2026-10-06",
+   "why": null
+  },
+  {
+   "file": "IN-H-foreign",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "USD",
+   "true": "USD",
+   "why": null
+  },
+  {
+   "file": "IN-H-foreign",
+   "field": "invoice.subtotal",
+   "status": "agreed",
+   "right": true,
+   "read": 94654.67,
+   "true": 94654.67,
+   "why": null
+  },
+  {
+   "file": "IN-H-foreign",
+   "field": "invoice.tax",
+   "status": "agreed",
+   "right": true,
+   "read": 17037.84,
+   "true": 17037.84,
+   "why": null
+  },
+  {
+   "file": "IN-H-foreign",
+   "field": "invoice.total",
+   "status": "agreed",
+   "right": true,
+   "read": 111692.51,
+   "true": 111692.51,
+   "why": null
+  },
+  {
+   "file": "IN-H-scan",
+   "field": "invoice.seller",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": "A reader gave a value that is not in the document"
+  },
+  {
+   "file": "IN-H-scan",
+   "field": "invoice.seller_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
+   "true": "29ABCDE1234F1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-H-scan",
+   "field": "invoice.buyer",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "Sample Exports Pvt Ltd",
+   "why": "A reader gave a value that is not in the document"
+  },
+  {
+   "file": "IN-H-scan",
+   "field": "invoice.buyer_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "27MXZTM5104K1Z4",
+   "true": "27MXZTM5104K1Z4",
+   "why": null
+  },
+  {
+   "file": "IN-H-scan",
+   "field": "invoice.invoice_number",
+   "status": "single",
+   "right": false,
+   "read": "NOINV26277212",
+   "true": "INV/26-27/7212",
+   "why": "Only one reader found this"
+  },
+  {
+   "file": "IN-H-scan",
+   "field": "invoice.invoice_date",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "2026-10-16",
+   "why": "A reader gave a value that is not in the document"
+  },
+  {
+   "file": "IN-H-scan",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "INR",
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-H-scan",
+   "field": "invoice.subtotal",
+   "status": "agreed",
+   "right": true,
+   "read": 178126.53,
+   "true": 178126.53,
+   "why": null
+  },
+  {
+   "file": "IN-H-scan",
+   "field": "invoice.tax",
+   "status": "agreed",
+   "right": true,
+   "read": 32062.78,
+   "true": 32062.78,
+   "why": null
+  },
+  {
+   "file": "IN-H-scan",
+   "field": "invoice.total",
+   "status": "agreed",
+   "right": true,
+   "read": 210189.31,
+   "true": 210189.31,
+   "why": null
+  }
+ ],
+ "invoice_documents": [
+  {
+   "file": "IN-E-clean",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 0.0,
+   "failed": 0,
+   "rows": 7,
+   "cells_right": 21,
+   "cells": 21
+  },
+  {
+   "file": "IN-E-long",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 0.0,
+   "failed": 0,
+   "rows": 56,
+   "cells_right": 168,
+   "cells": 168
+  },
+  {
+   "file": "IN-E-wrong_total",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 0.0,
+   "failed": 0,
+   "rows": 6,
+   "cells_right": 18,
+   "cells": 18
+  },
+  {
+   "file": "IN-E-foreign",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 0.0,
+   "failed": 0,
+   "rows": 6,
+   "cells_right": 18,
+   "cells": 18
+  },
+  {
+   "file": "IN-E-scan",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 0.0,
+   "failed": 0,
+   "rows": 4,
+   "cells_right": 12,
+   "cells": 12
+  },
+  {
+   "file": "IN-F-clean",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 84.25999999999999,
+   "failed": 0,
+   "rows": 3,
+   "cells_right": 0,
+   "cells": 9
+  },
+  {
+   "file": "IN-F-long",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 185.53,
+   "failed": 0,
+   "rows": 59,
+   "cells_right": 0,
+   "cells": 177
+  },
+  {
+   "file": "IN-F-wrong_total",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 79.78999999999999,
+   "failed": 0,
+   "rows": 4,
+   "cells_right": 0,
+   "cells": 12
+  },
+  {
+   "file": "IN-F-foreign",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 82.84,
+   "failed": 0,
+   "rows": 7,
+   "cells_right": 0,
+   "cells": 21
+  },
+  {
+   "file": "IN-F-scan",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 76.85,
+   "failed": 0,
+   "rows": 5,
+   "cells_right": 0,
+   "cells": 15
+  },
+  {
+   "file": "IN-G-clean",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 90.0,
+   "failed": 0,
+   "rows": 7,
+   "cells_right": 21,
+   "cells": 21
+  },
+  {
+   "file": "IN-G-long",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 70.46000000000001,
+   "failed": 0,
+   "rows": 54,
+   "cells_right": 162,
+   "cells": 162
+  },
+  {
+   "file": "IN-G-wrong_total",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 72.75,
+   "failed": 0,
+   "rows": 6,
+   "cells_right": 18,
+   "cells": 18
+  },
+  {
+   "file": "IN-G-foreign",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 73.78999999999999,
+   "failed": 0,
+   "rows": 3,
+   "cells_right": 9,
+   "cells": 9
+  },
+  {
+   "file": "IN-G-scan",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 87.18,
+   "failed": 0,
+   "rows": 6,
+   "cells_right": 3,
+   "cells": 18
+  },
+  {
+   "file": "IN-H-clean",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 80.84,
+   "failed": 0,
+   "rows": 8,
+   "cells_right": 24,
+   "cells": 24
+  },
+  {
+   "file": "IN-H-long",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 77.98,
+   "failed": 0,
+   "rows": 58,
+   "cells_right": 174,
+   "cells": 174
+  },
+  {
+   "file": "IN-H-wrong_total",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 71.42,
+   "failed": 0,
+   "rows": 5,
+   "cells_right": 15,
+   "cells": 15
+  },
+  {
+   "file": "IN-H-foreign",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 72.69,
+   "failed": 0,
+   "rows": 5,
+   "cells_right": 15,
+   "cells": 15
+  },
+  {
+   "file": "IN-H-scan",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 87.22,
+   "failed": 0,
+   "rows": 7,
+   "cells_right": 15,
+   "cells": 21
+  }
+ ]
+}

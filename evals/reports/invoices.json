@@ -1353,11 +1353,11 @@
   {
    "file": "IN-C-lines_off",
    "field": "invoice.seller",
-   "status": "conflict",
-   "right": false,
-   "read": null,
+   "status": "agreed",
+   "right": true,
+   "read": "Kaveri Traders Pvt Ltd",
    "true": "Kaveri Traders Pvt Ltd",
-   "why": "Readers disagree: Kaveri Traders Pvt Ltd Sample Exports Pvt Ltd or Kaveri Traders Pvt Ltd"
+   "why": null
   },
   {
    "file": "IN-C-lines_off",

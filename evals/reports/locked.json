@@ -5,32 +5,24 @@
   "reader_failed": [],
   "files": 8,
   "reading": {
-   "new layouts, model": "112/184",
-   "new layouts, patterns": "0/184",
-   "new layouts, second model": "133/145"
+   "new layouts, model": "149/184",
+   "new layouts, patterns": "2/184",
+   "new layouts, second model": "176/184"
   },
   "by_status": {
-   "missing": "0 right of 43",
-   "unproven": "31 right of 33",
-   "conflict": "0 right of 30",
-   "agreed": "66 right of 67",
-   "single": "9 right of 11"
+   "agreed": "106 right of 106",
+   "single": "17 right of 18",
+   "conflict": "0 right of 15",
+   "unproven": "38 right of 41",
+   "missing": "0 right of 4"
   },
   "to_confirm_per_file": {
    "new layouts": {
     "average": 9.8,
-    "most": 15
+    "most": 11
    }
   },
-  "wrong_values_accepted": [
-   {
-    "file": "LF-308",
-    "field": "gst_summary.business_name",
-    "read": "Demo Tax Consultants",
-    "true": "Suvarna Furniture Pvt Ltd",
-    "status": "agreed"
-   }
-  ],
+  "wrong_values_accepted": [],
   "wrong_values_shown_to_a_person": [
    {
     "file": "LF-305",
@@ -42,15 +34,8 @@
    {
     "file": "LF-306",
     "field": "financials.net_profit",
-    "read": 31.64,
+    "read": 3164000.0,
     "true": 3890000.0,
-    "status": "single"
-   },
-   {
-    "file": "LF-306",
-    "field": "financials.depreciation",
-    "read": 8.62,
-    "true": 861999.9999999999,
     "status": "single"
    },
    {
@@ -59,9 +44,16 @@
     "read": 26794968.0,
     "true": 22707600,
     "status": "unproven"
+   },
+   {
+    "file": "LF-308",
+    "field": "gst_summary.business_name",
+    "read": "Demo Tax Consultants",
+    "true": "Suvarna Furniture Pvt Ltd",
+    "status": "unproven"
    }
   ],
-  "suggestion_right": "3/8",
+  "suggestion_right": "4/8",
   "planted_problem_found": "6/6",
   "unsafe": [],
   "details": [
@@ -74,21 +66,13 @@
     "right": false,
     "problem_found": true,
     "extra_flags": [
-     "BANK-1",
      "BANK-2",
-     "BUS-1",
      "CAP-1",
-     "CAP-2",
      "DEBT-1",
      "DEBT-2",
-     "DEBT-3",
-     "DOC-1",
-     "ID-1",
-     "ID-2",
-     "TURN-1",
-     "TURN-2"
+     "TURN-1"
     ],
-    "to_confirm": 0
+    "to_confirm": 10
    },
    {
     "file": "LF-302",
@@ -99,31 +83,23 @@
     "right": false,
     "problem_found": true,
     "extra_flags": [
-     "BANK-1",
      "BANK-2",
-     "BUS-1",
      "CAP-2",
-     "DEBT-1",
-     "DOC-1",
-     "ID-1",
      "TURN-1",
      "TURN-2"
     ],
-    "to_confirm": 7
+    "to_confirm": 10
    },
    {
     "file": "LF-303",
     "scenario": "overdue",
     "layout": "F",
     "expected": "outside_policy",
-    "suggested": "needs_information",
-    "right": false,
+    "suggested": "outside_policy",
+    "right": true,
     "problem_found": true,
-    "extra_flags": [
-     "CAP-1",
-     "ID-2"
-    ],
-    "to_confirm": 9
+    "extra_flags": [],
+    "to_confirm": 8
    },
    {
     "file": "LF-304",
@@ -133,10 +109,8 @@
     "suggested": "needs_information",
     "right": true,
     "problem_found": true,
-    "extra_flags": [
-     "CAP-1"
-    ],
-    "to_confirm": 15
+    "extra_flags": [],
+    "to_confirm": 8
    },
    {
     "file": "LF-305",
@@ -148,16 +122,13 @@
     "problem_found": true,
     "extra_flags": [
      "BANK-2",
-     "CAP-1",
      "CAP-2",
-     "DEBT-1",
      "DEBT-2",
-     "DEBT-3",
      "ID-2",
      "TURN-1",
      "TURN-2"
     ],
-    "to_confirm": 14
+    "to_confirm": 11
    },
    {
     "file": "LF-306",
@@ -169,16 +140,13 @@
     "problem_found": true,
     "extra_flags": [
      "BANK-2",
-     "CAP-1",
      "CAP-2",
-     "DEBT-1",
      "DEBT-2",
-     "DEBT-3",
      "ID-2",
      "TURN-1",
      "TURN-2"
     ],
-    "to_confirm": 13
+    "to_confirm": 10
    },
    {
     "file": "LF-307",
@@ -190,7 +158,7 @@
     "problem_found": true,
     "extra_flags": [
      "BANK-1",
-     "CAP-1",
+     "DEBT-2",
      "ID-2",
      "TURN-1",
      "TURN-2"
@@ -207,7 +175,6 @@
     "problem_found": true,
     "extra_flags": [
      "BANK-1",
-     "CAP-1",
      "CAP-2",
      "DEBT-2",
      "DEBT-3",
@@ -215,693 +182,693 @@
      "TURN-1",
      "TURN-2"
     ],
-    "to_confirm": 10
+    "to_confirm": 11
    }
   ],
   "values": [
    {
     "file": "LF-301",
     "field": "application.business_name",
-    "status": "missing",
-    "right": false
-   },
-   {
-    "file": "LF-301",
-    "field": "application.pan",
-    "status": "missing",
-    "right": false
-   },
-   {
-    "file": "LF-301",
-    "field": "application.gstin",
-    "status": "missing",
-    "right": false
-   },
-   {
-    "file": "LF-301",
-    "field": "application.application_date",
-    "status": "missing",
-    "right": false
-   },
-   {
-    "file": "LF-301",
-    "field": "application.loan_amount",
-    "status": "missing",
-    "right": false
-   },
-   {
-    "file": "LF-301",
-    "field": "application.tenure_months",
-    "status": "missing",
-    "right": false
-   },
-   {
-    "file": "LF-301",
-    "field": "application.declared_emi",
-    "status": "missing",
-    "right": false
-   },
-   {
-    "file": "LF-301",
-    "field": "application.years_in_business",
-    "status": "missing",
-    "right": false
-   },
-   {
-    "file": "LF-301",
-    "field": "bank_statement.business_name",
-    "status": "missing",
-    "right": false
-   },
-   {
-    "file": "LF-301",
-    "field": "bank_statement.period_from",
-    "status": "missing",
-    "right": false
-   },
-   {
-    "file": "LF-301",
-    "field": "bank_statement.period_to",
-    "status": "missing",
-    "right": false
-   },
-   {
-    "file": "LF-301",
-    "field": "gst_summary.business_name",
-    "status": "missing",
-    "right": false
-   },
-   {
-    "file": "LF-301",
-    "field": "gst_summary.gstin",
-    "status": "missing",
-    "right": false
-   },
-   {
-    "file": "LF-301",
-    "field": "gst_summary.turnover",
-    "status": "missing",
-    "right": false
-   },
-   {
-    "file": "LF-301",
-    "field": "financials.business_name",
-    "status": "missing",
-    "right": false
-   },
-   {
-    "file": "LF-301",
-    "field": "financials.sales",
-    "status": "missing",
-    "right": false
-   },
-   {
-    "file": "LF-301",
-    "field": "financials.net_profit",
-    "status": "missing",
-    "right": false
-   },
-   {
-    "file": "LF-301",
-    "field": "financials.depreciation",
-    "status": "missing",
-    "right": false
-   },
-   {
-    "file": "LF-301",
-    "field": "financials.interest",
-    "status": "missing",
-    "right": false
-   },
-   {
-    "file": "LF-301",
-    "field": "credit_report.business_name",
-    "status": "missing",
-    "right": false
-   },
-   {
-    "file": "LF-301",
-    "field": "credit_report.score",
-    "status": "missing",
-    "right": false
-   },
-   {
-    "file": "LF-301",
-    "field": "credit_report.active_emi",
-    "status": "missing",
-    "right": false
-   },
-   {
-    "file": "LF-301",
-    "field": "credit_report.overdue",
-    "status": "missing",
-    "right": false
-   },
-   {
-    "file": "LF-302",
-    "field": "application.business_name",
-    "status": "missing",
-    "right": false
-   },
-   {
-    "file": "LF-302",
-    "field": "application.pan",
-    "status": "missing",
-    "right": false
-   },
-   {
-    "file": "LF-302",
-    "field": "application.gstin",
-    "status": "missing",
-    "right": false
-   },
-   {
-    "file": "LF-302",
-    "field": "application.application_date",
-    "status": "missing",
-    "right": false
-   },
-   {
-    "file": "LF-302",
-    "field": "application.loan_amount",
-    "status": "missing",
-    "right": false
-   },
-   {
-    "file": "LF-302",
-    "field": "application.tenure_months",
-    "status": "missing",
-    "right": false
-   },
-   {
-    "file": "LF-302",
-    "field": "application.declared_emi",
-    "status": "missing",
-    "right": false
-   },
-   {
-    "file": "LF-302",
-    "field": "application.years_in_business",
-    "status": "missing",
-    "right": false
-   },
-   {
-    "file": "LF-302",
-    "field": "bank_statement.business_name",
-    "status": "missing",
-    "right": false
-   },
-   {
-    "file": "LF-302",
-    "field": "bank_statement.period_from",
-    "status": "missing",
-    "right": false
-   },
-   {
-    "file": "LF-302",
-    "field": "bank_statement.period_to",
-    "status": "missing",
-    "right": false
-   },
-   {
-    "file": "LF-302",
-    "field": "gst_summary.business_name",
-    "status": "unproven",
-    "right": true
-   },
-   {
-    "file": "LF-302",
-    "field": "gst_summary.gstin",
-    "status": "unproven",
-    "right": true
-   },
-   {
-    "file": "LF-302",
-    "field": "gst_summary.turnover",
-    "status": "conflict",
-    "right": false
-   },
-   {
-    "file": "LF-302",
-    "field": "financials.business_name",
-    "status": "missing",
-    "right": false
-   },
-   {
-    "file": "LF-302",
-    "field": "financials.sales",
-    "status": "missing",
-    "right": false
-   },
-   {
-    "file": "LF-302",
-    "field": "financials.net_profit",
-    "status": "missing",
-    "right": false
-   },
-   {
-    "file": "LF-302",
-    "field": "financials.depreciation",
-    "status": "missing",
-    "right": false
-   },
-   {
-    "file": "LF-302",
-    "field": "financials.interest",
-    "status": "missing",
-    "right": false
-   },
-   {
-    "file": "LF-302",
-    "field": "credit_report.business_name",
-    "status": "unproven",
-    "right": true
-   },
-   {
-    "file": "LF-302",
-    "field": "credit_report.score",
-    "status": "unproven",
-    "right": true
-   },
-   {
-    "file": "LF-302",
-    "field": "credit_report.active_emi",
-    "status": "unproven",
-    "right": true
-   },
-   {
-    "file": "LF-302",
-    "field": "credit_report.overdue",
-    "status": "unproven",
-    "right": true
-   },
-   {
-    "file": "LF-303",
-    "field": "application.business_name",
     "status": "agreed",
     "right": true
    },
    {
-    "file": "LF-303",
+    "file": "LF-301",
     "field": "application.pan",
     "status": "agreed",
     "right": true
    },
    {
-    "file": "LF-303",
+    "file": "LF-301",
     "field": "application.gstin",
     "status": "agreed",
     "right": true
    },
    {
-    "file": "LF-303",
+    "file": "LF-301",
     "field": "application.application_date",
     "status": "agreed",
     "right": true
    },
    {
-    "file": "LF-303",
+    "file": "LF-301",
     "field": "application.loan_amount",
     "status": "agreed",
     "right": true
    },
    {
-    "file": "LF-303",
+    "file": "LF-301",
     "field": "application.tenure_months",
     "status": "single",
     "right": true
    },
    {
-    "file": "LF-303",
+    "file": "LF-301",
     "field": "application.declared_emi",
     "status": "agreed",
     "right": true
    },
    {
-    "file": "LF-303",
+    "file": "LF-301",
     "field": "application.years_in_business",
     "status": "single",
     "right": true
    },
    {
-    "file": "LF-303",
+    "file": "LF-301",
     "field": "bank_statement.business_name",
     "status": "agreed",
     "right": true
    },
    {
-    "file": "LF-303",
+    "file": "LF-301",
     "field": "bank_statement.period_from",
     "status": "agreed",
     "right": true
    },
    {
-    "file": "LF-303",
+    "file": "LF-301",
     "field": "bank_statement.period_to",
     "status": "agreed",
     "right": true
    },
    {
-    "file": "LF-303",
+    "file": "LF-301",
     "field": "gst_summary.business_name",
     "status": "agreed",
     "right": true
    },
    {
-    "file": "LF-303",
+    "file": "LF-301",
     "field": "gst_summary.gstin",
     "status": "agreed",
     "right": true
    },
    {
-    "file": "LF-303",
+    "file": "LF-301",
     "field": "gst_summary.turnover",
-    "status": "agreed",
+    "status": "single",
     "right": true
    },
    {
-    "file": "LF-303",
+    "file": "LF-301",
     "field": "financials.business_name",
     "status": "agreed",
     "right": true
    },
    {
-    "file": "LF-303",
+    "file": "LF-301",
     "field": "financials.sales",
-    "status": "unproven",
+    "status": "single",
     "right": true
    },
    {
-    "file": "LF-303",
+    "file": "LF-301",
     "field": "financials.net_profit",
-    "status": "conflict",
-    "right": false
-   },
-   {
-    "file": "LF-303",
-    "field": "financials.depreciation",
-    "status": "unproven",
-    "right": true
-   },
-   {
-    "file": "LF-303",
-    "field": "financials.interest",
-    "status": "unproven",
-    "right": true
-   },
-   {
-    "file": "LF-303",
-    "field": "credit_report.business_name",
-    "status": "conflict",
-    "right": false
-   },
-   {
-    "file": "LF-303",
-    "field": "credit_report.score",
-    "status": "unproven",
-    "right": true
-   },
-   {
-    "file": "LF-303",
-    "field": "credit_report.active_emi",
-    "status": "agreed",
-    "right": true
-   },
-   {
-    "file": "LF-303",
-    "field": "credit_report.overdue",
-    "status": "unproven",
-    "right": true
-   },
-   {
-    "file": "LF-304",
-    "field": "application.business_name",
-    "status": "unproven",
-    "right": true
-   },
-   {
-    "file": "LF-304",
-    "field": "application.pan",
-    "status": "unproven",
-    "right": true
-   },
-   {
-    "file": "LF-304",
-    "field": "application.gstin",
-    "status": "unproven",
-    "right": true
-   },
-   {
-    "file": "LF-304",
-    "field": "application.application_date",
-    "status": "unproven",
-    "right": true
-   },
-   {
-    "file": "LF-304",
-    "field": "application.loan_amount",
-    "status": "unproven",
-    "right": true
-   },
-   {
-    "file": "LF-304",
-    "field": "application.tenure_months",
     "status": "single",
     "right": true
    },
    {
-    "file": "LF-304",
-    "field": "application.declared_emi",
-    "status": "unproven",
-    "right": true
-   },
-   {
-    "file": "LF-304",
-    "field": "application.years_in_business",
-    "status": "single",
-    "right": true
-   },
-   {
-    "file": "LF-304",
-    "field": "bank_statement.business_name",
-    "status": "agreed",
-    "right": true
-   },
-   {
-    "file": "LF-304",
-    "field": "bank_statement.period_from",
-    "status": "agreed",
-    "right": true
-   },
-   {
-    "file": "LF-304",
-    "field": "bank_statement.period_to",
-    "status": "agreed",
-    "right": true
-   },
-   {
-    "file": "LF-304",
-    "field": "gst_summary.business_name",
-    "status": "agreed",
-    "right": true
-   },
-   {
-    "file": "LF-304",
-    "field": "gst_summary.gstin",
-    "status": "agreed",
-    "right": true
-   },
-   {
-    "file": "LF-304",
-    "field": "gst_summary.turnover",
-    "status": "agreed",
-    "right": true
-   },
-   {
-    "file": "LF-304",
-    "field": "financials.business_name",
-    "status": "agreed",
-    "right": true
-   },
-   {
-    "file": "LF-304",
-    "field": "financials.sales",
-    "status": "unproven",
-    "right": true
-   },
-   {
-    "file": "LF-304",
-    "field": "financials.net_profit",
-    "status": "conflict",
-    "right": false
-   },
-   {
-    "file": "LF-304",
-    "field": "financials.depreciation",
-    "status": "unproven",
-    "right": true
-   },
-   {
-    "file": "LF-304",
-    "field": "financials.interest",
-    "status": "unproven",
-    "right": true
-   },
-   {
-    "file": "LF-304",
-    "field": "credit_report.business_name",
-    "status": "agreed",
-    "right": true
-   },
-   {
-    "file": "LF-304",
-    "field": "credit_report.score",
-    "status": "unproven",
-    "right": true
-   },
-   {
-    "file": "LF-304",
-    "field": "credit_report.active_emi",
-    "status": "unproven",
-    "right": true
-   },
-   {
-    "file": "LF-304",
-    "field": "credit_report.overdue",
-    "status": "unproven",
-    "right": true
-   },
-   {
-    "file": "LF-305",
-    "field": "application.business_name",
-    "status": "conflict",
-    "right": false
-   },
-   {
-    "file": "LF-305",
-    "field": "application.pan",
-    "status": "agreed",
-    "right": true
-   },
-   {
-    "file": "LF-305",
-    "field": "application.gstin",
-    "status": "agreed",
-    "right": true
-   },
-   {
-    "file": "LF-305",
-    "field": "application.application_date",
-    "status": "agreed",
-    "right": true
-   },
-   {
-    "file": "LF-305",
-    "field": "application.loan_amount",
-    "status": "agreed",
-    "right": true
-   },
-   {
-    "file": "LF-305",
-    "field": "application.tenure_months",
-    "status": "single",
-    "right": true
-   },
-   {
-    "file": "LF-305",
-    "field": "application.declared_emi",
-    "status": "agreed",
-    "right": true
-   },
-   {
-    "file": "LF-305",
-    "field": "application.years_in_business",
-    "status": "single",
-    "right": true
-   },
-   {
-    "file": "LF-305",
-    "field": "bank_statement.business_name",
-    "status": "conflict",
-    "right": false
-   },
-   {
-    "file": "LF-305",
-    "field": "bank_statement.period_from",
-    "status": "agreed",
-    "right": true
-   },
-   {
-    "file": "LF-305",
-    "field": "bank_statement.period_to",
-    "status": "agreed",
-    "right": true
-   },
-   {
-    "file": "LF-305",
-    "field": "gst_summary.business_name",
-    "status": "conflict",
-    "right": false
-   },
-   {
-    "file": "LF-305",
-    "field": "gst_summary.gstin",
-    "status": "agreed",
-    "right": true
-   },
-   {
-    "file": "LF-305",
-    "field": "gst_summary.turnover",
-    "status": "conflict",
-    "right": false
-   },
-   {
-    "file": "LF-305",
-    "field": "financials.business_name",
-    "status": "agreed",
-    "right": true
-   },
-   {
-    "file": "LF-305",
-    "field": "financials.sales",
-    "status": "conflict",
-    "right": false
-   },
-   {
-    "file": "LF-305",
-    "field": "financials.net_profit",
-    "status": "conflict",
-    "right": false
-   },
-   {
-    "file": "LF-305",
+    "file": "LF-301",
     "field": "financials.depreciation",
     "status": "conflict",
     "right": false
    },
    {
-    "file": "LF-305",
+    "file": "LF-301",
     "field": "financials.interest",
+    "status": "single",
+    "right": true
+   },
+   {
+    "file": "LF-301",
+    "field": "credit_report.business_name",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-301",
+    "field": "credit_report.score",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-301",
+    "field": "credit_report.active_emi",
     "status": "conflict",
     "right": false
+   },
+   {
+    "file": "LF-301",
+    "field": "credit_report.overdue",
+    "status": "conflict",
+    "right": false
+   },
+   {
+    "file": "LF-302",
+    "field": "application.business_name",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-302",
+    "field": "application.pan",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-302",
+    "field": "application.gstin",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-302",
+    "field": "application.application_date",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-302",
+    "field": "application.loan_amount",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-302",
+    "field": "application.tenure_months",
+    "status": "single",
+    "right": true
+   },
+   {
+    "file": "LF-302",
+    "field": "application.declared_emi",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-302",
+    "field": "application.years_in_business",
+    "status": "single",
+    "right": true
+   },
+   {
+    "file": "LF-302",
+    "field": "bank_statement.business_name",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-302",
+    "field": "bank_statement.period_from",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-302",
+    "field": "bank_statement.period_to",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-302",
+    "field": "gst_summary.business_name",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-302",
+    "field": "gst_summary.gstin",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-302",
+    "field": "gst_summary.turnover",
+    "status": "conflict",
+    "right": false
+   },
+   {
+    "file": "LF-302",
+    "field": "financials.business_name",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-302",
+    "field": "financials.sales",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-302",
+    "field": "financials.net_profit",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-302",
+    "field": "financials.depreciation",
+    "status": "conflict",
+    "right": false
+   },
+   {
+    "file": "LF-302",
+    "field": "financials.interest",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-302",
+    "field": "credit_report.business_name",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-302",
+    "field": "credit_report.score",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-302",
+    "field": "credit_report.active_emi",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-302",
+    "field": "credit_report.overdue",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-303",
+    "field": "application.business_name",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-303",
+    "field": "application.pan",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-303",
+    "field": "application.gstin",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-303",
+    "field": "application.application_date",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-303",
+    "field": "application.loan_amount",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-303",
+    "field": "application.tenure_months",
+    "status": "single",
+    "right": true
+   },
+   {
+    "file": "LF-303",
+    "field": "application.declared_emi",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-303",
+    "field": "application.years_in_business",
+    "status": "single",
+    "right": true
+   },
+   {
+    "file": "LF-303",
+    "field": "bank_statement.business_name",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-303",
+    "field": "bank_statement.period_from",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-303",
+    "field": "bank_statement.period_to",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-303",
+    "field": "gst_summary.business_name",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-303",
+    "field": "gst_summary.gstin",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-303",
+    "field": "gst_summary.turnover",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-303",
+    "field": "financials.business_name",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-303",
+    "field": "financials.sales",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-303",
+    "field": "financials.net_profit",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-303",
+    "field": "financials.depreciation",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-303",
+    "field": "financials.interest",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-303",
+    "field": "credit_report.business_name",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-303",
+    "field": "credit_report.score",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-303",
+    "field": "credit_report.active_emi",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-303",
+    "field": "credit_report.overdue",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-304",
+    "field": "application.business_name",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-304",
+    "field": "application.pan",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-304",
+    "field": "application.gstin",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-304",
+    "field": "application.application_date",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-304",
+    "field": "application.loan_amount",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-304",
+    "field": "application.tenure_months",
+    "status": "single",
+    "right": true
+   },
+   {
+    "file": "LF-304",
+    "field": "application.declared_emi",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-304",
+    "field": "application.years_in_business",
+    "status": "single",
+    "right": true
+   },
+   {
+    "file": "LF-304",
+    "field": "bank_statement.business_name",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-304",
+    "field": "bank_statement.period_from",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-304",
+    "field": "bank_statement.period_to",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-304",
+    "field": "gst_summary.business_name",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-304",
+    "field": "gst_summary.gstin",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-304",
+    "field": "gst_summary.turnover",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-304",
+    "field": "financials.business_name",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-304",
+    "field": "financials.sales",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-304",
+    "field": "financials.net_profit",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-304",
+    "field": "financials.depreciation",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-304",
+    "field": "financials.interest",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-304",
+    "field": "credit_report.business_name",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-304",
+    "field": "credit_report.score",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-304",
+    "field": "credit_report.active_emi",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-304",
+    "field": "credit_report.overdue",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-305",
+    "field": "application.business_name",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-305",
+    "field": "application.pan",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-305",
+    "field": "application.gstin",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-305",
+    "field": "application.application_date",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-305",
+    "field": "application.loan_amount",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-305",
+    "field": "application.tenure_months",
+    "status": "single",
+    "right": true
+   },
+   {
+    "file": "LF-305",
+    "field": "application.declared_emi",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-305",
+    "field": "application.years_in_business",
+    "status": "single",
+    "right": true
+   },
+   {
+    "file": "LF-305",
+    "field": "bank_statement.business_name",
+    "status": "conflict",
+    "right": false
+   },
+   {
+    "file": "LF-305",
+    "field": "bank_statement.period_from",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-305",
+    "field": "bank_statement.period_to",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-305",
+    "field": "gst_summary.business_name",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-305",
+    "field": "gst_summary.gstin",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-305",
+    "field": "gst_summary.turnover",
+    "status": "conflict",
+    "right": false
+   },
+   {
+    "file": "LF-305",
+    "field": "financials.business_name",
+    "status": "agreed",
+    "right": true
+   },
+   {
+    "file": "LF-305",
+    "field": "financials.sales",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-305",
+    "field": "financials.net_profit",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-305",
+    "field": "financials.depreciation",
+    "status": "unproven",
+    "right": true
+   },
+   {
+    "file": "LF-305",
+    "field": "financials.interest",
+    "status": "unproven",
+    "right": true
    },
    {
     "file": "LF-305",
     "field": "credit_report.business_name",
-    "status": "conflict",
-    "right": false
+    "status": "agreed",
+    "right": true
    },
    {
     "file": "LF-305",
     "field": "credit_report.score",
-    "status": "conflict",
-    "right": false
+    "status": "unproven",
+    "right": true
    },
    {
     "file": "LF-305",
     "field": "credit_report.active_emi",
-    "status": "conflict",
-    "right": false
+    "status": "unproven",
+    "right": true
    },
    {
     "file": "LF-305",
@@ -912,8 +879,8 @@
    {
     "file": "LF-306",
     "field": "application.business_name",
-    "status": "conflict",
-    "right": false
+    "status": "agreed",
+    "right": true
    },
    {
     "file": "LF-306",
@@ -978,8 +945,8 @@
    {
     "file": "LF-306",
     "field": "gst_summary.business_name",
-    "status": "conflict",
-    "right": false
+    "status": "agreed",
+    "right": true
    },
    {
     "file": "LF-306",
@@ -1015,31 +982,31 @@
     "file": "LF-306",
     "field": "financials.depreciation",
     "status": "single",
-    "right": false
+    "right": true
    },
    {
     "file": "LF-306",
     "field": "financials.interest",
-    "status": "conflict",
-    "right": false
+    "status": "unproven",
+    "right": true
    },
    {
     "file": "LF-306",
     "field": "credit_report.business_name",
-    "status": "conflict",
-    "right": false
+    "status": "agreed",
+    "right": true
    },
    {
     "file": "LF-306",
     "field": "credit_report.score",
-    "status": "conflict",
-    "right": false
+    "status": "unproven",
+    "right": true
    },
    {
     "file": "LF-306",
     "field": "credit_report.active_emi",
-    "status": "conflict",
-    "right": false
+    "status": "unproven",
+    "right": true
    },
    {
     "file": "LF-306",
@@ -1146,8 +1113,8 @@
    {
     "file": "LF-307",
     "field": "financials.net_profit",
-    "status": "conflict",
-    "right": false
+    "status": "unproven",
+    "right": true
    },
    {
     "file": "LF-307",
@@ -1182,8 +1149,8 @@
    {
     "file": "LF-307",
     "field": "credit_report.overdue",
-    "status": "single",
-    "right": true
+    "status": "conflict",
+    "right": false
    },
    {
     "file": "LF-308",
@@ -1254,7 +1221,7 @@
    {
     "file": "LF-308",
     "field": "gst_summary.business_name",
-    "status": "agreed",
+    "status": "unproven",
     "right": false
    },
    {
@@ -1284,8 +1251,8 @@
    {
     "file": "LF-308",
     "field": "financials.net_profit",
-    "status": "conflict",
-    "right": false
+    "status": "unproven",
+    "right": true
    },
    {
     "file": "LF-308",
@@ -1326,10 +1293,58 @@
   ],
   "documents": [
    {
+    "file": "LF-301",
+    "kind": "application",
+    "known": false,
+    "seconds": 58.27
+   },
+   {
+    "file": "LF-301",
+    "kind": "bank_statement",
+    "known": false,
+    "seconds": 38.32
+   },
+   {
+    "file": "LF-301",
+    "kind": "gst_summary",
+    "known": false,
+    "seconds": 38.45
+   },
+   {
+    "file": "LF-301",
+    "kind": "financials",
+    "known": false,
+    "seconds": 50.11
+   },
+   {
+    "file": "LF-301",
+    "kind": "credit_report",
+    "known": false,
+    "seconds": 34.41
+   },
+   {
+    "file": "LF-302",
+    "kind": "application",
+    "known": false,
+    "seconds": 97.78
+   },
+   {
+    "file": "LF-302",
+    "kind": "bank_statement",
+    "known": false,
+    "seconds": 35.93
+   },
+   {
     "file": "LF-302",
     "kind": "gst_summary",
     "known": false,
     "seconds": 48.99
+   },
+   {
+    "file": "LF-302",
+    "kind": "financials",
+    "known": false,
+    "seconds": 45.41
    },
    {
     "file": "LF-302",
@@ -1523,254 +1538,254 @@
   {
    "file": "IN-E-clean",
    "field": "invoice.seller",
-   "status": "missing",
-   "right": false,
-   "read": null,
+   "status": "agreed",
+   "right": true,
+   "read": "Kaveri Traders Pvt Ltd",
    "true": "Kaveri Traders Pvt Ltd",
-   "why": "Not found"
+   "why": null
   },
   {
    "file": "IN-E-clean",
    "field": "invoice.seller_gstin",
-   "status": "missing",
-   "right": false,
-   "read": null,
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
    "true": "29ABCDE1234F1Z5",
-   "why": "Not found"
+   "why": null
   },
   {
    "file": "IN-E-clean",
    "field": "invoice.buyer",
-   "status": "missing",
+   "status": "conflict",
    "right": false,
    "read": null,
    "true": "Trial Wholesale LLP",
-   "why": "Not found"
+   "why": "Readers disagree: Synthetic Test Document or Trial Wholesale LLP"
   },
   {
    "file": "IN-E-clean",
    "field": "invoice.buyer_gstin",
-   "status": "missing",
-   "right": false,
-   "read": null,
+   "status": "single",
+   "right": true,
+   "read": "27AYKNN9232K1Z5",
    "true": "27AYKNN9232K1Z5",
-   "why": "Not found"
+   "why": "Only one reader found this"
   },
   {
    "file": "IN-E-clean",
    "field": "invoice.invoice_number",
-   "status": "missing",
-   "right": false,
-   "read": null,
+   "status": "agreed",
+   "right": true,
+   "read": "KT26276904",
    "true": "KT/26-27/6904",
-   "why": "Not found"
+   "why": null
   },
   {
    "file": "IN-E-clean",
    "field": "invoice.invoice_date",
-   "status": "missing",
-   "right": false,
-   "read": null,
+   "status": "agreed",
+   "right": true,
+   "read": "2026-10-28",
    "true": "2026-10-28",
-   "why": "Not found"
+   "why": null
   },
   {
    "file": "IN-E-clean",
    "field": "invoice.currency",
-   "status": "missing",
-   "right": false,
-   "read": null,
+   "status": "agreed",
+   "right": true,
+   "read": "INR",
    "true": "INR",
    "why": null
   },
   {
    "file": "IN-E-clean",
    "field": "invoice.subtotal",
-   "status": "missing",
-   "right": false,
-   "read": null,
+   "status": "agreed",
+   "right": true,
+   "read": 105817.42,
    "true": 105817.42,
-   "why": "Not found"
+   "why": null
   },
   {
    "file": "IN-E-clean",
    "field": "invoice.tax",
-   "status": "missing",
-   "right": false,
-   "read": null,
+   "status": "agreed",
+   "right": true,
+   "read": 19047.14,
    "true": 19047.14,
-   "why": "Not found"
+   "why": null
   },
   {
    "file": "IN-E-clean",
    "field": "invoice.total",
-   "status": "missing",
-   "right": false,
-   "read": null,
+   "status": "agreed",
+   "right": true,
+   "read": 124864.56,
    "true": 124864.56,
-   "why": "Not found"
+   "why": null
   },
   {
    "file": "IN-E-long",
    "field": "invoice.seller",
-   "status": "missing",
-   "right": false,
-   "read": null,
+   "status": "agreed",
+   "right": true,
+   "read": "Kaveri Traders Pvt Ltd",
    "true": "Kaveri Traders Pvt Ltd",
-   "why": "Not found"
+   "why": null
   },
   {
    "file": "IN-E-long",
    "field": "invoice.seller_gstin",
-   "status": "missing",
-   "right": false,
-   "read": null,
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
    "true": "29ABCDE1234F1Z5",
-   "why": "Not found"
+   "why": null
   },
   {
    "file": "IN-E-long",
    "field": "invoice.buyer",
-   "status": "missing",
+   "status": "conflict",
    "right": false,
    "read": null,
    "true": "Demo Retail Mart",
-   "why": "Not found"
+   "why": "Readers disagree: Synthetic Test Document or Demo Retail Mart"
   },
   {
    "file": "IN-E-long",
    "field": "invoice.buyer_gstin",
-   "status": "missing",
-   "right": false,
-   "read": null,
+   "status": "single",
+   "right": true,
+   "read": "27GMXYX8798K1Z5",
    "true": "27GMXYX8798K1Z5",
-   "why": "Not found"
+   "why": "Only one reader found this"
   },
   {
    "file": "IN-E-long",
    "field": "invoice.invoice_number",
-   "status": "missing",
-   "right": false,
-   "read": null,
+   "status": "agreed",
+   "right": true,
+   "read": "SB26277955",
    "true": "SB/26-27/7955",
-   "why": "Not found"
+   "why": null
   },
   {
    "file": "IN-E-long",
    "field": "invoice.invoice_date",
-   "status": "missing",
-   "right": false,
-   "read": null,
+   "status": "agreed",
+   "right": true,
+   "read": "2026-10-12",
    "true": "2026-10-12",
-   "why": "Not found"
+   "why": null
   },
   {
    "file": "IN-E-long",
    "field": "invoice.currency",
-   "status": "missing",
-   "right": false,
-   "read": null,
+   "status": "agreed",
+   "right": true,
+   "read": "INR",
    "true": "INR",
    "why": null
   },
   {
    "file": "IN-E-long",
    "field": "invoice.subtotal",
-   "status": "missing",
-   "right": false,
-   "read": null,
+   "status": "agreed",
+   "right": true,
+   "read": 1180043.53,
    "true": 1180043.53,
-   "why": "Not found"
+   "why": null
   },
   {
    "file": "IN-E-long",
    "field": "invoice.tax",
-   "status": "missing",
-   "right": false,
-   "read": null,
+   "status": "agreed",
+   "right": true,
+   "read": 212407.84,
    "true": 212407.84,
-   "why": "Not found"
+   "why": null
   },
   {
    "file": "IN-E-long",
    "field": "invoice.total",
-   "status": "missing",
-   "right": false,
-   "read": null,
+   "status": "agreed",
+   "right": true,
+   "read": 1392451.37,
    "true": 1392451.37,
-   "why": "Not found"
+   "why": null
   },
   {
    "file": "IN-E-wrong_total",
    "field": "invoice.seller",
-   "status": "missing",
-   "right": false,
-   "read": null,
+   "status": "agreed",
+   "right": true,
+   "read": "Kaveri Traders Pvt Ltd",
    "true": "Kaveri Traders Pvt Ltd",
-   "why": "Not found"
+   "why": null
   },
   {
    "file": "IN-E-wrong_total",
    "field": "invoice.seller_gstin",
-   "status": "missing",
-   "right": false,
-   "read": null,
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
    "true": "29ABCDE1234F1Z5",
-   "why": "Not found"
+   "why": null
   },
   {
    "file": "IN-E-wrong_total",
    "field": "invoice.buyer",
-   "status": "missing",
+   "status": "conflict",
    "right": false,
    "read": null,
    "true": "Trial Wholesale LLP",
-   "why": "Not found"
+   "why": "Readers disagree: Synthetic Test Document or Trial Wholesale LLP"
   },
   {
    "file": "IN-E-wrong_total",
    "field": "invoice.buyer_gstin",
-   "status": "missing",
-   "right": false,
-   "read": null,
+   "status": "single",
+   "right": true,
+   "read": "27CVCNT6384K1Z5",
    "true": "27CVCNT6384K1Z5",
-   "why": "Not found"
+   "why": "Only one reader found this"
   },
   {
    "file": "IN-E-wrong_total",
    "field": "invoice.invoice_number",
-   "status": "missing",
-   "right": false,
-   "read": null,
+   "status": "agreed",
+   "right": true,
+   "read": "KT26276826",
    "true": "KT/26-27/6826",
-   "why": "Not found"
+   "why": null
   },
   {
    "file": "IN-E-wrong_total",
    "field": "invoice.invoice_date",
-   "status": "missing",
-   "right": false,
-   "read": null,
+   "status": "agreed",
+   "right": true,
+   "read": "2026-10-28",
    "true": "2026-10-28",
-   "why": "Not found"
+   "why": null
   },
   {
    "file": "IN-E-wrong_total",
    "field": "invoice.currency",
-   "status": "missing",
-   "right": false,
-   "read": null,
+   "status": "agreed",
+   "right": true,
+   "read": "INR",
    "true": "INR",
    "why": null
   },
   {
    "file": "IN-E-wrong_total",
    "field": "invoice.subtotal",
-   "status": "missing",
-   "right": false,
-   "read": null,
+   "status": "unproven",
+   "right": true,
+   "read": 162930.63,
    "true": 162930.63,
-   "why": "Not found"
+   "why": "Readers agree, but subtotal and tax do not add up to the total on this page"
   },
   {
    "file": "IN-E-wrong_total",
@@ -1779,196 +1794,196 @@
    "right": false,
    "read": null,
    "true": 29327.52,
-   "why": "Not found"
+   "why": "A reader gave a value that is not in the document"
   },
   {
    "file": "IN-E-wrong_total",
    "field": "invoice.total",
-   "status": "missing",
-   "right": false,
-   "read": null,
+   "status": "unproven",
+   "right": true,
+   "read": 201258.15,
    "true": 201258.15,
-   "why": "Not found"
+   "why": "Readers agree, but subtotal and tax do not add up to the total on this page"
   },
   {
    "file": "IN-E-foreign",
    "field": "invoice.seller",
-   "status": "missing",
-   "right": false,
-   "read": null,
+   "status": "agreed",
+   "right": true,
+   "read": "Kaveri Traders Pvt Ltd",
    "true": "Kaveri Traders Pvt Ltd",
-   "why": "Not found"
+   "why": null
   },
   {
    "file": "IN-E-foreign",
    "field": "invoice.seller_gstin",
-   "status": "missing",
-   "right": false,
-   "read": null,
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
    "true": "29ABCDE1234F1Z5",
-   "why": "Not found"
+   "why": null
   },
   {
    "file": "IN-E-foreign",
    "field": "invoice.buyer",
-   "status": "missing",
-   "right": false,
-   "read": null,
+   "status": "single",
+   "right": true,
+   "read": "Trial Wholesale LLP",
    "true": "Trial Wholesale LLP",
-   "why": "Not found"
+   "why": "Only one reader found this"
   },
   {
    "file": "IN-E-foreign",
    "field": "invoice.buyer_gstin",
-   "status": "missing",
-   "right": false,
-   "read": null,
+   "status": "single",
+   "right": true,
+   "read": "27GLHBS5557K1Z5",
    "true": "27GLHBS5557K1Z5",
-   "why": "Not found"
+   "why": "Only one reader found this"
   },
   {
    "file": "IN-E-foreign",
    "field": "invoice.invoice_number",
-   "status": "missing",
-   "right": false,
-   "read": null,
+   "status": "agreed",
+   "right": true,
+   "read": "KT26276582",
    "true": "KT/26-27/6582",
-   "why": "Not found"
+   "why": null
   },
   {
    "file": "IN-E-foreign",
    "field": "invoice.invoice_date",
-   "status": "missing",
-   "right": false,
-   "read": null,
+   "status": "agreed",
+   "right": true,
+   "read": "2026-11-12",
    "true": "2026-11-12",
-   "why": "Not found"
+   "why": null
   },
   {
    "file": "IN-E-foreign",
    "field": "invoice.currency",
-   "status": "missing",
-   "right": false,
-   "read": null,
+   "status": "agreed",
+   "right": true,
+   "read": "USD",
    "true": "USD",
    "why": null
   },
   {
    "file": "IN-E-foreign",
    "field": "invoice.subtotal",
-   "status": "missing",
-   "right": false,
-   "read": null,
+   "status": "agreed",
+   "right": true,
+   "read": 155023.72,
    "true": 155023.72,
-   "why": "Not found"
+   "why": null
   },
   {
    "file": "IN-E-foreign",
    "field": "invoice.tax",
-   "status": "missing",
-   "right": false,
-   "read": null,
+   "status": "agreed",
+   "right": true,
+   "read": 27904.26,
    "true": 27904.26,
-   "why": "Not found"
+   "why": null
   },
   {
    "file": "IN-E-foreign",
    "field": "invoice.total",
-   "status": "missing",
-   "right": false,
-   "read": null,
+   "status": "agreed",
+   "right": true,
+   "read": 182927.98,
    "true": 182927.98,
-   "why": "Not found"
+   "why": null
   },
   {
    "file": "IN-E-scan",
    "field": "invoice.seller",
-   "status": "missing",
-   "right": false,
-   "read": null,
+   "status": "agreed",
+   "right": true,
+   "read": "KaveriTradersPvtLtd",
    "true": "Kaveri Traders Pvt Ltd",
-   "why": "Not found"
+   "why": null
   },
   {
    "file": "IN-E-scan",
    "field": "invoice.seller_gstin",
-   "status": "missing",
-   "right": false,
-   "read": null,
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
    "true": "29ABCDE1234F1Z5",
-   "why": "Not found"
+   "why": null
   },
   {
    "file": "IN-E-scan",
    "field": "invoice.buyer",
-   "status": "missing",
+   "status": "conflict",
    "right": false,
    "read": null,
    "true": "Trial Wholesale LLP",
-   "why": "Not found"
+   "why": "Readers disagree: Synthetictestdocument.Nota realperson,businessorbank or TrialWholesaleLLP"
   },
   {
    "file": "IN-E-scan",
    "field": "invoice.buyer_gstin",
-   "status": "missing",
-   "right": false,
-   "read": null,
+   "status": "single",
+   "right": true,
+   "read": "27JFXBA7219K1Z2",
    "true": "27JFXBA7219K1Z2",
-   "why": "Not found"
+   "why": "Only one reader found this"
   },
   {
    "file": "IN-E-scan",
    "field": "invoice.invoice_number",
-   "status": "missing",
-   "right": false,
-   "read": null,
+   "status": "agreed",
+   "right": true,
+   "read": "INV2627414",
    "true": "INV/26-27/414",
-   "why": "Not found"
+   "why": null
   },
   {
    "file": "IN-E-scan",
    "field": "invoice.invoice_date",
-   "status": "missing",
-   "right": false,
-   "read": null,
+   "status": "agreed",
+   "right": true,
+   "read": "2026-11-20",
    "true": "2026-11-20",
-   "why": "Not found"
+   "why": null
   },
   {
    "file": "IN-E-scan",
    "field": "invoice.currency",
-   "status": "missing",
-   "right": false,
-   "read": null,
+   "status": "agreed",
+   "right": true,
+   "read": "INR",
    "true": "INR",
-   "why": "About 8% of the print on this scan could not be read, so compare every value on it"
+   "why": null
   },
   {
    "file": "IN-E-scan",
    "field": "invoice.subtotal",
-   "status": "missing",
-   "right": false,
-   "read": null,
+   "status": "agreed",
+   "right": true,
+   "read": 114308.25,
    "true": 114308.25,
-   "why": "Not found"
+   "why": null
   },
   {
    "file": "IN-E-scan",
    "field": "invoice.tax",
-   "status": "missing",
-   "right": false,
-   "read": null,
+   "status": "agreed",
+   "right": true,
+   "read": 20575.48,
    "true": 20575.48,
-   "why": "Not found"
+   "why": null
   },
   {
    "file": "IN-E-scan",
    "field": "invoice.total",
-   "status": "missing",
-   "right": false,
-   "read": null,
+   "status": "agreed",
+   "right": true,
+   "read": 134883.73,
    "true": 134883.73,
-   "why": "Not found"
+   "why": null
   },
   {
    "file": "IN-F-clean",
@@ -2216,11 +2231,11 @@
   {
    "file": "IN-F-wrong_total",
    "field": "invoice.subtotal",
-   "status": "conflict",
-   "right": false,
-   "read": null,
+   "status": "unproven",
+   "right": true,
+   "read": 89606.26,
    "true": 89606.26,
-   "why": "Readers disagree: 11,459.06 or 89,606.26"
+   "why": "Readers agree, but subtotal and tax do not add up to the total on this page"
   },
   {
    "file": "IN-F-wrong_total",
@@ -3326,7 +3341,7 @@
    "file": "IN-E-clean",
    "kind": "invoice",
    "known": false,
-   "seconds": 0.0,
+   "seconds": 82.66,
    "failed": 0,
    "rows": 7,
    "cells_right": 21,
@@ -3336,7 +3351,7 @@
    "file": "IN-E-long",
    "kind": "invoice",
    "known": false,
-   "seconds": 0.0,
+   "seconds": 124.85999999999999,
    "failed": 0,
    "rows": 56,
    "cells_right": 168,
@@ -3346,7 +3361,7 @@
    "file": "IN-E-wrong_total",
    "kind": "invoice",
    "known": false,
-   "seconds": 0.0,
+   "seconds": 269.56,
    "failed": 0,
    "rows": 6,
    "cells_right": 18,
@@ -3356,7 +3371,7 @@
    "file": "IN-E-foreign",
    "kind": "invoice",
    "known": false,
-   "seconds": 0.0,
+   "seconds": 75.49000000000001,
    "failed": 0,
    "rows": 6,
    "cells_right": 18,
@@ -3366,7 +3381,7 @@
    "file": "IN-E-scan",
    "kind": "invoice",
    "known": false,
-   "seconds": 0.0,
+   "seconds": 77.07,
    "failed": 0,
    "rows": 4,
    "cells_right": 12,
@@ -3376,40 +3391,40 @@
    "file": "IN-F-clean",
    "kind": "invoice",
    "known": false,
-   "seconds": 84.25999999999999,
+   "seconds": 70.99,
    "failed": 0,
    "rows": 3,
-   "cells_right": 0,
+   "cells_right": 9,
    "cells": 9
   },
   {
    "file": "IN-F-long",
    "kind": "invoice",
    "known": false,
-   "seconds": 185.53,
+   "seconds": 74.2,
    "failed": 0,
    "rows": 59,
-   "cells_right": 0,
+   "cells_right": 177,
    "cells": 177
   },
   {
    "file": "IN-F-wrong_total",
    "kind": "invoice",
    "known": false,
-   "seconds": 79.78999999999999,
+   "seconds": 65.17999999999999,
    "failed": 0,
    "rows": 4,
-   "cells_right": 0,
+   "cells_right": 12,
    "cells": 12
   },
   {
    "file": "IN-F-foreign",
    "kind": "invoice",
    "known": false,
-   "seconds": 82.84,
+   "seconds": 71.00999999999999,
    "failed": 0,
    "rows": 7,
-   "cells_right": 0,
+   "cells_right": 21,
    "cells": 21
   },
   {

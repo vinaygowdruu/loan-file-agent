@@ -74,15 +74,28 @@ def doc_name(key: str) -> str:
     return DOC_NAMES[kind_of(key)] + (f" {number}" if number else "")
 
 
-_UNITS = {"thousand": 1_000, "lakh": 100_000, "lac": 100_000, "crore": 10_000_000}
-_PAGE_UNIT = re.compile(r"\b(?:rs\.?|inr|amounts?|figures|rupees)\s*(?:are\s+)?in\s+(thousand|lakh|lac|crore)s?", re.I)
-_DATES = ("%d/%m/%Y", "%d-%m-%Y", "%d-%b-%Y", "%d %b %Y", "%d %B %Y", "%Y-%m-%d", "%d/%m/%y")
+_UNITS = {"thousand": 1_000, "lakh": 100_000, "lac": 100_000, "million": 1_000_000, "crore": 10_000_000}
+_UNIT = "thousand|lakh|lac|million|crore"
+# "(Rs. in lakhs)", "₹ in Lacs", "(All amounts in ₹ Millions, unless ...)", "(Amount in Indian rupees lakhs, ...)".
+# Some PDFs lose the rupee sign, so "( In lakh )" on its own counts too. "worth 5 lakhs" does not.
+_PAGE_UNIT = re.compile(
+    rf"(?:\(|₹|`|\brs\b\.?|\binr\b|\bamounts?\b|\bfigures\b|\brupees\b)[^()\n\d]{{0,30}}?\bin\b[^()\n\d]{{0,20}}?\b({_UNIT})s?\b"
+    rf"|^\W*\w{{0,2}}\W*in\s*({_UNIT})s?\W*$",
+    re.I | re.M,
+)
+_DATES = ("%d/%m/%Y", "%d-%m-%Y", "%d-%b-%Y", "%d %b %Y", "%d %B %Y", "%Y-%m-%d", "%d/%m/%y", "%d.%m.%Y", "%d-%m-%y")
 
 
 def page_unit(text: str) -> int:
     """'(Rs. in lakhs)' at the top of a page multiplies every bare number on it."""
     found = _PAGE_UNIT.search(text)
-    return _UNITS[found.group(1).lower()] if found else 1
+    return _UNITS[(found.group(1) or found.group(2)).lower()] if found else 1
+
+
+def without_unit(printed: str, unit: int) -> str:
+    """A model may add the unit of the page to a number: '4.81 crore' for a printed 4.81."""
+    m = re.fullmatch(rf"(.*\d\)?)\s*({_UNIT})s?\.?", printed.strip(), re.I)
+    return m.group(1) if m and unit > 1 and _UNITS[m.group(2).lower()] == unit else printed
 
 
 def money(printed: str, unit: int = 1) -> float | None:
@@ -94,7 +107,7 @@ def money(printed: str, unit: int = 1) -> float | None:
         value = Decimal(number.group())
     except InvalidOperation:  # pragma: no cover
         return None
-    own = re.search(r"(thousand|lakh|lac|crore)", s)
+    own = re.search(rf"({_UNIT})", s)
     value *= _UNITS[own.group(1)] if own else unit
     negative = bool(re.search(r"\(\s*[\d.]+\s*\)|-\s*\d|\d\s*-$", s))
     return float(-value if negative else value)
@@ -124,6 +137,12 @@ def currencies(text: str) -> list[str]:
     """Every currency named on the page. More than one, or none, is for a person."""
     text = re.sub(r"(?<=[a-z.])(?=\d)", " ", text, flags=re.I)  # 'Rs.1,000' and 'USD500' in scans
     return [code for code, rx in _CURRENCY.items() if re.search(rx, text, re.I)]
+
+
+def only_number(printed: str) -> str:
+    """'48 months' -> '48'. Two numbers, as in '300 to 900', stay as they are."""
+    found = re.findall(r"\d[\d,]*", printed)
+    return found[0] if len(found) == 1 else printed
 
 
 def day(printed: str) -> date | None:

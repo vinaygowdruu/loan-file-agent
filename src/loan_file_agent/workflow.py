@@ -14,7 +14,7 @@ from langgraph.types import Command, interrupt
 from loan_file_agent.checks import run_checks, suggest, to_confirm
 from loan_file_agent.fields import FIELDS, OPTIONAL, kind_of
 from loan_file_agent.memo import write_note
-from loan_file_agent.proof import known_layout, prove_across, prove_invoice
+from loan_file_agent.proof import known_layout, prove_across, prove_invoice, prove_names
 from loan_file_agent.readers import Model, classify, combine, read_with_model, read_with_patterns
 from loan_file_agent.reading import Doc, read_pdf
 from loan_file_agent.statement import facts, transactions
@@ -112,6 +112,7 @@ def build(store: Store, model: Model | None, saver: BaseCheckpointSaver[Any], se
             if kind == "bank_statement":
                 docs[kind]["statement"] = facts(transactions(doc))
         prove_across(docs)
+        prove_names(docs)
         return {
             "docs": docs,
             "steps": timed(

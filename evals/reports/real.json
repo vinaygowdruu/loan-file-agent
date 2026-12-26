@@ -3,71 +3,71 @@
   "file": "balaji-122",
   "field": "business_name",
   "recognised": true,
-  "status": "single",
-  "right": false,
-  "read": "STANDALONE",
+  "status": "conflict",
+  "right": true,
+  "read": null,
   "true": null,
   "said": [
-   null,
+   "STANDALONE PROFIT AND LOSS STATEMENT",
    "STANDALONE"
   ],
-  "why": "Only one reader found this"
+  "why": "Readers disagree: STANDALONE PROFIT AND LOSS STATEMENT or STANDALONE"
  },
  {
   "file": "balaji-122",
   "field": "sales",
   "recognised": true,
-  "status": "conflict",
-  "right": false,
-  "read": null,
+  "status": "unproven",
+  "right": true,
+  "read": 1354764000.0,
   "true": 1354764000.0,
   "said": [
    "13,547.64",
-   "13,614.75"
+   "24,13,547.64"
   ],
-  "why": "Readers disagree: 13,547.64 or 13,614.75"
+  "why": "Readers agree, but an added line could fool them all. Look at the page"
  },
  {
   "file": "balaji-122",
   "field": "net_profit",
   "recognised": true,
-  "status": "conflict",
-  "right": false,
-  "read": null,
+  "status": "unproven",
+  "right": true,
+  "read": 94369000.0,
   "true": 94369000.0,
   "said": [
-   "978.37",
+   "943.69",
    "943.69"
   ],
-  "why": "Readers disagree: 978.37 or 943.69"
+  "why": "Readers agree, but an added line could fool them all. Look at the page"
  },
  {
   "file": "balaji-122",
   "field": "depreciation",
   "recognised": true,
-  "status": "conflict",
-  "right": false,
-  "read": null,
+  "status": "unproven",
+  "right": true,
+  "read": 9965000.0,
   "true": 9965000.0,
   "said": [
    "99.65",
    "99.65"
   ],
-  "why": "The page shows different values: 99.65 or 2"
+  "why": "Readers agree, but an added line could fool them all. Look at the page"
  },
  {
   "file": "balaji-122",
   "field": "interest",
   "recognised": true,
-  "status": "conflict",
-  "right": false,
-  "read": null,
+  "status": "unproven",
+  "right": true,
+  "read": 32181000.0,
   "true": 32181000.0,
   "said": [
    "321.81",
    "321.81"
   ],
-  "why": "The page shows different values: 321.81 or 29"
+  "why": "Readers agree, but an added line could fool them all. Look at the page"
  },
  {
   "file": "omnitech-104",
@@ -87,57 +87,57 @@
   "file": "omnitech-104",
   "field": "sales",
   "recognised": true,
-  "status": "conflict",
-  "right": false,
-  "read": null,
+  "status": "unproven",
+  "right": true,
+  "read": 5116820000.0,
   "true": 5116820000.0,
   "said": [
    "5,116.82",
    "3,448.16"
   ],
-  "why": "Readers disagree: 5,116.82 or 3,448.16"
+  "why": "Readers agree, but an added line could fool them all. Look at the page"
  },
  {
   "file": "omnitech-104",
   "field": "net_profit",
   "recognised": true,
-  "status": "conflict",
-  "right": false,
-  "read": null,
+  "status": "unproven",
+  "right": true,
+  "read": 771970000.0,
   "true": 771970000.0,
   "said": [
-   "435.91",
+   "771.97",
    "435.91"
   ],
-  "why": "The page shows different values: 435.91 or 1,057.18 or 771.97 or 26"
+  "why": "Readers agree, but an added line could fool them all. Look at the page"
  },
  {
   "file": "omnitech-104",
   "field": "depreciation",
   "recognised": true,
-  "status": "conflict",
-  "right": false,
-  "read": null,
+  "status": "unproven",
+  "right": true,
+  "read": 460330000.0,
   "true": 460330000.0,
   "said": [
-   "365.83",
+   "460.33",
    "365.83"
   ],
-  "why": "The page shows different values: 365.83 or 24"
+  "why": "Readers agree, but an added line could fool them all. Look at the page"
  },
  {
   "file": "omnitech-104",
   "field": "interest",
   "recognised": true,
-  "status": "conflict",
-  "right": false,
-  "read": null,
+  "status": "unproven",
+  "right": true,
+  "read": 390580000.0,
   "true": 390580000.0,
   "said": [
-   "292.32",
+   "390.58",
    "292.32"
   ],
-  "why": "The page shows different values: 292.32 or 23"
+  "why": "Readers agree, but an added line could fool them all. Look at the page"
  },
  {
   "file": "likhitha-142",
@@ -157,62 +157,62 @@
   "file": "likhitha-142",
   "field": "sales",
   "recognised": true,
-  "status": "conflict",
-  "right": false,
-  "read": null,
+  "status": "unproven",
+  "right": true,
+  "read": 4567344000.0,
   "true": 4567344000.0,
   "said": [
    "45,673.44",
    "51,791.08"
   ],
-  "why": "Readers disagree: 45,673.44 or 51,791.08"
+  "why": "Readers agree, but an added line could fool them all. Look at the page"
  },
  {
   "file": "likhitha-142",
   "field": "net_profit",
   "recognised": true,
-  "status": "conflict",
-  "right": false,
-  "read": null,
+  "status": "unproven",
+  "right": true,
+  "read": 400210000.0,
   "true": 400210000.0,
   "said": [
    "4,002.10",
    "6,936.99"
   ],
-  "why": "Readers disagree: 4,002.10 or 6,936.99"
+  "why": "Readers agree, but an added line could fool them all. Look at the page"
  },
  {
   "file": "likhitha-142",
   "field": "depreciation",
   "recognised": true,
-  "status": "conflict",
-  "right": false,
-  "read": null,
+  "status": "unproven",
+  "right": true,
+  "read": 71217000.0,
   "true": 71217000.0,
   "said": [
    "712.17",
    "593.41"
   ],
-  "why": "Readers disagree: 712.17 or 593.41"
+  "why": "Readers agree, but an added line could fool them all. Look at the page"
  },
  {
   "file": "likhitha-142",
   "field": "interest",
   "recognised": true,
-  "status": "conflict",
-  "right": false,
-  "read": null,
+  "status": "unproven",
+  "right": true,
+  "read": 10653000.0,
   "true": 10653000.0,
   "said": [
    "106.53",
    "112.77"
   ],
-  "why": "Readers disagree: 106.53 or 112.77"
+  "why": "Readers agree, but an added line could fool them all. Look at the page"
  },
  {
   "file": "yudiz-57",
   "field": "business_name",
-  "recognised": false,
+  "recognised": true,
   "status": "agreed",
   "right": true,
   "read": "Yudiz Solutions Limited",
@@ -226,58 +226,58 @@
  {
   "file": "yudiz-57",
   "field": "sales",
-  "recognised": false,
-  "status": "conflict",
-  "right": false,
-  "read": null,
+  "recognised": true,
+  "status": "unproven",
+  "right": true,
+  "read": 217514000.0,
   "true": 217514000.0,
   "said": [
-   "2,175.14",
+   "2,332.41",
    "2,397.42 lakhs"
   ],
-  "why": "The page shows different values: 2,175.14 or 16"
+  "why": "Read from the column of the latest year. A model says 2,332.41 or 2,397.42"
  },
  {
   "file": "yudiz-57",
   "field": "net_profit",
-  "recognised": false,
-  "status": "conflict",
-  "right": false,
-  "read": null,
+  "recognised": true,
+  "status": "unproven",
+  "right": true,
+  "read": 3603000.0,
   "true": 3603000.0,
   "said": [
-   "2,397.42",
-   "(56.06) lakhs"
+   "36.03",
+   "56.06 lakhs"
   ],
-  "why": "The page shows different values: 2,397.42 or 104.34 or 19.95 or 36.03"
+  "why": "Readers agree, but an added line could fool them all. Look at the page"
  },
  {
   "file": "yudiz-57",
   "field": "depreciation",
-  "recognised": false,
-  "status": "conflict",
-  "right": false,
-  "read": null,
+  "recognised": true,
+  "status": "unproven",
+  "right": true,
+  "read": 3411000.0,
   "true": 3411000.0,
   "said": [
    "59.45",
    "59.45 lakhs"
   ],
-  "why": "The page shows different values: 59.45 or 20"
+  "why": "Read from the column of the latest year. A model says 59.45"
  },
  {
   "file": "yudiz-57",
   "field": "interest",
-  "recognised": false,
-  "status": "conflict",
-  "right": false,
-  "read": null,
+  "recognised": true,
+  "status": "unproven",
+  "right": true,
+  "read": 344000.0,
   "true": 344000.0,
   "said": [
    "7.50",
    "7.50 lakhs"
   ],
-  "why": "The page shows different values: 7.50 or 19"
+  "why": "Read from the column of the latest year. A model says 7.50"
  },
  {
   "file": "powergrid-24",
@@ -297,57 +297,57 @@
   "file": "powergrid-24",
   "field": "sales",
   "recognised": true,
-  "status": "conflict",
-  "right": false,
-  "read": null,
+  "status": "unproven",
+  "right": true,
+  "read": 3086675000.0,
   "true": 3086675000.0,
   "said": [
    "30,866.75",
    "30,960.41"
   ],
-  "why": "Readers disagree: 30,866.75 or 30,960.41"
+  "why": "Readers agree, but an added line could fool them all. Look at the page"
  },
  {
   "file": "powergrid-24",
   "field": "net_profit",
   "recognised": true,
-  "status": "conflict",
-  "right": false,
-  "read": null,
+  "status": "unproven",
+  "right": true,
+  "read": 525683000.0,
   "true": 525683000.0,
   "said": [
    "5,256.83",
    "5,256.83"
   ],
-  "why": "The page shows different values: 5,256.83 or 31 or 7 or 5"
+  "why": "Readers agree, but an added line could fool them all. Look at the page"
  },
  {
   "file": "powergrid-24",
   "field": "depreciation",
   "recognised": true,
-  "status": "conflict",
-  "right": false,
-  "read": null,
+  "status": "unproven",
+  "right": true,
+  "read": 95902000.0,
   "true": 95902000.0,
   "said": [
-   "9",
-   "59.02"
+   "959.02",
+   "959.02"
   ],
-  "why": "Readers disagree: 9 or 59.02"
+  "why": "Readers agree, but an added line could fool them all. Look at the page"
  },
  {
   "file": "powergrid-24",
   "field": "interest",
   "recognised": true,
-  "status": "conflict",
-  "right": false,
-  "read": null,
+  "status": "unproven",
+  "right": true,
+  "read": 2042645000.0,
   "true": 2042645000.0,
   "said": [
    "20,426.45",
    "20,426.45"
   ],
-  "why": "The page shows different values: 20,426.45 or 29"
+  "why": "Readers agree, but an added line could fool them all. Look at the page"
  },
  {
   "file": "aaidea-15",
@@ -375,49 +375,49 @@
    "68.66",
    "68.66 crore"
   ],
-  "why": "The page shows different values: 68.66 or 17"
+  "why": "The page shows different values: 58.19 or 68.66"
  },
  {
   "file": "aaidea-15",
   "field": "net_profit",
   "recognised": true,
-  "status": "conflict",
-  "right": false,
-  "read": null,
+  "status": "unproven",
+  "right": true,
+  "read": 48100000.0,
   "true": 48100000.0,
   "said": [
    "4.81",
    "4.81 crore"
   ],
-  "why": "The page shows different values: 4.81 or 18.1"
+  "why": "Readers agree, but an added line could fool them all. Look at the page"
  },
  {
   "file": "aaidea-15",
   "field": "depreciation",
   "recognised": true,
-  "status": "conflict",
-  "right": false,
-  "read": null,
+  "status": "unproven",
+  "right": true,
+  "read": 52300000.0,
   "true": 52300000.0,
   "said": [
    "5.23",
    "5.23 crore"
   ],
-  "why": "The page shows different values: 5.23 or 1"
+  "why": "Readers agree, but an added line could fool them all. Look at the page"
  },
  {
   "file": "aaidea-15",
   "field": "interest",
   "recognised": true,
-  "status": "conflict",
-  "right": false,
-  "read": null,
+  "status": "unproven",
+  "right": true,
+  "read": 45100000.0,
   "true": 45100000.0,
   "said": [
    "5.00",
    "4.51 crore"
   ],
-  "why": "The page shows different values: 5.00 or 20"
+  "why": "Readers agree, but an added line could fool them all. Look at the page"
  },
  {
   "file": "mahindra-12",
@@ -437,57 +437,57 @@
   "file": "mahindra-12",
   "field": "sales",
   "recognised": true,
-  "status": "single",
-  "right": false,
-  "read": 2000000.0,
+  "status": "unproven",
+  "right": true,
+  "read": 1112060000.0,
   "true": 1112060000.0,
   "said": [
    "20",
    "11,120.60 lakh"
   ],
-  "why": "Only one reader found this"
+  "why": "Readers agree, but an added line could fool them all. Look at the page"
  },
  {
   "file": "mahindra-12",
   "field": "net_profit",
   "recognised": true,
-  "status": "conflict",
-  "right": false,
-  "read": null,
+  "status": "unproven",
+  "right": true,
+  "read": 144123000.0,
   "true": 144123000.0,
   "said": [
    "1,441.23",
    "1,441.23 lakh"
   ],
-  "why": "The page shows different values: 1,441.23 or 1,934.47 or 1,929.79 or (0.24)"
+  "why": "Readers agree, but an added line could fool them all. Look at the page"
  },
  {
   "file": "mahindra-12",
   "field": "depreciation",
   "recognised": true,
-  "status": "conflict",
-  "right": false,
-  "read": null,
+  "status": "unproven",
+  "right": true,
+  "read": 60876000.0,
   "true": 60876000.0,
   "said": [
    "608.76",
    "608.76 lakh"
   ],
-  "why": "The page shows different values: 608.76 or 25"
+  "why": "Readers agree, but an added line could fool them all. Look at the page"
  },
  {
   "file": "mahindra-12",
   "field": "interest",
   "recognised": true,
-  "status": "conflict",
-  "right": false,
-  "read": null,
+  "status": "unproven",
+  "right": true,
+  "read": 32824000.0,
   "true": 32824000.0,
   "said": [
    "- 322.78",
    "328.24 lakh"
   ],
-  "why": "The page shows different values: - 322.78 or 24"
+  "why": "Readers agree, but an added line could fool them all. Look at the page"
  },
  {
   "file": "mahindra-130",
@@ -507,57 +507,57 @@
   "file": "mahindra-130",
   "field": "sales",
   "recognised": true,
-  "status": "conflict",
-  "right": false,
-  "read": null,
+  "status": "unproven",
+  "right": true,
+  "read": 4591558000.0,
   "true": 4591558000.0,
   "said": [
    "45,915.58",
    "45,915.58 lakhs"
   ],
-  "why": "The page shows different values: 45,915.58 or 19"
+  "why": "Readers agree, but an added line could fool them all. Look at the page"
  },
  {
   "file": "mahindra-130",
   "field": "net_profit",
   "recognised": true,
-  "status": "conflict",
-  "right": false,
-  "read": null,
+  "status": "unproven",
+  "right": true,
+  "read": -682670000.0,
   "true": -682670000.0,
   "said": [
    "-6,826.70",
    "-6,826.70 lakhs"
   ],
-  "why": "The page shows different values: -6,826.70 or 31 or (6,720.56)"
+  "why": "Readers agree, but an added line could fool them all. Look at the page"
  },
  {
   "file": "mahindra-130",
   "field": "depreciation",
   "recognised": true,
-  "status": "conflict",
-  "right": false,
-  "read": null,
+  "status": "unproven",
+  "right": true,
+  "read": 247650000.0,
   "true": 247650000.0,
   "said": [
    "2,476.50",
    "2,476.50 lakhs"
   ],
-  "why": "The page shows different values: 2,476.50 or 24"
+  "why": "Readers agree, but an added line could fool them all. Look at the page"
  },
  {
   "file": "mahindra-130",
   "field": "interest",
   "recognised": true,
-  "status": "conflict",
-  "right": false,
-  "read": null,
+  "status": "unproven",
+  "right": true,
+  "read": 123501000.0,
   "true": 123501000.0,
   "said": [
    "2,470.21",
    "1,235.01 lakhs"
   ],
-  "why": "The page shows different values: 2,470.21 or 23"
+  "why": "Readers agree, but an added line could fool them all. Look at the page"
  },
  {
   "file": "pillstrong-infra-17",
@@ -577,29 +577,29 @@
   "file": "pillstrong-infra-17",
   "field": "sales",
   "recognised": true,
-  "status": "conflict",
-  "right": false,
-  "read": null,
+  "status": "unproven",
+  "right": true,
+  "read": 543000.0,
   "true": 543000.0,
   "said": [
    "5.57",
    "5.57"
   ],
-  "why": "The page shows different values: 5.57 or 18"
+  "why": "Read from the column of the latest year. A model says 5.57"
  },
  {
   "file": "pillstrong-infra-17",
   "field": "net_profit",
   "recognised": true,
-  "status": "conflict",
-  "right": false,
-  "read": null,
+  "status": "unproven",
+  "right": true,
+  "read": -196000.0,
   "true": -196000.0,
   "said": [
    "-1.96",
    "0.38"
   ],
-  "why": "Readers disagree: -1.96 or 0.38"
+  "why": "Readers agree, but an added line could fool them all. Look at the page"
  },
  {
   "file": "pillstrong-infra-17",
@@ -607,7 +607,7 @@
   "recognised": true,
   "status": "single",
   "right": false,
-  "read": 7.6,
+  "read": 760000.0,
   "true": null,
   "said": [
    "7.60",
@@ -619,15 +619,15 @@
   "file": "pillstrong-infra-17",
   "field": "interest",
   "recognised": true,
-  "status": "conflict",
-  "right": false,
-  "read": null,
+  "status": "unproven",
+  "right": true,
+  "read": 587000.0,
   "true": 587000.0,
   "said": [
    "2.39",
    "0.04"
   ],
-  "why": "Readers disagree: 2.39 or 0.04"
+  "why": "Read from the column of the latest year. A model says 2.39 or 0.04"
  },
  {
   "file": "dependencia-logistics-19",
@@ -647,56 +647,56 @@
   "file": "dependencia-logistics-19",
   "field": "sales",
   "recognised": true,
-  "status": "single",
-  "right": false,
-  "read": 2.96,
+  "status": "missing",
+  "right": true,
+  "read": null,
   "true": null,
   "said": [
-   "\u20b9 2.96 lakh",
+   "16",
    "2.96"
   ],
-  "why": "Only one reader found this"
+  "why": "The page prints a dash for this year"
  },
  {
   "file": "dependencia-logistics-19",
   "field": "net_profit",
   "recognised": true,
-  "status": "single",
-  "right": false,
-  "read": 2.45,
+  "status": "unproven",
+  "right": true,
+  "read": 245000.0,
   "true": 245000.0,
   "said": [
-   "\u20b9 2.45 lakh",
+   "2.45",
    "2.45"
   ],
-  "why": "Only one reader found this"
+  "why": "Readers agree, but an added line could fool them all. Look at the page"
  },
  {
   "file": "dependencia-logistics-19",
   "field": "depreciation",
   "recognised": true,
-  "status": "single",
-  "right": false,
-  "read": 3.97,
+  "status": "conflict",
+  "right": true,
+  "read": null,
   "true": null,
   "said": [
-   "\u20b9 3.97 lakh",
+   "0.51",
    "3.97"
   ],
-  "why": "Only one reader found this"
+  "why": "Readers disagree: 0.51 or 3.97"
  },
  {
   "file": "dependencia-logistics-19",
   "field": "interest",
   "recognised": true,
-  "status": "conflict",
-  "right": false,
-  "read": null,
+  "status": "unproven",
+  "right": true,
+  "read": 0.0,
   "true": 0.0,
   "said": [
-   "\u20b9 0.41 lakh",
+   "0.41",
    "0.51"
   ],
-  "why": "The page shows different values: 0.51 or 16"
+  "why": "Read from the column of the latest year. A model says 0.41 or 0.51"
  }
 ]

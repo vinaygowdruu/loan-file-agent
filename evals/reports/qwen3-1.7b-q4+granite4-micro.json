@@ -11,19 +11,19 @@
   "new layouts, second model": "360/363"
  },
  "by_status": {
-  "agreed": "594 right of 594",
-  "unproven": "92 right of 92",
+  "agreed": "592 right of 592",
+  "unproven": "94 right of 94",
   "single": "33 right of 33",
   "missing": "0 right of 3",
   "conflict": "0 right of 4"
  },
  "to_confirm_per_file": {
   "known layouts": {
-   "average": 1.8,
+   "average": 1.9,
    "most": 6
   },
   "new layouts": {
-   "average": 6.4,
+   "average": 6.5,
    "most": 9
   }
  },
@@ -300,7 +300,7 @@
    "right": true,
    "problem_found": true,
    "extra_flags": [],
-   "to_confirm": 4
+   "to_confirm": 5
   },
   {
    "file": "LF-211",
@@ -311,7 +311,7 @@
    "right": true,
    "problem_found": true,
    "extra_flags": [],
-   "to_confirm": 6
+   "to_confirm": 7
   },
   {
    "file": "LF-112",
@@ -3505,7 +3505,7 @@
   {
    "file": "LF-111",
    "field": "bank_statement.business_name",
-   "status": "agreed",
+   "status": "unproven",
    "right": true
   },
   {
@@ -3643,7 +3643,7 @@
   {
    "file": "LF-211",
    "field": "bank_statement.business_name",
-   "status": "agreed",
+   "status": "unproven",
    "right": true
   },
   {

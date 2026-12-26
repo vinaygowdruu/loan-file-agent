@@ -9,6 +9,7 @@ sensitive  known layout: patterns and model agree. New layout: always a person,
 import re
 from typing import Any
 
+from loan_file_agent.columns import Columns
 from loan_file_agent.fields import FIELDS, currencies, inr, money, page_unit, plain_name, same, well_formed
 from loan_file_agent.reading import Doc, Word, find, lines
 
@@ -35,6 +36,10 @@ _ABOUT = {
     "active_emi": r"\bemis?\b|\binstalments?\b",
     "overdue": r"\boverdue\b|\bpast (?:its )?due\b",
 }
+
+
+# Lines that use the same words for something else.
+_OTHER = re.compile(r"\bbefore\b|\bcomprehensive\b|\bgross\b|\breclassified\b|\bper share\b|\bdefined benefit\b", re.I)
 
 
 def level(kind: str, name: str) -> str:
@@ -101,14 +106,26 @@ def _wraps(above: list[Word], row: list[Word]) -> bool:
     return last[3] > 0.75 and row[0][1] < 0.15 and last[0][0].isupper() and last[0][-1].isalnum() and len(above) > 5
 
 
-def rivals(doc: Doc, name: str, value: object) -> list[dict[str, Any]]:
+def rivals(doc: Doc, name: str, value: object, columns: Columns | None = None) -> list[dict[str, Any]]:
     """Other lines that announce the same sensitive value but print a different one."""
     unit, out = page_unit(doc.text), []
+    this_year = {r.text: columns.figure(r) for r in columns.rows} if columns else {}
     for about in re.finditer(_ABOUT[name], doc.text, re.I):
         rest = doc.text[about.end() :]
         line, _, after = rest.partition("\n")
-        line = re.sub(r"\(?\b\d+ to \d+\b\)?", "", line)  # "300 to 900" is a scale, not a score
-        found = re.search(_NUMBER, line) or (re.match(rf"\W*{_NUMBER}", after) if len(line) < 12 else None)
+        whole = doc.text[doc.text.rfind("\n", 0, about.start()) + 1 : about.end()] + line
+        if name == "net_profit" and _OTHER.search(whole):
+            continue
+        if name != "score" and re.search(r"\b(?:ended|ending|as at|as on)\b", whole, re.I) and whole not in this_year:
+            continue  # a title: "for the year ended 31 March 2026"
+        if whole in this_year:  # a row with two years: last year's figure is not a rival
+            figure = this_year[whole]
+            line, after = (figure[0] if figure else ""), ""
+        line = re.sub(r"\(?\b\d+ ?(?:to|-) ?\d+\b\)?|\bout of \d+", "", line)  # "300 to 900" is a scale, not a score
+        ahead = re.search(r"\d", whole[: len(whole) - len(line)])  # the value stands before its label
+        found = re.search(_NUMBER, line) or (
+            re.match(rf"\W*{_NUMBER}", after) if len(line) < 12 and not ahead else None
+        )
         if not found or not well_formed(found.group()):
             continue
         printed = found.group().strip()
@@ -139,14 +156,26 @@ def sum_on_page(doc: Doc, value: float) -> str | None:
     return None
 
 
-def judge(kind: str, doc: Doc, name: str, field: dict[str, Any], known: bool) -> dict[str, Any]:
+def judge(
+    kind: str, doc: Doc, name: str, field: dict[str, Any], known: bool, columns: Columns | None = None
+) -> dict[str, Any]:
     """Add the level, the proof or the reason a person is needed. May lower a status, never raise it."""
     f = {**field, "level": level(kind, name), "proof": None, "why": None}
     if f["status"] == "missing":
         f["why"] = "A reader gave a value that is not in the document" if f["invented"] else "Not found"
         return f
+    by_column = next((o for o in f["options"] if o["reader"] == "column"), None)
+    apart = f["status"] == "conflict" or (by_column and not same("money", f["value"], by_column["value"]))
+    if by_column and apart and not known:
+        # Code read the column of the latest year. Still for a person, but with a proposal instead of an empty box.
+        others = " or ".join(dict.fromkeys(o["printed"] for o in f["options"] if o is not by_column))
+        proposal = {k: by_column.get(k) for k in ("value", "printed", "page", "box")}
+        seen = rivals(doc, name, by_column["value"], columns)
+        if not seen:
+            why = f"Read from the column of the latest year. A model says {others}"
+            return f | proposal | {"status": "unproven", "why": why}
     if f["level"] == "sensitive" and f["status"] in ("agreed", "single"):
-        others = rivals(doc, name, f["value"])
+        others = rivals(doc, name, f["value"], columns)
         if others:
             f["options"] = [*f["options"], *others]
             f |= {"status": "conflict", "value": None, "printed": None}
@@ -236,6 +265,21 @@ def prove_invoice(doc: Doc, fields: dict[str, dict[str, Any]]) -> None:
 def paise(value: float) -> str:
     whole, part = divmod(round(value * 100), 100)
     return f"{inr(whole)}.{part:02d}"
+
+
+def nothing_printed(kind: str, name: str, options: list[dict[str, Any]]) -> dict[str, Any]:
+    return {"status": "missing", "value": None, "printed": None, "page": 1, "box": None, "options": options, "invented": False, "level": level(kind, name), "proof": None, "why": "The page prints a dash for this year"}  # fmt: skip
+
+
+def prove_names(docs: dict[str, dict[str, Any]]) -> None:
+    """A letter from an adviser has the adviser's name at the top. So a name needs a second document that shows it."""
+    names = {k: d["fields"]["business_name"] for k, d in docs.items() if "business_name" in d.get("fields", {})}
+    if len(names) < 2:
+        return
+    for key, f in names.items():
+        others = [x["value"] for k, o in names.items() if k != key for x in o.get("options") or [o] if x["value"]]
+        if f["status"] == "agreed" and not any(same("text", f["value"], o) for o in others):
+            f |= {"status": "unproven", "proof": None, "why": "No other document in this file shows this name"}
 
 
 def prove_across(docs: dict[str, dict[str, Any]]) -> None:

@@ -58,6 +58,70 @@ def _visible(obj: dict[str, Any]) -> bool:
     )
 
 
+def _seen(page: Any, data: bytes, index: int) -> set[int]:
+    """Light characters that a person can still see, such as a white title on a dark bar.
+
+    Colour numbers mislead: a printer's ink of 1.0 can be orange. So the page is drawn and looked at.
+    Text printed over other text does not count, or a hidden line could borrow the contrast of a visible one."""
+    import numpy as np
+
+    light = [c for c in page.chars if not _visible(c) and c.get("size", 10) >= MIN_FONT]
+    if not any(c["text"].strip() for c in light):
+        return set()
+    with _pdfium, pypdfium2.PdfDocument(data) as pdf:
+        gray = np.asarray(pdf[index].render(scale=2).to_pil().convert("L")).astype(int)
+    fy, fx = gray.shape[0] / float(page.height), gray.shape[1] / float(page.width)
+    dark = [c for c in page.chars if _visible(c) and c["text"].strip()]
+    runs: dict[tuple[int, str], list[dict[str, Any]]] = {}
+    for c in light:
+        runs.setdefault((round(c["top"]), str(c.get("fontname"))), []).append(c)
+    out: set[int] = set()
+    for run in runs.values():
+        good = 0
+        letters = [c for c in run if c["text"].strip()]
+        for c in letters:
+            box = gray[int(c["top"] * fy) : int(c["bottom"] * fy) + 1, int(c["x0"] * fx) : int(c["x1"] * fx) + 1]
+            covered = any(
+                min(c["x1"], d["x0"] + d["width"]) - max(c["x0"], d["x0"]) > 0.3 * c["width"]
+                and min(c["bottom"], d["bottom"]) - max(c["top"], d["top"]) > 0.3 * c["height"]
+                for d in dark
+            )
+            good += box.size > 0 and int(box.max()) - int(box.min()) >= 45 and not covered
+        if letters and good >= 0.7 * len(letters):
+            out |= {id(c) for c in run}
+    return out
+
+
+def _join_figures(words: list[Word], width: float) -> list[Word]:
+    """Wide letter spacing cuts a figure: '9' '59.02' or '2' ',549.91'. Only a gap far smaller than a column is closed."""
+    out: list[Word] = []
+    for w in words:
+        last = out[-1] if out else None
+        if (
+            last
+            and re.fullmatch(r"\(?-?\d{1,3}(?:,\d{2,3})*,?", last[0])
+            and re.fullmatch(r"(?:,?\d[\d,]*)?\.\d{2}\)?", w[0])
+            and abs(w[2] - last[2]) < 0.003
+            and 0 <= (w[1] - last[3]) * width < 0.62 * (w[4] - w[2]) * width
+            and re.fullmatch(r"\(?-?(?:\d{1,3}|\d{1,3}(?:,\d{2})*,\d{3}|\d{1,3}(?:,\d{3})+)\.\d{2}\)?", last[0] + w[0])
+        ):
+            out[-1] = (last[0] + w[0], last[1], min(last[2], w[2]), w[3], max(last[4], w[4]))
+        else:
+            out.append(w)
+    return out
+
+
+def segments(words: list[Word]) -> list[str]:
+    """Lines of the page, cut where a wide gap separates two columns."""
+    out = []
+    for row in lines(words):
+        text = row[0][0]
+        for a, b in zip(row, row[1:], strict=False):
+            text += ("\n" if b[1] - a[3] > 0.03 else " ") + b[0]
+        out += text.split("\n")
+    return out
+
+
 def lines(words: list[tuple[str, float, float, float, float]]) -> list[list[tuple[str, float, float, float, float]]]:
     """Group words that sit on the same line, left to right."""
     out: list[list[tuple[str, float, float, float, float]]] = []
@@ -82,10 +146,15 @@ def _unread(gray: Any, boxes: list[Word]) -> float:
 
     OCR can skip a whole line and still be sure about the rest, so its own confidence does not show this."""
 
+    import cv2
+
     h, w = gray.shape
-    ink = gray < 128
-    # Long straight lines are borders, not print.
-    ink &= (ink.sum(axis=1) < 0.6 * w)[:, None] & (ink.sum(axis=0) < 0.3 * h)[None, :]
+    _, marks, stats, _ = cv2.connectedComponentsWithStats((gray < 128).astype("uint8"), connectivity=8)
+    # Letters are small. A dark bar, a border or a picture is one big mark, and dust is a tiny one.
+    wide, high, area = stats[:, 2], stats[:, 3], stats[:, 4]
+    letter = (wide < 0.12 * w) & (high < 0.035 * h) & (area >= 6) & (high >= 5)
+    letter[0] = False
+    ink = letter[marks]
     total = int(ink.sum())
     for _, x0, top, x1, bottom in boxes:
         ink[max(0, int(top * h) - 4) : int(bottom * h) + 4, max(0, int(x0 * w) - 6) : int(x1 * w) + 6] = False
@@ -145,12 +214,15 @@ def read_pdf(name: str, data: bytes) -> Doc:
             raise ValueError(f"{name} has more than {MAX_PAGES} pages")
         for i, page in enumerate(pdf.pages):
             w, h = float(page.width), float(page.height)
-            seen = page.filter(_visible)
+            shown = _seen(page, data, i)
+            see = lambda o, shown=shown: _visible(o) or id(o) in shown  # noqa: E731
+            seen = page.filter(see)
             words = [
                 (x["text"], x["x0"] / w, x["top"] / h, x["x1"] / w, x["bottom"] / h)
                 for x in seen.extract_words(keep_blank_chars=False)
             ]
-            unseen = page.filter(lambda o: o["object_type"] == "char" and not _visible(o))
+            words = _join_figures(words, w / h)
+            unseen = page.filter(lambda o, see=see: o["object_type"] == "char" and not see(o))
             hidden = " ".join((unseen.extract_text() or "").split()) if unseen.chars else ""
             route, reason = _route(page, " ".join(w[0] for w in words))
             quality, unread = 1.0, 0.0
@@ -183,7 +255,7 @@ def _plain(text: str) -> str:
 
 
 def _find_joined(doc: Doc, printed: str) -> dict[str, Any] | None:
-    """Scans join words: 'Rs.1,04,240.10' or 'dated23-11-2026.'. The value must still be whole:
+    """Words can be joined: 'Rs.1,04,240.10' or 'dated23-11-2026.'. The value must still be whole:
     '240.10' or '104,240' inside that number is not a match."""
     want = re.sub(r"\s+", "", printed).strip(_EDGE)
     want = re.sub(r"^Rs\.?(?=\d)", "", want, flags=re.I)
@@ -192,10 +264,9 @@ def _find_joined(doc: Doc, printed: str) -> dict[str, Any] | None:
     before = r"(?:(?<=[Rr]s\.)|(?<![\d.,/-]))" if want[0].isdigit() else r"(?<![A-Z\d/-])"
     rx = re.compile(before + re.escape(want) + r"(?![\dA-Z]|[.,/-]\d)")
     for page in doc.pages:
-        if page.scanned:
-            for text, x0, top, x1, bottom in page.words:
-                if rx.search(text):
-                    return {"page": page.number, "box": [round(b, 4) for b in (x0, top, x1, bottom)]}
+        for text, x0, top, x1, bottom in page.words:
+            if rx.search(text):
+                return {"page": page.number, "box": [round(b, 4) for b in (x0, top, x1, bottom)]}
     return None
 
 

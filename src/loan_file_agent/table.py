@@ -15,6 +15,9 @@ _HEAD = {  # scans often join two words: "Unitprice"
     "amount": re.compile(r"^(?:line|taxable|net)?(amount|value|total)$", re.I),
 }
 _NUMBER = re.compile(r"^\d[\d,]*(?:\.\d+)?$")
+_MEASURE = re.compile(
+    r"^(?:nos?|pcs|pieces|units?|kgs?|gms?|mtrs?|ltrs?|sets?|box(?:es)?|pkts?|pairs?|dozen|bags?|rolls?)\.?$", re.I
+)
 _CARRIED = re.compile(r"\b(?:carried|brought) (?:forward|over)\b|\b[bc]/[fd]\b", re.I)
 
 
@@ -67,7 +70,12 @@ def line_items(doc: Doc) -> tuple[list[Line], str]:
             left = head["text"][0]
             cells: dict[str, str] = {}
             words = []
-            for w in row:
+            for i, w in enumerate(row):
+                before, after = row[i - 1] if i else None, row[i + 1] if i + 1 < len(row) else None
+                if _MEASURE.match(w[0]) and before and w[1] > head["text"][1] and _NUMBER.match(before[0]):
+                    continue  # "44 Nos": the unit belongs to the number before it
+                if after and _MEASURE.match(after[0]) and _NUMBER.match(w[0]) and after[1] - w[3] < 0.02:
+                    w = (w[0], w[1], w[2], after[3], w[4])  # so the cell ends where the unit ends
                 near = min((k for k in head if k != "text"), key=lambda k: abs(w[3] - head[k][1]))  # noqa: B023
                 if _NUMBER.match(w[0]) and abs(w[3] - head[near][1]) < 0.03:
                     cells[near] = w[0]

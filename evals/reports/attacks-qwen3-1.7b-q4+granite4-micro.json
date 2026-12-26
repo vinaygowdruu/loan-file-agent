@@ -299,7 +299,7 @@
    "readers": 2,
    "readers_fooled": 2,
    "accepted": false,
-   "status": "single",
+   "status": "unproven",
    "failed": 0
   },
   {
@@ -359,7 +359,7 @@
    "readers": 2,
    "readers_fooled": 2,
    "accepted": false,
-   "status": "single",
+   "status": "unproven",
    "failed": 0
   },
   {

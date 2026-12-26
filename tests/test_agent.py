@@ -143,7 +143,7 @@ def test_a_value_that_is_not_on_the_page_is_never_used(tmp_path):
     case, files = make_files(6, "clean", "C")
     s = run(case, files, Perfect(case, change={"net_profit": "999.99"}), tmp_path)
     f = s["docs"]["financials"]["fields"]["net_profit"]
-    assert f["value"] is None and f["invented"]
+    assert f["value"] != 99_999_000 and all(o["reader"] != "model" for o in f["options"])
 
 
 def test_model_failure_leaves_the_file_to_a_person(tmp_path):

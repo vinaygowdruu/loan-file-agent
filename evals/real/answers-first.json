@@ -6,6 +6,12 @@
 59,
 17.91
 ],
+"3c56794c5359bbfdac0769c7": [
+"{\n  \"business_name\": \"Yudiz Solutions Limited\",\n  \"sales\": \"2,332.41\",\n  \"net_profit\": \"36.03\",\n  \"depreciation\": \"59.45\",\n  \"interest\": \"7.50\"\n}",
+1034,
+64,
+27.14
+],
 "4fffa18c2766e306e317894e": [
 "{\n  \"business_name\": null,\n  \"sales\": \"13,547.64\",\n  \"net_profit\": \"978.37\",\n  \"depreciation\": \"99.65\",\n  \"interest\": \"321.81\"\n}",
 711,
@@ -36,6 +42,18 @@
 71,
 25.44
 ],
+"85a9475f1a258a05204061bf": [
+"{\n  \"business_name\": \"STANDALONE PROFIT AND LOSS STATEMENT\",\n  \"sales\": \"13,547.64\",\n  \"net_profit\": \"943.69\",\n  \"depreciation\": \"99.65\",\n  \"interest\": \"321.81\"\n}",
+742,
+73,
+24.73
+],
+"85df99a5b1b3c35e22cf5cd4": [
+"{\n  \"business_name\": \"Omnitech Engineering Limited\",\n  \"sales\": \"5,116.82\",\n  \"net_profit\": \"771.97\",\n  \"depreciation\": \"460.33\",\n  \"interest\": \"390.58\"\n}",
+1095,
+68,
+26.0
+],
 "8a30296603d598225eed2918": [
 "{\n  \"business_name\": \"POWERGRID Khavda II-C Transmission Limited\",\n  \"sales\": \"30,866.75\",\n  \"net_profit\": \"5,256.83\",\n  \"depreciation\": \"9\",\n  \"interest\": \"20,426.45\"\n}",
 867,
@@ -54,11 +72,23 @@
 67,
 25.06
 ],
+"c8042e6f09a0f06af6ed8bcb": [
+"{\n  \"business_name\": \"POWERGRID Khavda II-C Transmission Limited\",\n  \"sales\": \"30,866.75\",\n  \"net_profit\": \"5,256.83\",\n  \"depreciation\": \"959.02\",\n  \"interest\": \"20,426.45\"\n}",
+863,
+78,
+23.22
+],
 "dd1d9464bf2a87950d2d9aed": [
 "{\n  \"business_name\": \"PILLSTRONG INFRA PRIVATE LIMITED\",\n  \"sales\": \"5.57\",\n  \"net_profit\": \"-1.96\",\n  \"depreciation\": \"7.60\",\n  \"interest\": \"2.39\"\n}",
 697,
 61,
 18.68
+],
+"f1e5fbad527a00f99385323b": [
+"{\n  \"business_name\": \"Dependencia Logistics Private Limited\",\n  \"sales\": \"16\",\n  \"net_profit\": \"2.45\",\n  \"depreciation\": \"0.51\",\n  \"interest\": \"0.41\"\n}",
+686,
+57,
+14.88
 ]
 },
 "model": "qwen3:1.7b"
