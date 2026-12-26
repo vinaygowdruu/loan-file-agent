@@ -1,0 +1,122 @@
+[
+ {
+  "file": "aspire",
+  "url": "https://nsearchives.nseindia.com/annual_reports/SME_AR_32137_ASPIRE_2025_2026_A_1053831_06102026105122.pdf",
+  "page": 37,
+  "truth": {
+   "business_name": null,
+   "sales": 1762326000.0,
+   "net_profit": 25613000.0,
+   "depreciation": 4614000.0,
+   "interest": 10127000.0
+  }
+ },
+ {
+  "file": "cselectric",
+  "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:5ecb4315-88f0-4b7a-bcd7-76563bbb310b/C-S-Electric-Financials-Oct-24-March-26.pdf",
+  "page": 15,
+  "truth": {
+   "business_name": "C&S Electric Limited",
+   "sales": 28773700000.0,
+   "net_profit": 3209110000.0,
+   "depreciation": 648630000.0,
+   "interest": 69230000.0
+  }
+ },
+ {
+  "file": "dhararail",
+  "url": "https://archives.nseindia.com/annual_reports/SME_AR_31295_DHARARAIL_2025_2026_A_1465663_03092026192018.pdf",
+  "page": 118,
+  "truth": {
+   "business_name": "Dhara Rail Projects Limited",
+   "sales": 567372000.0,
+   "net_profit": 154413000.0,
+   "depreciation": 418000.0,
+   "interest": 9233000.0
+  }
+ },
+ {
+  "file": "griptronics",
+  "url": "https://www.adaniports.com/-/media/project/ports/investors/fy25-26/griptronics-enterprises-private-limited.pdf",
+  "page": 19,
+  "truth": {
+   "business_name": "Griptronics Enterprises Private Limited",
+   "sales": null,
+   "net_profit": -61000.0,
+   "depreciation": null,
+   "interest": null
+  }
+ },
+ {
+  "file": "midwest",
+  "url": "https://nsearchives.nseindia.com/annual_reports/AR_31655_MIDWESTLTD_2025_2026_A_10733787_07092026003501.pdf",
+  "page": 87,
+  "truth": {
+   "business_name": "Midwest Limited",
+   "sales": 4217710000.0,
+   "net_profit": 976280000.0,
+   "depreciation": 190300000.0,
+   "interest": 84170000.0
+  }
+ },
+ {
+  "file": "mos",
+  "url": "https://archives.nseindia.com/annual_reports/SME_AR_31879_MOS_2025_2026_A_26734011_08092026170224.pdf",
+  "page": 107,
+  "truth": {
+   "business_name": "MOS Utility Limited",
+   "sales": 2410735000.0,
+   "net_profit": 148669000.0,
+   "depreciation": 38758000.0,
+   "interest": 43082000.0
+  }
+ },
+ {
+  "file": "mymudra",
+  "url": "https://archives.nseindia.com/annual_reports/SME_AR_30649_MYMUDRA_2025_2026_A_6051397_26082026145711.pdf",
+  "page": 74,
+  "truth": {
+   "business_name": null,
+   "sales": 1173418000.0,
+   "net_profit": 120033000.0,
+   "depreciation": 15389000.0,
+   "interest": 14286000.0
+  }
+ },
+ {
+  "file": "pilife",
+  "url": "https://www.piindustries.com/wp-content/uploads/2026/07/PI-Life-Science-Research-Limited.pdf",
+  "page": 13,
+  "truth": {
+   "business_name": "PI Life Science Research Limited",
+   "sales": 80720000.0,
+   "net_profit": 180230000.0,
+   "depreciation": 200000.0,
+   "interest": null
+  }
+ },
+ {
+  "file": "subros",
+  "url": "https://nsearchives.nseindia.com/corporate/SUBROS_25082026170138_AnnualreportNotice20252026signed.pdf",
+  "page": 92,
+  "truth": {
+   "business_name": "Subros Limited",
+   "sales": 37555166000.0,
+   "net_profit": 1657775000.0,
+   "depreciation": 1249286000.0,
+   "interest": 96306000.0
+  }
+ },
+ {
+  "file": "tatapower",
+  "url": "https://www.tatapower.com/subsidiary-financials/2026---2027/TP%20Jejuri%20Hinjewadi%20Power%20Transmission%20Limited.pdf",
+  "page": 12,
+  "truth": {
+   "business_name": "TP Jejuri Hinjewadi Power Transmission Limited",
+   "sales": 25025000.0,
+   "net_profit": -550000.0,
+   "depreciation": null,
+   "interest": null
+  }
+ }
+]

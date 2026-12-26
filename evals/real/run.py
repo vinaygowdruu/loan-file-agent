@@ -3,7 +3,8 @@
 The PDFs belong to the companies and are not in this repository. truth.json has the link and the page.
 Download each file into one folder under the name in truth.json, then:
 
-python -m evals.real.run --folder real-pdfs [--record]
+python -m evals.real.run --folder real-pdfs [--record]              the first ten pages, now practice
+python -m evals.real.run --folder real-pdfs-2 --set=-2 [--record]   the second ten pages
 
 The answers were copied from the printed pages by eye, before the system read them. A value that the page
 does not show, or shows as "-", is null: the right behaviour is to give nothing.
@@ -37,15 +38,16 @@ def one_page(path: Path, page: int) -> bytes:
 def main() -> None:
     p = argparse.ArgumentParser()
     p.add_argument("--folder", type=Path, required=True)
+    p.add_argument("--set", default="", choices=["", "-2"])
     p.add_argument("--record", action="store_true")
     p.add_argument("--url", default="http://127.0.0.1:11434/v1/")
     a = p.parse_args()
     first, second = (
-        Recorded(HERE / f"answers-{n}.json", HttpModel(a.url, name, "none", 900) if a.record else None)
+        Recorded(HERE / f"answers{a.set}-{n}.json", HttpModel(a.url, name, "none", 900) if a.record else None)
         for n, name in (("first", "qwen3:1.7b"), ("second", "granite4:micro"))
     )
     rows: list[dict[str, Any]] = []
-    for item in json.loads((HERE / "truth.json").read_text("utf-8")):
+    for item in json.loads((HERE / f"truth{a.set}.json").read_text("utf-8")):
         doc = read_pdf(item["file"], one_page(a.folder / f"{item['file']}.pdf", item["page"]))
         by_pattern = read_with_patterns("financials", doc.text)
         kind = classify(doc)
@@ -62,7 +64,7 @@ def main() -> None:
     shown = [r for r in rows if r["status"] in ("unproven", "single")]
     print(f"{len(shown)} suggested to a person, {sum(not r['right'] for r in shown)} of those wrong")
     print(f"type recognised on {len({r['file'] for r in rows if r['recognised']})} of {len({r['file'] for r in rows})} pages")  # fmt: skip
-    (REPORTS / "real.json").write_text(json.dumps(rows, indent=1), "utf-8")
+    (REPORTS / f"real{a.set}.json").write_text(json.dumps(rows, indent=1), "utf-8")
 
 
 if __name__ == "__main__":
