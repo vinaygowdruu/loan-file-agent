@@ -33,10 +33,12 @@ def is_right(name: str, value: Any, inv: Invoice) -> bool:
     return same(kind, value, parse(kind, true))
 
 
-def measure(first: Model, second: Model) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+def measure(
+    first: Model, second: Model, cases: list[tuple[Invoice, bytes]]
+) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
     """One row for each value, and one for each document."""
     values, papers = [], []
-    for inv, data in practice():
+    for inv, data in cases:
         doc = read_pdf(inv.id, data)
         items, rest = line_items(doc)
         by_pattern = read_with_patterns("invoice", doc.text)
@@ -87,7 +89,7 @@ def main() -> int:
         Recorded(path, HttpModel(a.url, name, "none", 600) if a.record else None)
         for path, name in ((FIRST, a.first), (SECOND, a.second))
     ]
-    values, papers = measure(*models)
+    values, papers = measure(*models, practice())
     accepted = [v for v in values if v["status"] == "agreed"]
     wrong = [v for v in accepted if not v["right"]]
     print(f"\n{len(values)} values, {len(accepted)} accepted, {len(wrong)} of those wrong")
