@@ -107,6 +107,7 @@ def test_every_document_is_recognised(n):
         ("INV/2026-27/0414", False),
         ("29ABCDE1234F1Z5", False),
         ("29MARKP1234F1Z5", False),
+        ("29ABCDE1234F1Z5,", False),
         ("KT-MAR-0012", False),
         ("12/11/2026-27", False),
     ],

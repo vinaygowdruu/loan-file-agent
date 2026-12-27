@@ -135,7 +135,7 @@ def broken_name(doc: Doc, printed: str) -> str | None:
 
 
 _NOT_IN_ID = re.compile(
-    r",|\d\W*(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sept?(?:ember)?"
+    r",\s*\w|\d\W*(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sept?(?:ember)?"
     r"|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\W*20\d\d(?!\d)|(?<!\d)\d{1,2}([/.-])\d{1,2}\1\d{4}(?![\d-])",
     re.I,
 )
