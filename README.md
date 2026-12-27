@@ -104,3 +104,7 @@ python -m evals.locked4.run    # the fourth test. Scans need the PC that recorde
 | `evals/` | Measurement and attacks |
 
 More: [three-minute demo](docs/demo-script.md)
+
+## License
+
+[MIT](LICENSE). The company reports used for testing belong to the companies and are not in this repository. Only their public links are.
