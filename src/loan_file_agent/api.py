@@ -35,7 +35,7 @@ class Decision(BaseModel):
 
 def create_app(folder: Path, model: Model | None, keys: dict[str, str], second: Model | None = None) -> FastAPI:
     """keys: officer key -> officer name."""
-    app = FastAPI(title="Loan file agent", version="2.0.0a2")
+    app = FastAPI(title="Loan file agent", version="2.0.0")
     store = Store(folder)
     saver = SqliteSaver(sqlite3.connect(folder / "workflow.db", check_same_thread=False))
     graph = build(store, model, saver, second)

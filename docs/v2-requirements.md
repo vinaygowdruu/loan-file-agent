@@ -1,5 +1,7 @@
 # Loan file agent, version 2: requirements
 
+> **Finished.** Version 2.0.0 was released on 27 December 2026. Three of the four targets were met in the last test. The target for a person's work was missed: 9.0 values per loan file instead of 8. See [the results](v2-results-4.md).
+
 Stage 1 of 7. Version 1.0, 26 December 2026.
 
 ## 1. Problem

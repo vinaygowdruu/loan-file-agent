@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.0 - 27 December 2026
+
+The code of the tag v2-frozen-4, with only the version number changed. Fourth test on new documents: 0 of 184 and 0 of 6 accepted values were wrong, 9.0 values per loan file for a person (target 8), and four known faults. Details: docs/v2-results-4.md
+
 ## After the third test - 27 December 2026
 
 General fixes, each with a test:
