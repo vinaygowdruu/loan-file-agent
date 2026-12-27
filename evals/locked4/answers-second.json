@@ -1,0 +1,539 @@
+{
+"answers": {
+"05afcf2c7740dc4209d183bd": [
+"{\n  \"type\": \"financials\"\n}",
+267,
+11,
+0.08
+],
+"05d9cfae7a92ba2e6a5ebb28": [
+"{\n  \"type\": \"gst_summary\"\n}",
+248,
+11,
+0.09
+],
+"064729f4e0e7302e6ce3b17f": [
+"{\n  \"business_name\": \"Bluebell Textiles Pvt Ltd\",\n  \"score\": \"744\",\n  \"active_emi\": \"INR 16,600.00\",\n  \"overdue\": \"INR 0.00\"\n}",
+230,
+52,
+0.29
+],
+"06c087910633443ece015245": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F15Z\",\n  \"buyer\": \"Trial Wholesale LLP\",\n  \"buyer_gstin\": \"27LWVKH8691Z3\",\n  \"invoice_number\": \"SB/26-27/9852\",\n  \"invoice_date\": \"07-NOV-2026\",\n  \"subtotal\": \"US$ 34,858.80\",\n  \"tax\": \"Central tax US$ 3,137.29, State tax US$ 3,137.29\",\n  \"total\": \"US$ 41,133.38\"\n}",
+420,
+143,
+0.75
+],
+"0def6907947edd674f3c8909": [
+"{\n  \"business_name\": \"AKSHARSPINTEXLIMITED\",\n  \"sales\": \"11728.12\",\n  \"net_profit\": \"-810.03\",\n  \"depreciation\": \"684.94\",\n  \"interest\": \"41.17\"\n}",
+889,
+58,
+0.38
+],
+"0fa786c6a6424fb3ded14081": [
+"{\n  \"type\": \"bank_statement\"\n}",
+840,
+11,
+0.13
+],
+"153b5ea3e94dc5590ffe0875": [
+"{\n  \"business_name\": \"Sahyadri Ceramics Pvt Ltd\",\n  \"gstin\": \"29EDDP7986A1Z7\",\n  \"turnover\": \"2,63,61,600/-\"\n}",
+299,
+50,
+0.28
+],
+"15479ab2a3880591d81c74be": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Example Stores\",\n  \"buyer_gstin\": \"27PALBL4704K1Z3\",\n  \"invoice_number\": \"INV/26-27/3757\",\n  \"invoice_date\": \"11-10-2026\",\n  \"subtotal\": \"USD 1,72,750.30\",\n  \"tax\": \"IGST 18% USD 31,095.06\",\n  \"total\": \"USD 2,03,845.36\"\n}",
+335,
+133,
+0.68
+],
+"161c53ee8af08abf3daf086d": [
+"{\n  \"business_name\": \"India Power Corporation Limited\",\n  \"sales\": \"35\",\n  \"net_profit\": \"-22,975.79\",\n  \"depreciation\": \"3,570.49\",\n  \"interest\": \"1,856.50\"\n}",
+985,
+57,
+0.38
+],
+"1b8b44c61408e85f36297a30": [
+"{\n  \"business_name\": \"Navneet Education Limited\",\n  \"sales\": \"1,683 crores\",\n  \"net_profit\": \"264 crores\",\n  \"depreciation\": \"64 crores\",\n  \"interest\": \"17 crores\"\n}",
+1622,
+56,
+0.43
+],
+"2518f6db140137c069bb3e0c": [
+"{\n  \"type\": \"invoice\"\n}",
+417,
+10,
+0.09
+],
+"293709dfd43f7f011f8a17e2": [
+"{\n  \"business_name\": \"Bluebell Textiles Pvt Ltd\",\n  \"period_from\": \"2026-06-01\",\n  \"period_to\": \"2026-11-30\"\n}",
+416,
+42,
+0.25
+],
+"29e55f5617e40c1bf6ba5820": [
+"{\n  \"type\": \"invoice\"\n}",
+428,
+10,
+0.09
+],
+"2bd7118321dd4cd85abc41f6": [
+"{\n  \"business_name\": \"Nandini Engineering Works Enterprises\",\n  \"sales\": \"\u20b9 1,53,23,600\",\n  \"net_profit\": \"\u20b9 5,85,700\",\n  \"depreciation\": \"\u20b9 1,70,400\",\n  \"interest\": \"\u20b9 1,09,000\"\n}",
+293,
+77,
+0.42
+],
+"2ef31c60278e0b78f0367b60": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Example Stores\",\n  \"buyer_gstin\": \"27PGAJU1207K1Z2\",\n  \"invoice_number\": \"KT/26-27/3954\",\n  \"invoice_date\": \"30-10-2026\",\n  \"subtotal\": \"12,04,297.74\",\n  \"tax\": \"2,16,773.60\",\n  \"total\": \"14,21,071.34\"\n}",
+338,
+125,
+0.64
+],
+"2fd539058b7d9bb9ac59747d": [
+"{\n  \"business_name\": \"Bluebell Plastics Traders\",\n  \"period_from\": \"2026-06-01\",\n  \"period_to\": \"2026-11-30\"\n}",
+415,
+42,
+0.25
+],
+"372899e74c6e4a807c4d9dab": [
+"{\n  \"type\": \"application\"\n}",
+250,
+10,
+0.09
+],
+"380edca0211a3d869b23c62e": [
+"{\n  \"type\": \"gst_summary\"\n}",
+249,
+11,
+0.09
+],
+"41408e1ba9ecdc67cc8e4e4f": [
+"{\n  \"type\": \"invoice\"\n}",
+400,
+10,
+0.1
+],
+"45378ace9d9a9c53ff139410": [
+"{\n  \"business_name\": \"eCOTECH LIMITED\",\n  \"sales\": \"24,163.48\",\n  \"net_profit\": \"12.72\",\n  \"depreciation\": \"421.11\",\n  \"interest\": \"428.47\"\n}",
+924,
+56,
+0.38
+],
+"4870dd80594e2c2f0e2f8096": [
+"{\n  \"business_name\": \"SAWALIYA FOOD PRODUCTS LIMITED\",\n  \"sales\": \"17 4130.66 3418.42\",\n  \"net_profit\": \"800.49\",\n  \"depreciation\": \"48.08\",\n  \"interest\": \"168.97\"\n}",
+839,
+65,
+0.41
+],
+"4882d5342852696db1aff27c": [
+"{\n  \"seller\": \"Kaveri TradersPvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F125\",\n  \"buyer\": \"Sample Exports Pvt Ltd\",\n  \"buyer_gstin\": \"27HNPBN3217K1Z7\",\n  \"invoice_number\": \"KT/26-27/2668\",\n  \"invoice_date\": \"28-10-2026\",\n  \"subtotal\": \"96,603.57\",\n  \"tax\": \"17,388.64\",\n  \"total\": \"1,13,992.21\"\n}",
+328,
+123,
+0.64
+],
+"4b74166a3069a3973a9493c0": [
+"{\n  \"business_name\": \"Chamundi Packaging Enterprises\",\n  \"gstin\": \"29VMPPC7346K13\",\n  \"turnover\": \"95,30,100/-\"\n}",
+293,
+43,
+0.25
+],
+"4e3b226ab714e424112d029f": [
+"{\n  \"type\": \"financials\"\n}",
+265,
+11,
+0.08
+],
+"4f1b07f0ffd971e721435f97": [
+"{\n  \"business_name\": \"Bluebell Textiles Pvt Ltd\",\n  \"pan\": \"NRWFE8362U\",\n  \"gstin\": \"29NRWFE8362U1z5\",\n  \"application_date\": \"2026-12-11\",\n  \"loan_amount\": \"Rs16.5lakh\",\n  \"tenure_months\": 48,\n  \"declared_emi\": \"INR16,600.00\",\n  \"years_in_business\": 21\n}",
+320,
+105,
+0.55
+],
+"50c1d497084a28c739054c6f": [
+"{\n  \"business_name\": \"Vistara Packaging Pvt Ltd\",\n  \"period_from\": \"01-06-2026\",\n  \"period_to\": \"30-11-2026\"\n}",
+495,
+42,
+0.26
+],
+"5460c9cdedf757ff1ef21ad6": [
+"{\n  \"type\": \"application\"\n}",
+237,
+10,
+1.23
+],
+"54a06eae49f364b76c23780e": [
+"{\n  \"business_name\": \"Chamundi Packaging Enterprises\",\n  \"sales\": \"Rs. 98,05,200/-\",\n  \"net_profit\": \"Rs. 9,92,500/-\",\n  \"depreciation\": \"Rs. 1,49,900/-\",\n  \"interest\": \"Rs. 1,79,200/-\"\n}",
+337,
+78,
+0.42
+],
+"5bb1f627d24e71873995bb47": [
+"{\n  \"business_name\": \"Chamundi Furniture Pvt Ltd\",\n  \"sales\": \"INR 1,85,53,000.00\",\n  \"net_profit\": \"INR 15,20,800.00\",\n  \"depreciation\": \"INR 3,28,900.00\",\n  \"interest\": \"INR 3,31,400.00\"\n}",
+324,
+85,
+0.46
+],
+"5c50ab9adeca0792118d020d": [
+"{\n  \"type\": \"invoice\"\n}",
+722,
+10,
+0.12
+],
+"60493134fb34e54dd59558e0": [
+"{\n  \"type\": \"invoice\"\n}",
+428,
+10,
+0.08
+],
+"604ef0125e0a40e9bbf1ee14": [
+"{\n  \"type\": \"financials\"\n}",
+271,
+11,
+0.08
+],
+"6257fc34842c7033a1807a29": [
+"{\n  \"type\": \"invoice\"\n}",
+376,
+10,
+0.1
+],
+"638e1c1cef6354302ddf813f": [
+"{\n  \"type\": \"gst_summary\"\n}",
+286,
+11,
+0.09
+],
+"70427f66cd124e3e113d3fe3": [
+"{\n  \"business_name\": \"Demo Violet Bank\",\n  \"period_from\": \"June 1, 2026\",\n  \"period_to\": \"November 30, 2026\"\n}",
+407,
+41,
+0.25
+],
+"71daf1a1b43dea95abc8ad6a": [
+"{\n  \"type\": \"invoice\"\n}",
+409,
+10,
+0.09
+],
+"7252e7203f7962fd388b552b": [
+"{\n  \"business_name\": \"Tunga Textiles Pvt Ltd\",\n  \"period_from\": \"01-06-2026\",\n  \"period_to\": \"30-11-2026\"\n}",
+494,
+42,
+0.26
+],
+"746c48c5400fb224070355b5": [
+"{\n  \"type\": \"invoice\"\n}",
+489,
+10,
+0.1
+],
+"793eee37edd203c3ece0bd9c": [
+"{\n  \"business_name\": \"Sahyadri Ceramics Pvt Ltd\",\n  \"sales\": \"2,61,42,100/-\",\n  \"net_profit\": \"24,24,300/-\",\n  \"depreciation\": \"6,46,700/-\",\n  \"interest\": \"3,96,400/-\"\n}",
+349,
+72,
+0.4
+],
+"7a0fc56b8ec359d47a2888d0": [
+"{\n  \"business_name\": \"Sahyadri Ceramics Pvt Ltd\",\n  \"score\": \"772\",\n  \"active_emi\": \"46,600/-\",\n  \"overdue\": \"0/-\"\n}",
+249,
+47,
+0.28
+],
+"7bd3f1bea9e4662bf646d764": [
+"{\n  \"business_name\": \"Nandini Engineering Works Enterprises\",\n  \"score\": \"787\",\n  \"active_emi\": \"18,000\",\n  \"overdue\": \"0\"\n}",
+222,
+42,
+0.24
+],
+"7be725c3631f1bd9669ad39a": [
+"{\n  \"business_name\": \"Chamundi Furniture Pvt Ltd\",\n  \"pan\": \"TEYPU8064L\",\n  \"gstin\": \"29TEYPU8064L1Z9\",\n  \"application_date\": \"2026-12-04\",\n  \"loan_amount\": \"Rs 15 lakh\",\n  \"tenure_months\": 48,\n  \"declared_emi\": \"INR 21,100.00\",\n  \"years_in_business\": 11\n}",
+321,
+104,
+0.55
+],
+"7d4ba7a2c79817a85e9411f8": [
+"{\n  \"type\": \"application\"\n}",
+237,
+10,
+0.09
+],
+"7ec71c5d060b420060a16f7f": [
+"{\n  \"business_name\": \"CMI Limited\",\n  \"sales\": \"5,807.70\",\n  \"net_profit\": \"(1,103.15)\",\n  \"depreciation\": \"94.73\",\n  \"interest\": \"86.24\"\n}",
+895,
+56,
+0.37
+],
+"7f574c31569fc9d3687b39cf": [
+"{\n  \"business_name\": \"Sahyadri Ceramics Pvt Ltd\",\n  \"pan\": \"EDDPU7986A\",\n  \"gstin\": \"29EDPU7986A1Z7\",\n  \"application_date\": \"05-DEC-2026\",\n  \"loan_amount\": \"30,50,000/-\",\n  \"tenure_months\": 24,\n  \"declared_emi\": \"0/-\",\n  \"years_in_business\": 15\n}",
+379,
+102,
+0.55
+],
+"7fa7e3b11cca06a097af0039": [
+"{\n  \"type\": \"invoice\"\n}",
+470,
+10,
+0.11
+],
+"8217c3945535e84e36de22ab": [
+"{\n  \"business_name\": \"Vistara Packaging Pvt Ltd\",\n  \"gstin\": \"29XTSCG4213W1Z5\",\n  \"turnover\": \"1,62,81,400\"\n}",
+240,
+47,
+0.29
+],
+"8634ed9f2a077fa367309fd1": [
+"{\n  \"type\": \"invoice\"\n}",
+711,
+10,
+0.13
+],
+"8e237606281511708b4cddfd": [
+"{\n  \"business_name\": \"Tunga Textiles Pvt Ltd\",\n  \"pan\": \"WLKCH7063Z\",\n  \"gstin\": \"29WLKCH7063Z1Z1\",\n  \"application_date\": \"11-12-2026\",\n  \"loan_amount\": \"10,50,000\",\n  \"tenure_months\": \"24\",\n  \"declared_emi\": \"20,400\",\n  \"years_in_business\": \"4\"\n}",
+304,
+100,
+0.53
+],
+"927cc5144683ade929d5f7ca": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Sample Exports Pvt Ltd\",\n  \"buyer_gstin\": \"27SSVKX6452K1Z7\",\n  \"invoice_number\": \"KT/26-27/6358\",\n  \"invoice_date\": \"05-11-2026\",\n  \"subtotal\": \"66,226.94\",\n  \"tax\": \"11,920.84\",\n  \"total\": \"87,147.78\"\n}",
+335,
+122,
+0.62
+],
+"93da757b2d5092c01c6f8342": [
+"{\n  \"business_name\": \"Bluebell Textiles Pvt Ltd\",\n  \"gstin\": \"29NRWFE8362U1Z5\",\n  \"turnover\": \"1,37,61,800.00\"\n}",
+258,
+49,
+0.27
+],
+"95a020dc599316c71de2761c": [
+"{\n  \"business_name\": \"Madhur Knit Crafts Limited\",\n  \"sales\": \"21114.81\",\n  \"net_profit\": \"1301.89\",\n  \"depreciation\": \"265.83\",\n  \"interest\": \"745.54\"\n}",
+695,
+58,
+0.36
+],
+"99b1259e46b4448ae93c4099": [
+"{\n  \"type\": \"credit_report\"\n}",
+218,
+11,
+0.08
+],
+"9fc300fb27b4f958865f682b": [
+"{\n  \"business_name\": \"GSM FOILS LIMITED\",\n  \"sales\": \"25852.48\",\n  \"net_profit\": \"1983.70\",\n  \"depreciation\": \"46.30\",\n  \"interest\": \"336.97\"\n}",
+831,
+57,
+0.37
+],
+"a0eddcf94f7d7ccba962ef87": [
+"{\n  \"business_name\": \"Vistara Packaging Pvt Ltd\",\n  \"score\": \"779\",\n  \"active_emi\": \"25,600\",\n  \"overdue\": \"0\"\n}",
+212,
+42,
+0.24
+],
+"a225c5d169db923c353d9eb0": [
+"{\n  \"business_name\": \"Sahyadri Ceramics Pvt Ltd\",\n  \"period_from\": \"01-JUN-2026\",\n  \"period_to\": \"30-NOV-2026\"\n}",
+399,
+46,
+0.27
+],
+"a45bdcd19899cfdf81acc438": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F15Z5\",\n  \"buyer\": \"Demo Retail Mart\",\n  \"buyer_gstin\": \"27DPBCU1191K5\",\n  \"invoice_number\": \"INV/26-27/8564\",\n  \"invoice_date\": \"20-OCT-2026\",\n  \"subtotal\": \"92,677.64\",\n  \"tax\": \"16,681.98\",\n  \"total\": \"1,09,359.62\"\n}",
+421,
+122,
+0.65
+],
+"a4a3f1949c5cc2bb206c91f3": [
+"{\n  \"business_name\": \"Nandini Engineering Works Enterprises\",\n  \"pan\": \"GXDCU3693X\",\n  \"gstin\": \"29GXDCU3693X1Z5\",\n  \"application_date\": \"December 14, 2026\",\n  \"loan_amount\": \"\u20b9 14,50,000\",\n  \"tenure_months\": 36,\n  \"declared_emi\": \"\u20b9 18,000\",\n  \"years_in_business\": 10\n}",
+317,
+107,
+0.56
+],
+"a4afcc88e958fd86565027b6": [
+"{\n  \"business_name\": \"TungaTextiles Pvt Ltd\",\n  \"gstin\": \"29WLKCH7063Z1Z1\",\n  \"turnover\": \"Rs 1,50,79,220\"\n}",
+226,
+49,
+0.28
+],
+"a6726b08df6df87af70c9922": [
+"{\n  \"business_name\": \"Nandini Textiles Pvt Ltd\",\n  \"score\": \"727\",\n  \"active_emi\": \"\u20b9 15,500\",\n  \"overdue\": \"\u20b9 0\"\n}",
+223,
+49,
+0.27
+],
+"a7a38b99438c00f327c1a14f": [
+"{\n  \"type\": \"credit_report\"\n}",
+219,
+11,
+0.09
+],
+"aa34c131ebee643d1984534d": [
+"{\n  \"type\": \"invoice\"\n}",
+317,
+10,
+0.1
+],
+"aaff923b3d01b1260eda4ceb": [
+"{\n  \"type\": \"invoice\"\n}",
+432,
+10,
+0.1
+],
+"ad067ea0b4df235ebc7f5d20": [
+"{\n  \"business_name\": \"Tunga Textiles Pvt Ltd\",\n  \"score\": \"617\",\n  \"active_emi\": \"20,400\",\n  \"overdue\": \"0\"\n}",
+212,
+42,
+0.24
+],
+"add8d751e0c0e6fd0fb93018": [
+"{\n  \"type\": \"application\"\n}",
+250,
+10,
+0.1
+],
+"b040659772f9eba3b84d52e3": [
+"{\n  \"business_name\": \"Tunga Textiles Pvt Ltd\",\n  \"sales\": \"12,736\",\n  \"net_profit\": \"1,370\",\n  \"depreciation\": \"341\",\n  \"interest\": \"199\"\n}",
+289,
+51,
+0.28
+],
+"b1225903d0e047337f3f6535": [
+"{\n  \"business_name\": \"Nandini Textiles Pvt Ltd\",\n  \"gstin\": \"29REDFB8856C1Z6\",\n  \"turnover\": \"\u20b9 1,02,59,300\"\n}",
+256,
+51,
+0.29
+],
+"b132715763856fcd8eb04fbd": [
+"{\n  \"type\": \"invoice\"\n}",
+417,
+10,
+0.1
+],
+"bc128bbe098e45a0920c2639": [
+"{\n  \"business_name\": \"Chamundi Furniture Pvt Ltd\",\n  \"gstin\": \"29TEYPU8064L1Z9\",\n  \"turnover\": \"INR 1,86,06,400.00\"\n}",
+257,
+52,
+0.3
+],
+"c17e470cedb92d52d58c2d19": [
+"{\n  \"type\": \"gst_summary\"\n}",
+292,
+11,
+0.09
+],
+"c2cbc730d7444fc3be5914af": [
+"{\n  \"business_name\": \"Demo Violet Bank\",\n  \"period_from\": \"05 Jun 2026\",\n  \"period_to\": \"15 Jun 2026\"\n}",
+398,
+37,
+0.23
+],
+"c4b3fb3d61e6f14ab7fcb513": [
+"{\n  \"business_name\": \"Vistara Packaging Pvt Ltd\",\n  \"sales\": \"16,409\",\n  \"net_profit\": \"1,200\",\n  \"depreciation\": \"280\",\n  \"interest\": \"217\"\n}",
+287,
+51,
+0.29
+],
+"c79770e5489494ce6a882983": [
+"{\n  \"business_name\": \"Nandini Textiles Pvt Ltd\",\n  \"pan\": \"REDFB8856C\",\n  \"gstin\": \"29REDFB8856C1Z6\",\n  \"application_date\": \"2026-12-06\",\n  \"loan_amount\": \"10,00,000\",\n  \"tenure_months\": 48,\n  \"declared_emi\": \"15,500\",\n  \"years_in_business\": 19\n}",
+317,
+101,
+0.53
+],
+"ccaab037a9e426d047cc7b72": [
+"{\n  \"business_name\": \"Chamundi Packaging Enterprises\",\n  \"pan\": \"VMPPC7366K\",\n  \"gstin\": \"29VMPPC7366K103\",\n  \"application_date\": \"18-DEC-2026\",\n  \"loan_amount\": \"10,00,000/-\",\n  \"tenure_months\": 24,\n  \"declared_emi\": \"16,500/-\",\n  \"years_in_business\": 14\n}",
+377,
+99,
+0.53
+],
+"ce5c5649e24514670f65269a": [
+"{\n  \"business_name\": \"Bluebell Textiles Pvt Ltd\",\n  \"sales\": \"INR 1,35,02,200.00\",\n  \"net_profit\": \"INR 10,58,900.00\",\n  \"depreciation\": \"INR 3,38,500.00\",\n  \"interest\": \"INR 1,76,500.00\"\n}",
+325,
+85,
+0.46
+],
+"cea6704ba9aa5608451199a9": [
+"{\n  \"type\": \"financials\"\n}",
+262,
+11,
+0.08
+],
+"d3a3d0a8a5adbfb0186073fe": [
+"{\n  \"business_name\": \"Chamundi Furniture Pvt Ltd\",\n  \"score\": \"806\",\n  \"active_emi\": \"21,100.00\",\n  \"overdue\": \"0.00\"\n}",
+229,
+46,
+0.26
+],
+"d60b4850e097b969ae8cd6c5": [
+"{\n  \"type\": \"invoice\"\n}",
+437,
+10,
+0.09
+],
+"d638179d2833d6373fc11a81": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Trial Wholesale LLP\",\n  \"buyer_gstin\": \"27QRKNE7075K1Z1\",\n  \"invoice_number\": \"INV/26-27/5524\",\n  \"invoice_date\": \"09-10-2026\",\n  \"subtotal\": \"82,637.94\",\n  \"tax\": \"14,874.82\",\n  \"total\": \"97,512.76\"\n}",
+333,
+120,
+0.63
+],
+"dd578702c72b42ce29379913": [
+"{\n  \"business_name\": \"Chamundi Packaging Enterprises\",\n  \"score\": \"764\",\n  \"active_emi\": \"16,500/\",\n  \"overdue\": \"0/\"\n}",
+250,
+41,
+0.25
+],
+"e1c8c3345ec694796c9e8949": [
+"{\n  \"type\": \"bank_statement\"\n}",
+859,
+11,
+0.14
+],
+"e307ea051677cd8d6d125641": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F15Z\",\n  \"buyer\": \"Demo Retail Mart\",\n  \"buyer_gstin\": \"27HKUYU3692K17Z\",\n  \"invoice_number\": \"INV/26-27/2023\",\n  \"invoice_date\": \"24-NOV-2026\",\n  \"subtotal\": \"73,704.66\",\n  \"tax\": \"13,266.84\",\n  \"total\": \"95,971.50\"\n}",
+420,
+121,
+0.64
+],
+"e332bf0d6d1a7a7b8f3a71a8": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F15Z5\",\n  \"buyer\": \"Trial Wholesale LLP\",\n  \"buyer_gstin\": \"27XMRT5439K1Z3\",\n  \"invoice_number\": \"KT/26-27/242\",\n  \"invoice_date\": \"14-OCT-2026\",\n  \"subtotal\": \"11,09,351.91\",\n  \"tax\": \"9% Rs. 99,841.67\",\n  \"total\": \"13,09,035.25\"\n}",
+422,
+129,
+0.68
+],
+"e36fe4f3a2f9b6818ba756fb": [
+"{\n  \"type\": \"invoice\"\n}",
+707,
+10,
+0.13
+],
+"eaff76a76a279102ec100e07": [
+"{\n  \"business_name\": \"Nandini Engineering Works Enterprises\",\n  \"gstin\": \"29GXDCU3693X1Z5\",\n  \"turnover\": \"1,51,09,500\"\n}",
+255,
+47,
+0.27
+],
+"ee55083867189660f2ad5650": [
+"{\n  \"business_name\": \"Jiwanram Sheoduttrai Industries Limited\",\n  \"sales\": \"5,782.92\",\n  \"net_profit\": \"101.36\",\n  \"depreciation\": \"44.15\",\n  \"interest\": \"175.18\"\n}",
+875,
+62,
+0.39
+],
+"ee6e19e25dc5ed54f7d4d763": [
+"{\n  \"business_name\": \"Vistara Packaging Pvt Ltd\",\n  \"pan\": \"XTSCG4213W\",\n  \"gstin\": \"29XTSCG4213W1Z5\",\n  \"application_date\": \"18-12-2026\",\n  \"loan_amount\": \"Rs 20,00,000\",\n  \"tenure_months\": \"36\",\n  \"declared_emi\": \"Rs 25,600\",\n  \"years_in_business\": \"16\"\n}",
+304,
+104,
+0.56
+],
+"f56237624d0e72672cf91df7": [
+"{\n  \"business_name\": \"Chamundi Packaging Enterprises\",\n  \"period_from\": \"01-JUN-2026\",\n  \"period_to\": \"30-NOV-2026\"\n}",
+392,
+42,
+0.26
+],
+"fae95cfc38a8e7c3ef64266b": [
+"{\n  \"business_name\": \"STEEL AUTHORITY OF INDIA LIMITED\",\n  \"sales\": \"35, 110810.24, 102478.19\",\n  \"net_profit\": \"3233.48\",\n  \"depreciation\": \"5985.42\",\n  \"interest\": \"2158.10\"\n}",
+1001,
+70,
+0.45
+]
+},
+"model": "granite4:micro"
+}
