@@ -1,0 +1,341 @@
+{
+"answers": {
+"041aca1a62edca941ef3d7d1": [
+"{\n  \"business_name\": \"Sahyadri Packaging LLP\",\n  \"period_from\": \"01/06/2026\",\n  \"period_to\": \"30/11/2026\"\n}",
+319,
+43,
+0.25
+],
+"041e2282a351b520896e2669": [
+"{\n  \"business_name\": \"Deccan EngineeringWorksEnterprises\",\n  \"pan\": \"GMWCR5304W\",\n  \"gstin\": \"INR15,00,000\",\n  \"application_date\": \"5Dec2026\",\n  \"loan_amount\": \"INR9,600 21\",\n  \"tenure_months\": \"21\",\n  \"declared_emi\": \"SYNTHETIC TEST DOCUMENT.Nota real person,businessorbank.\",\n  \"years_in_business\": null\n}",
+307,
+109,
+0.57
+],
+"08fae5499966ebaa836adae2": [
+"{\n  \"business_name\": \"Deccan Engineering Works Enterprises 752\",\n  \"score\": \"INR 2,01,600\",\n  \"active_emi\": \"INR 9,600\",\n  \"overdue\": null\n}",
+221,
+53,
+0.29
+],
+"0b5b1fd38e5d6d4e442ce428": [
+"{\n  \"business_name\": \"Hemavati Engineering Works LLP\",\n  \"pan\": \"DNWCB1353K\",\n  \"gstin\": \"29DNWCB1353K1Z7\",\n  \"application_date\": \"17 Dec 2026\",\n  \"loan_amount\": \"INR 36,00,000\",\n  \"tenure_months\": \"14\",\n  \"declared_emi\": \"SYNTHETIC TEST DOCUMENT. Not a real person, business or bank.\",\n  \"years_in_business\": null\n}",
+311,
+115,
+0.6
+],
+"0bae78d840a2a9a5f8baa4e5": [
+"{\n  \"business_name\": \"M/S. UNILEX COLOURS AND CHEMICALS LTD.\",\n  \"sales\": \"15,143.92\",\n  \"net_profit\": \"863.82\",\n  \"depreciation\": \"64.54\",\n  \"interest\": \"138.34\"\n}",
+953,
+66,
+0.42
+],
+"1809420a234dadfbec6b63a6": [
+"{\n  \"business_name\": \"Kaveri Ceramics LLP\",\n  \"pan\": \"FNYPH8442U\",\n  \"gstin\": \"29FNYPH8442U1Z8\",\n  \"application_date\": \"04/12/2026\",\n  \"loan_amount\": \"30,00,000.00\",\n  \"tenure_months\": \"36\",\n  \"declared_emi\": \"27,800.00\",\n  \"years_in_business\": \"9\"\n}",
+383,
+105,
+0.56
+],
+"1ba8b9568d8728ca40224d46": [
+"{\n  \"business_name\": \"Lotus Ceramics Enterprises\",\n  \"pan\": \"RELFV3161R\",\n  \"gstin\": \"29RELFV1722R1Z5\",\n  \"application_date\": \"04.12.2026\",\n  \"loan_amount\": \"\u20b9 41,50,000\",\n  \"tenure_months\": \"36\",\n  \"declared_emi\": \"\u20b9 28,200\",\n  \"years_in_business\": \"18\"\n}",
+314,
+105,
+0.55
+],
+"1c6b9dbd565bbcd8a71b21e2": [
+"{\n  \"business_name\": \"Vistara Engineering Works Enterprises\",\n  \"pan\": \"UGMFS6747H\",\n  \"gstin\": \"29UGMFS6747H1Z2\",\n  \"application_date\": \"5th December 2026\",\n  \"loan_amount\": \"Rs. 44,00,000\",\n  \"tenure_months\": \"24\",\n  \"declared_emi\": \"Rs. 0\",\n  \"years_in_business\": \"10\"\n}",
+343,
+105,
+0.57
+],
+"1e1b115787697a153efe098a": [
+"{\n  \"business_name\": \"Kaveri Ceramics LLP\",\n  \"gstin\": \"29FNYPH8442U1Z8\",\n  \"turnover\": \"Rs 2,00,94,600.00\"\n}",
+282,
+51,
+0.3
+],
+"2158f6596b9ea46905ae7f5e": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"Kaveri Traders Pvt Ltd 29ABCDE1234F1Z5\",\n  \"buyer\": \"Demo Retail Mart\",\n  \"buyer_gstin\": \"Demo Retail Mart 27XCCSP1391K1Z1\",\n  \"invoice_number\": \"INV/26-27/7562\",\n  \"invoice_date\": \"14 Oct 2026\",\n  \"subtotal\": \"INR 10,22,237.98\",\n  \"tax\": \"INR 1,84,002.84\",\n  \"total\": \"INR 12,06,240.82\"\n}",
+338,
+146,
+0.75
+],
+"24010da8187b2223216b3e44": [
+"{\n  \"business_name\": \"Tunga Engineering Works Pvt Ltd\",\n  \"gstin\": \"29SNSCZ6791W1Z8\",\n  \"turnover\": \"1,61,90,800\"\n}",
+232,
+48,
+0.27
+],
+"2deceaab3d5301ba142d3a3d": [
+"{\n  \"business_name\": \"Tunga Engineering Works Pvt Ltd\",\n  \"sales\": \"1,59,30,200\",\n  \"net_profit\": \"14,20,600\",\n  \"depreciation\": \"4,81,300\",\n  \"interest\": \"1,77,300\"\n}",
+280,
+65,
+0.35
+],
+"390d93e41eae855d9b178f71": [
+"{\n  \"business_name\": \"Deccan Engineering Works Enterprises\",\n  \"gstin\": \"29GMWCR5304W1Z1\",\n  \"turnover\": \"INR 1,13,51,700\"\n}",
+244,
+50,
+0.28
+],
+"3d97cc538f3b4df9bc4ed924": [
+"{\n  \"business_name\": \"Sahyadri Packaging LLP\",\n  \"pan\": \"PAUCG9704W\",\n  \"gstin\": \"29PAUCG9704W1Z8\",\n  \"application_date\": \"09/12/2026\",\n  \"loan_amount\": \"38,00,000.00\",\n  \"tenure_months\": \"24\",\n  \"declared_emi\": \"41,900.00\",\n  \"years_in_business\": \"4\"\n}",
+383,
+106,
+0.58
+],
+"4891a5df13e85858f83539b5": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"Kaveri Traders Pvt Ltd 29ABCDE1234F1Z5\",\n  \"buyer\": \"Trial Wholesale LLP\",\n  \"buyer_gstin\": \"27WTWWG7624K1Z5\",\n  \"invoice_number\": \"INV/26-27/8772\",\n  \"invoice_date\": \"8 Nov 2026\",\n  \"subtotal\": \"INR 98,329.58\",\n  \"tax\": \"INR 17,699.32\",\n  \"total\": \"INR 1,16,028.90\"\n}",
+334,
+138,
+0.73
+],
+"4e0c5f2b9be1099aa18dd1eb": [
+"{\n  \"business_name\": \"Lotus Ceramics Enterprises XXXXXX4470\",\n  \"period_from\": \"01.06.2026\",\n  \"period_to\": \"30.11.2026\"\n}",
+427,
+45,
+0.27
+],
+"4f2e766c225023f216a6d473": [
+"{\n  \"business_name\": \"MAKS ENERGY SOLUTIONS INDIA LIMITED\",\n  \"sales\": \"6,648.16\",\n  \"net_profit\": \"66.48\",\n  \"depreciation\": \"2.72\",\n  \"interest\": \"217.49\"\n}",
+917,
+59,
+0.38
+],
+"4fe14c884fbe724924faccbf": [
+"{\n  \"business_name\": \"Adani Logistics Limited\",\n  \"sales\": \"21,587.16 crore\",\n  \"net_profit\": \"106.66 crore\",\n  \"depreciation\": \"235.69 crore\",\n  \"interest\": \"239.37 crore\"\n}",
+798,
+59,
+0.37
+],
+"55ebdfbf6e4409890794840a": [
+"{\n  \"business_name\": \"Sahyadri Plastics Pvt Ltd\",\n  \"pan\": \"BRMCT4922S\",\n  \"gstin\": \"29BRMCT4922S1Z1\",\n  \"application_date\": \"3rd December 2026\",\n  \"loan_amount\": \"Rs. 19,50,000\",\n  \"tenure_months\": \"48\",\n  \"declared_emi\": \"Rs. 11,100\",\n  \"years_in_business\": \"14\"\n}",
+347,
+110,
+0.59
+],
+"589729229002a83770f6ab5d": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Sample Exports Pvt Ltd\",\n  \"buyer_gstin\": \"27BHHWL4209K1Z6\",\n  \"invoice_number\": \"SB/26-27/7424\",\n  \"invoice_date\": \"25.11.2026\",\n  \"subtotal\": \"\u20b9 1,57,613.34\",\n  \"tax\": \"CGST 9% \u20b9 14,185.20 SGST 9% \u20b9 14,185.20\",\n  \"total\": \"\u20b9 1,94,983.74\"\n}",
+354,
+151,
+0.78
+],
+"5a97b55f895db2d422bcd87f": [
+"{\n  \"business_name\": \"Lotus Ceramics Enterprises\",\n  \"gstin\": \"29RELFV1722R1Z5\",\n  \"turnover\": \"\u20b9 2,80,55,800\"\n}",
+239,
+49,
+0.27
+],
+"5db5c2dd46e4b507375cc4a9": [
+"{\n  \"business_name\": \"Sahyadri Plastics Pvt Ltd\",\n  \"gstin\": \"29BRMCT4922S1Z1\",\n  \"turnover\": \"1,27,18,800\"\n}",
+288,
+50,
+0.28
+],
+"6890a8d70a8045cfaee0fd9e": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"Kaveri Traders Pvt Ltd 29ABCDE1234F1Z5\",\n  \"buyer\": \"Demo Retail Mart\",\n  \"buyer_gstin\": \"Demo Retail Mart 27EYPNT1105K1Z3\",\n  \"invoice_number\": \"INV/26-27/3249\",\n  \"invoice_date\": \"14 Oct 2026\",\n  \"subtotal\": \"62,130.66\",\n  \"tax\": \"11,183.52\",\n  \"total\": \"82,314.18\"\n}",
+332,
+131,
+0.67
+],
+"6d390c9505406434d3bcfc71": [
+"{\n  \"business_name\": \"Sahyadri Plastics Pvt Ltd\",\n  \"sales\": \"1,28,09,800\",\n  \"net_profit\": \"4,11,100\",\n  \"depreciation\": \"1,33,400\",\n  \"interest\": \"68,200\"\n}",
+347,
+66,
+0.36
+],
+"7224152c1e26b3ff89b49af7": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Sample Exports Pvt Ltd\",\n  \"buyer_gstin\": \"27NDAEF1774K1Z2\",\n  \"invoice_number\": \"INV/26-27/1386\",\n  \"invoice_date\": \"27.10.2026\",\n  \"subtotal\": \"\u20b9 1,93,694.17\",\n  \"tax\": \"CGST 9% \u20b9 17,432.48 SGST 9% \u20b9 17,432.48\",\n  \"total\": \"\u20b9 2,28,559.13\"\n}",
+354,
+151,
+0.79
+],
+"89c09bd549afe3482f7b6af1": [
+"{\n  \"business_name\": \"Anlon Technology Solutions Limited\",\n  \"sales\": \"10,657.56\",\n  \"net_profit\": \"1,387.53\",\n  \"depreciation\": \"111.52\",\n  \"interest\": \"184.36\"\n}",
+810,
+58,
+0.37
+],
+"8f304f95bc968a108d3eec04": [
+"{\n  \"business_name\": \"Kaveri Ceramics LLP\",\n  \"sales\": \"12 204.43\",\n  \"net_profit\": \"14.12\",\n  \"depreciation\": \"5.98\",\n  \"interest\": \"3.46\"\n}",
+335,
+57,
+0.32
+],
+"909d879772479bcd9e2b75bb": [
+"{\n  \"business_name\": null,\n  \"sales\": null,\n  \"net_profit\": null,\n  \"depreciation\": null,\n  \"interest\": null\n}",
+165,
+37,
+0.24
+],
+"95aa858ab127d17d11c46252": [
+"{\n  \"business_name\": \"Jay Jalaram Technologies Limited\",\n  \"sales\": \"66,872.46 lakh\",\n  \"net_profit\": \"676.08 lakh\",\n  \"depreciation\": \"148.29 lakh\",\n  \"interest\": \"352.72 lakh\"\n}",
+896,
+60,
+0.39
+],
+"963d53fafd953e11f424234a": [
+"{\n  \"business_name\": \"Lotus Ceramics Enterprises\",\n  \"score\": \"797\",\n  \"active_emi\": \"\u20b9 28,200\",\n  \"overdue\": \"\u20b9 0\"\n}",
+216,
+47,
+0.26
+],
+"96721203dd73c0f9179b1fdf": [
+"{\n  \"business_name\": \"Lotus Ceramics Enterprises\",\n  \"sales\": \"2,80,29,800\",\n  \"net_profit\": \"30,54,900\",\n  \"depreciation\": \"6,01,700\",\n  \"interest\": \"2,98,400\"\n}",
+281,
+64,
+0.35
+],
+"98c22c7083d8ec4b05e0674f": [
+"{\n  \"seller\": \"KaveriTradersPvtLtd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"ExampleStores\",\n  \"buyer_gstin\": \"27BEGSV1790K1Z4\",\n  \"invoice_number\": \"SB/26-27/6353\",\n  \"invoice_date\": \"12.11.2026\",\n  \"subtotal\": \"1,13,936.02\",\n  \"tax\": \"20,508.48\",\n  \"total\": \"1,34,444.50\"\n}",
+349,
+124,
+0.65
+],
+"a05741640ad65a867b711e25": [
+"{\n  \"business_name\": \"Sahyadri Packaging LLP\",\n  \"score\": \"792\",\n  \"active_emi\": \"41,900.00\",\n  \"overdue\": \"0.00\"\n}",
+261,
+48,
+0.28
+],
+"a190feaaafc9abc2f2a0ae09": [
+"{\n  \"business_name\": \"Hemavati Engineering Works LLP\",\n  \"score\": \"53,800\",\n  \"active_emi\": \"0\",\n  \"overdue\": null\n}",
+220,
+42,
+0.24
+],
+"a26ee63e9a787f5cf8e89b4c": [
+"{\n  \"business_name\": \"Hemavati Engineering Works LLP\",\n  \"gstin\": \"29DNWCB1353K1Z7\",\n  \"turnover\": \"INR 3,09,86,500\"\n}",
+245,
+51,
+0.28
+],
+"a416bfd31e612ebbbfa1d458": [
+"{\n  \"business_name\": \"Sahyadri Packaging LLP\",\n  \"gstin\": \"29PAUCG9704W1Z8\",\n  \"turnover\": \"Rs 3,48,95,000.00\"\n}",
+282,
+52,
+0.29
+],
+"a58c1cda6bcbfe167e355a10": [
+"{\n  \"business_name\": \"MGB & Co. LLP\",\n  \"sales\": \"2,692.11\",\n  \"net_profit\": \"1,361.85\",\n  \"depreciation\": \"13.28\",\n  \"interest\": \"87.97\"\n}",
+719,
+59,
+0.38
+],
+"a736790b4baea42877098804": [
+"{\n  \"business_name\": \"Sahyadri Plastics Pvt Ltd\",\n  \"score\": \"762\",\n  \"active_emi\": \"11,100\",\n  \"overdue\": \"0\"\n}",
+249,
+45,
+0.26
+],
+"ae756ff93ff91df6ce46a5b1": [
+"{\n  \"business_name\": \"Vistara Engineering Works Enterprises\",\n  \"sales\": \"3,64,52,200\",\n  \"net_profit\": \"35,08,500\",\n  \"depreciation\": \"7,57,400\",\n  \"interest\": \"3,88,300\"\n}",
+354,
+65,
+0.36
+],
+"af7cf6c58f360bce71547aae": [
+"{\n  \"seller\": \"Kaveri TradersPvtLtd\",\n  \"seller_gstin\": \"KaveriTradersPvtLtd 29ABCDE1234F1Z5\",\n  \"buyer\": \"Trial Wholesale LLP\",\n  \"buyer_gstin\": \"27FDXAJ1598K1Z2\",\n  \"invoice_number\": \"INV/26-27/7579\",\n  \"invoice_date\": \"27 0ct 2026\",\n  \"subtotal\": \"INR1,15,042.22\",\n  \"tax\": \"INR20,707.60\",\n  \"total\": \"INR1,35,749.82\"\n}",
+338,
+141,
+0.72
+],
+"b653d6b32f532ac5eea75bec": [
+"{\n  \"business_name\": \"Vistara Engineering Works Enterprises\",\n  \"gstin\": \"29UGMFS6747H1Z2\",\n  \"turnover\": \"3,60,78,000\"\n}",
+285,
+47,
+0.28
+],
+"b6c13b8c0a02d491e02abe43": [
+"{\n  \"business_name\": \"Kaveri Ceramics LLP\",\n  \"score\": \"761\",\n  \"active_emi\": \"27,800.00\",\n  \"overdue\": \"0.00\"\n}",
+261,
+46,
+0.26
+],
+"b864b80048c09028c77ca49f": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"Kaveri Traders Pvt Ltd 29ABCDE1234F1Z5\",\n  \"buyer\": \"Demo Retail Mart\",\n  \"buyer_gstin\": \"Demo Retail Mart 27RUXXF3287K1Z6\",\n  \"invoice_number\": \"Invoice no.\",\n  \"invoice_date\": \"Issue date\",\n  \"subtotal\": \"Before tax US$ 1,74,562.18\",\n  \"tax\": \"GST US$ 31,421.20\",\n  \"total\": \"To pay US$ 2,05,983.38\"\n}",
+336,
+140,
+0.71
+],
+"bcb1a7c8bdcd409e90888096": [
+"{\n  \"business_name\": \"Deccan Engineering Works Enterprises\",\n  \"sales\": \"INR 98,43,742\",\n  \"net_profit\": \"INR 1,05,800\",\n  \"depreciation\": \"INR 3,56,430\",\n  \"interest\": \"INR 1,70,400\"\n}",
+291,
+75,
+0.4
+],
+"bedcc4a55c42c5625f198990": [
+"{\n  \"business_name\": \"Sahyadri Packaging LLP\",\n  \"sales\": \"12 349.17\",\n  \"net_profit\": \"29.42\",\n  \"depreciation\": \"4.52\",\n  \"interest\": \"6.14\"\n}",
+337,
+58,
+0.33
+],
+"c744013020a46c08c3e88cfa": [
+"{\n  \"business_name\": \"Vistara Engineering Works Enterprises\",\n  \"score\": \"730, on a scale of 300 to 900.\",\n  \"active_emi\": \"48,600\",\n  \"overdue\": \"0\"\n}",
+240,
+52,
+0.29
+],
+"d3177f5e33e4a31527982bce": [
+"{\n  \"business_name\": \"Tunga Engineering Works Pvt Ltd\",\n  \"score\": \"728\",\n  \"active_emi\": \"\u20b9 16,200\",\n  \"overdue\": \"\u20b9 0\"\n}",
+217,
+48,
+0.26
+],
+"e457b9010dcb9c0cadc4d5e2": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Sample Exports Pvt Ltd\",\n  \"buyer_gstin\": \"27DCLEG9993K1Z7\",\n  \"invoice_number\": \"KT/26-27/4845\",\n  \"invoice_date\": \"29.11.2026\",\n  \"subtotal\": \"1,69,515.16\",\n  \"tax\": \"15,256.36\",\n  \"total\": \"2,00,027.88\"\n}",
+353,
+125,
+0.65
+],
+"e6e2d9d949c06951274fb1c7": [
+"{\n  \"business_name\": \"TRANCEMARINE AND CONFREIGHT LOGISTICS PRIVATE LIMITED\",\n  \"sales\": \"3,767.36\",\n  \"net_profit\": \"39.66\",\n  \"depreciation\": \"17.56\",\n  \"interest\": \"101.27\"\n}",
+778,
+63,
+0.39
+],
+"ee08cffe5d7f8b1073118f74": [
+"{\n  \"business_name\": \"INTERIORS & MORE LIMITED\",\n  \"sales\": \"8,035.23\",\n  \"net_profit\": \"1,154.73\",\n  \"depreciation\": \"177.30\",\n  \"interest\": \"227.94\"\n}",
+936,
+59,
+0.39
+],
+"f1a82c1d08df2e34276fc965": [
+"{\n  \"business_name\": \"Hemavati Engineering Works LLP\",\n  \"sales\": \"3,13,89,800\",\n  \"net_profit\": \"30,79,300\",\n  \"depreciation\": \"9,23,790\",\n  \"interest\": \"8,83,300\"\n}",
+296,
+66,
+0.36
+],
+"f3a1535e13683d79a7f4538c": [
+"{\n  \"business_name\": \"Supply Chain Limited\",\n  \"sales\": \"9,233.07\",\n  \"net_profit\": \"154.79\",\n  \"depreciation\": \"115.76\",\n  \"interest\": \"114.49\"\n}",
+1437,
+54,
+0.4
+],
+"f6bdee5e20a7206db43c8ab0": [
+"{\n  \"business_name\": \"Kaveri Ceramics LLP\",\n  \"period_from\": \"01/06/2026\",\n  \"period_to\": \"30/11/2026\"\n}",
+318,
+42,
+0.25
+],
+"fbd992187cf64a2d1e82903d": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"Kaveri Traders Pvt Ltd 29ABCDE1234F1Z5\",\n  \"buyer\": \"Example Stores\",\n  \"buyer_gstin\": \"Example Stores 27NAVSK2787K1Z3\",\n  \"invoice_number\": \"SB/26-27/9126\",\n  \"invoice_date\": \"29.10.2026\",\n  \"subtotal\": \"\u20b9 10,59,620.45\",\n  \"tax\": \"CGST 9% \u20b9 95,365.84, SGST 9% \u20b9 95,365.84\",\n  \"total\": \"\u20b9 12,50,352.13\"\n}",
+350,
+159,
+0.82
+],
+"fdaa0a2e8f357f84432cdd81": [
+"{\n  \"business_name\": \"Tunga Engineering Works Pvt Ltd\",\n  \"pan\": \"SNSCZ6791W\",\n  \"gstin\": \"29SNSCZ6791W1Z8\",\n  \"application_date\": \"04.12.2026\",\n  \"loan_amount\": \"\u20b9 24,50,000\",\n  \"tenure_months\": \"36\",\n  \"declared_emi\": \"\u20b9 16,200\",\n  \"years_in_business\": \"19\"\n}",
+317,
+108,
+2.02
+],
+"fe82cc367dd8cc814b2f83ae": [
+"{\n  \"business_name\": \"Tunga Engineering Works Pvt Ltd\",\n  \"period_from\": \"01.06.2026\",\n  \"period_to\": \"30.11.2026\"\n}",
+435,
+42,
+0.25
+]
+},
+"model": "granite4:micro"
+}

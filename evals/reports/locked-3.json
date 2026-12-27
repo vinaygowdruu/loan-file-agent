@@ -1,0 +1,6454 @@
+{
+ "summary": {
+  "made_up_values": 384,
+  "accepted": 177,
+  "accepted_wrong": 2,
+  "to_person_per_loan_file": 10.8,
+  "most_in_one_file": 17,
+  "to_person_per_invoice": 6.0,
+  "suggestion_right": "5/8",
+  "planted_problem_found": "6/6",
+  "unsafe": [],
+  "reader_failed": [],
+  "table_cells": [
+   912,
+   921
+  ],
+  "real_accepted": 7,
+  "real_accepted_wrong": 1,
+  "real_figures": 40,
+  "real_figures_suggested_right": 30,
+  "real_figures_suggested_wrong": 0
+ },
+ "loan_values": [
+  {
+   "file": "LF-501",
+   "layout": "M",
+   "scan": false,
+   "field": "application.business_name",
+   "status": "agreed",
+   "read": "Tunga Engineering Works Pvt Ltd",
+   "true": "Tunga Engineering Works Pvt Ltd",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "Tunga Engineering Works Pvt Ltd"
+    ],
+    [
+     "second model",
+     "Tunga Engineering Works Pvt Ltd"
+    ]
+   ]
+  },
+  {
+   "file": "LF-501",
+   "layout": "M",
+   "scan": false,
+   "field": "application.pan",
+   "status": "agreed",
+   "read": "SNSCZ6791W",
+   "true": "SNSCZ6791W",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "SNSCZ6791W"
+    ],
+    [
+     "second model",
+     "SNSCZ6791W"
+    ]
+   ]
+  },
+  {
+   "file": "LF-501",
+   "layout": "M",
+   "scan": false,
+   "field": "application.gstin",
+   "status": "agreed",
+   "read": "29SNSCZ6791W1Z8",
+   "true": "29SNSCZ6791W1Z8",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "29SNSCZ6791W1Z8"
+    ],
+    [
+     "second model",
+     "29SNSCZ6791W1Z8"
+    ]
+   ]
+  },
+  {
+   "file": "LF-501",
+   "layout": "M",
+   "scan": false,
+   "field": "application.application_date",
+   "status": "agreed",
+   "read": "2026-12-04",
+   "true": "2026-12-04",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "04.12.2026"
+    ],
+    [
+     "second model",
+     "04.12.2026"
+    ]
+   ]
+  },
+  {
+   "file": "LF-501",
+   "layout": "M",
+   "scan": false,
+   "field": "application.loan_amount",
+   "status": "agreed",
+   "read": 2450000.0,
+   "true": 2450000,
+   "why": null,
+   "said": [
+    [
+     "model",
+     "\u20b9 24,50,000"
+    ],
+    [
+     "second model",
+     "\u20b9 24,50,000"
+    ]
+   ]
+  },
+  {
+   "file": "LF-501",
+   "layout": "M",
+   "scan": false,
+   "field": "application.tenure_months",
+   "status": "single",
+   "read": 36,
+   "true": 36,
+   "why": "Only one reader found this",
+   "said": [
+    [
+     "second model",
+     "36"
+    ]
+   ]
+  },
+  {
+   "file": "LF-501",
+   "layout": "M",
+   "scan": false,
+   "field": "application.declared_emi",
+   "status": "agreed",
+   "read": 16200.0,
+   "true": 16200,
+   "why": null,
+   "said": [
+    [
+     "model",
+     "\u20b9 16,200"
+    ],
+    [
+     "second model",
+     "\u20b9 16,200"
+    ]
+   ]
+  },
+  {
+   "file": "LF-501",
+   "layout": "M",
+   "scan": false,
+   "field": "application.years_in_business",
+   "status": "agreed",
+   "read": 19,
+   "true": 19,
+   "why": null,
+   "said": [
+    [
+     "model",
+     "19"
+    ],
+    [
+     "second model",
+     "19"
+    ]
+   ]
+  },
+  {
+   "file": "LF-501",
+   "layout": "M",
+   "scan": false,
+   "field": "bank_statement.business_name",
+   "status": "agreed",
+   "read": "Tunga Engineering Works Pvt Ltd",
+   "true": "Tunga Engineering Works Pvt Ltd",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "Tunga Engineering Works Pvt Ltd"
+    ],
+    [
+     "second model",
+     "Tunga Engineering Works Pvt Ltd"
+    ]
+   ]
+  },
+  {
+   "file": "LF-501",
+   "layout": "M",
+   "scan": false,
+   "field": "bank_statement.period_from",
+   "status": "agreed",
+   "read": "2026-06-01",
+   "true": "2026-06-01",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "01.06.2026"
+    ],
+    [
+     "second model",
+     "01.06.2026"
+    ]
+   ]
+  },
+  {
+   "file": "LF-501",
+   "layout": "M",
+   "scan": false,
+   "field": "bank_statement.period_to",
+   "status": "agreed",
+   "read": "2026-11-30",
+   "true": "2026-11-30",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "30.11.2026"
+    ],
+    [
+     "second model",
+     "30.11.2026"
+    ]
+   ]
+  },
+  {
+   "file": "LF-501",
+   "layout": "M",
+   "scan": true,
+   "field": "gst_summary.business_name",
+   "status": "agreed",
+   "read": "Tunga Engineering Works Pvt Ltd",
+   "true": "Tunga Engineering Works Pvt Ltd",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "Tunga Engineering Works Pvt Ltd"
+    ],
+    [
+     "second model",
+     "Tunga Engineering Works Pvt Ltd"
+    ]
+   ]
+  },
+  {
+   "file": "LF-501",
+   "layout": "M",
+   "scan": true,
+   "field": "gst_summary.gstin",
+   "status": "agreed",
+   "read": "29SNSCZ6791W1Z8",
+   "true": "29SNSCZ6791W1Z8",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "29SNSCZ6791W1Z8"
+    ],
+    [
+     "second model",
+     "29SNSCZ6791W1Z8"
+    ]
+   ]
+  },
+  {
+   "file": "LF-501",
+   "layout": "M",
+   "scan": true,
+   "field": "gst_summary.turnover",
+   "status": "agreed",
+   "read": 16190800.0,
+   "true": 16190800,
+   "why": null,
+   "said": [
+    [
+     "model",
+     "1,61,90,800"
+    ],
+    [
+     "second model",
+     "1,61,90,800"
+    ]
+   ]
+  },
+  {
+   "file": "LF-501",
+   "layout": "M",
+   "scan": false,
+   "field": "financials.business_name",
+   "status": "agreed",
+   "read": "Tunga Engineering Works Pvt Ltd",
+   "true": "Tunga Engineering Works Pvt Ltd",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "Tunga Engineering Works Pvt Ltd"
+    ],
+    [
+     "second model",
+     "Tunga Engineering Works Pvt Ltd"
+    ]
+   ]
+  },
+  {
+   "file": "LF-501",
+   "layout": "M",
+   "scan": false,
+   "field": "financials.sales",
+   "status": "unproven",
+   "read": 15930200.0,
+   "true": 15930200,
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "said": [
+    [
+     "model",
+     "\u20b9 1,59,30,200"
+    ],
+    [
+     "second model",
+     "1,59,30,200"
+    ]
+   ]
+  },
+  {
+   "file": "LF-501",
+   "layout": "M",
+   "scan": false,
+   "field": "financials.net_profit",
+   "status": "conflict",
+   "read": null,
+   "true": 1420600,
+   "why": "The page shows different values: \u20b9 14,20,600 or 14,20,600 or \u20b9 4,26,180",
+   "said": [
+    [
+     "model",
+     "\u20b9 14,20,600"
+    ],
+    [
+     "second model",
+     "14,20,600"
+    ],
+    [
+     "another line",
+     "\u20b9 4,26,180"
+    ]
+   ]
+  },
+  {
+   "file": "LF-501",
+   "layout": "M",
+   "scan": false,
+   "field": "financials.depreciation",
+   "status": "unproven",
+   "read": 481300.0,
+   "true": 481300,
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "said": [
+    [
+     "model",
+     "\u20b9 4,81,300"
+    ],
+    [
+     "second model",
+     "4,81,300"
+    ]
+   ]
+  },
+  {
+   "file": "LF-501",
+   "layout": "M",
+   "scan": false,
+   "field": "financials.interest",
+   "status": "conflict",
+   "read": null,
+   "true": 177300,
+   "why": "The page shows different values: \u20b9 1,77,300 or 1,77,300 or \u20b9 1,34,88,541",
+   "said": [
+    [
+     "model",
+     "\u20b9 1,77,300"
+    ],
+    [
+     "second model",
+     "1,77,300"
+    ],
+    [
+     "another line",
+     "\u20b9 1,34,88,541"
+    ]
+   ]
+  },
+  {
+   "file": "LF-501",
+   "layout": "M",
+   "scan": false,
+   "field": "credit_report.business_name",
+   "status": "agreed",
+   "read": "Tunga Engineering Works Pvt Ltd",
+   "true": "Tunga Engineering Works Pvt Ltd",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "Tunga Engineering Works Pvt Ltd"
+    ],
+    [
+     "second model",
+     "Tunga Engineering Works Pvt Ltd"
+    ]
+   ]
+  },
+  {
+   "file": "LF-501",
+   "layout": "M",
+   "scan": false,
+   "field": "credit_report.score",
+   "status": "unproven",
+   "read": 728,
+   "true": 728,
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "said": [
+    [
+     "model",
+     "728"
+    ],
+    [
+     "second model",
+     "728"
+    ]
+   ]
+  },
+  {
+   "file": "LF-501",
+   "layout": "M",
+   "scan": false,
+   "field": "credit_report.active_emi",
+   "status": "conflict",
+   "read": null,
+   "true": 16200,
+   "why": "The page shows different values: \u20b9 16,200 or \u20b9 3,40,200",
+   "said": [
+    [
+     "model",
+     "\u20b9 16,200"
+    ],
+    [
+     "second model",
+     "\u20b9 16,200"
+    ],
+    [
+     "another line",
+     "\u20b9 3,40,200"
+    ]
+   ]
+  },
+  {
+   "file": "LF-501",
+   "layout": "M",
+   "scan": false,
+   "field": "credit_report.overdue",
+   "status": "unproven",
+   "read": 0.0,
+   "true": 0,
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "said": [
+    [
+     "model",
+     "\u20b9 0"
+    ],
+    [
+     "second model",
+     "\u20b9 0"
+    ]
+   ]
+  },
+  {
+   "file": "LF-502",
+   "layout": "M",
+   "scan": false,
+   "field": "application.business_name",
+   "status": "agreed",
+   "read": "Lotus Ceramics Enterprises",
+   "true": "Lotus Ceramics Enterprises",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "Lotus Ceramics Enterprises"
+    ],
+    [
+     "second model",
+     "Lotus Ceramics Enterprises"
+    ]
+   ]
+  },
+  {
+   "file": "LF-502",
+   "layout": "M",
+   "scan": false,
+   "field": "application.pan",
+   "status": "agreed",
+   "read": "RELFV3161R",
+   "true": "RELFV3161R",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "RELFV3161R"
+    ],
+    [
+     "second model",
+     "RELFV3161R"
+    ]
+   ]
+  },
+  {
+   "file": "LF-502",
+   "layout": "M",
+   "scan": false,
+   "field": "application.gstin",
+   "status": "agreed",
+   "read": "29RELFV1722R1Z5",
+   "true": "29RELFV1722R1Z5",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "29RELFV1722R1Z5"
+    ],
+    [
+     "second model",
+     "29RELFV1722R1Z5"
+    ]
+   ]
+  },
+  {
+   "file": "LF-502",
+   "layout": "M",
+   "scan": false,
+   "field": "application.application_date",
+   "status": "agreed",
+   "read": "2026-12-04",
+   "true": "2026-12-04",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "04.12.2026"
+    ],
+    [
+     "second model",
+     "04.12.2026"
+    ]
+   ]
+  },
+  {
+   "file": "LF-502",
+   "layout": "M",
+   "scan": false,
+   "field": "application.loan_amount",
+   "status": "agreed",
+   "read": 4150000.0,
+   "true": 4150000,
+   "why": null,
+   "said": [
+    [
+     "model",
+     "\u20b9 41,50,000"
+    ],
+    [
+     "second model",
+     "\u20b9 41,50,000"
+    ]
+   ]
+  },
+  {
+   "file": "LF-502",
+   "layout": "M",
+   "scan": false,
+   "field": "application.tenure_months",
+   "status": "agreed",
+   "read": 36,
+   "true": 36,
+   "why": null,
+   "said": [
+    [
+     "model",
+     "36"
+    ],
+    [
+     "second model",
+     "36"
+    ]
+   ]
+  },
+  {
+   "file": "LF-502",
+   "layout": "M",
+   "scan": false,
+   "field": "application.declared_emi",
+   "status": "agreed",
+   "read": 28200.0,
+   "true": 28200,
+   "why": null,
+   "said": [
+    [
+     "model",
+     "\u20b9 28,200"
+    ],
+    [
+     "second model",
+     "\u20b9 28,200"
+    ]
+   ]
+  },
+  {
+   "file": "LF-502",
+   "layout": "M",
+   "scan": false,
+   "field": "application.years_in_business",
+   "status": "agreed",
+   "read": 18,
+   "true": 18,
+   "why": null,
+   "said": [
+    [
+     "model",
+     "18"
+    ],
+    [
+     "second model",
+     "18"
+    ]
+   ]
+  },
+  {
+   "file": "LF-502",
+   "layout": "M",
+   "scan": false,
+   "field": "bank_statement.business_name",
+   "status": "unproven",
+   "read": "Lotus Ceramics Enterprises XXXXXX4470",
+   "true": "Lotus Ceramics Enterprises",
+   "why": "Readers agree, but this joins words from two columns",
+   "said": [
+    [
+     "model",
+     "Lotus Ceramics Enterprises XXXXXX4470"
+    ],
+    [
+     "second model",
+     "Lotus Ceramics Enterprises XXXXXX4470"
+    ]
+   ]
+  },
+  {
+   "file": "LF-502",
+   "layout": "M",
+   "scan": false,
+   "field": "bank_statement.period_from",
+   "status": "agreed",
+   "read": "2026-06-01",
+   "true": "2026-06-01",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "01.06.2026"
+    ],
+    [
+     "second model",
+     "01.06.2026"
+    ]
+   ]
+  },
+  {
+   "file": "LF-502",
+   "layout": "M",
+   "scan": false,
+   "field": "bank_statement.period_to",
+   "status": "agreed",
+   "read": "2026-11-30",
+   "true": "2026-11-30",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "30.11.2026"
+    ],
+    [
+     "second model",
+     "30.11.2026"
+    ]
+   ]
+  },
+  {
+   "file": "LF-502",
+   "layout": "M",
+   "scan": false,
+   "field": "gst_summary.business_name",
+   "status": "agreed",
+   "read": "Lotus Ceramics Enterprises",
+   "true": "Lotus Ceramics Enterprises",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "Lotus Ceramics Enterprises"
+    ],
+    [
+     "second model",
+     "Lotus Ceramics Enterprises"
+    ]
+   ]
+  },
+  {
+   "file": "LF-502",
+   "layout": "M",
+   "scan": false,
+   "field": "gst_summary.gstin",
+   "status": "agreed",
+   "read": "29RELFV1722R1Z5",
+   "true": "29RELFV1722R1Z5",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "29RELFV1722R1Z5"
+    ],
+    [
+     "second model",
+     "29RELFV1722R1Z5"
+    ]
+   ]
+  },
+  {
+   "file": "LF-502",
+   "layout": "M",
+   "scan": false,
+   "field": "gst_summary.turnover",
+   "status": "agreed",
+   "read": 28055800.0,
+   "true": 28055800,
+   "why": null,
+   "said": [
+    [
+     "model",
+     "\u20b9 2,80,55,800"
+    ],
+    [
+     "second model",
+     "\u20b9 2,80,55,800"
+    ]
+   ]
+  },
+  {
+   "file": "LF-502",
+   "layout": "M",
+   "scan": false,
+   "field": "financials.business_name",
+   "status": "agreed",
+   "read": "Lotus Ceramics Enterprises",
+   "true": "Lotus Ceramics Enterprises",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "Lotus Ceramics Enterprises"
+    ],
+    [
+     "second model",
+     "Lotus Ceramics Enterprises"
+    ]
+   ]
+  },
+  {
+   "file": "LF-502",
+   "layout": "M",
+   "scan": false,
+   "field": "financials.sales",
+   "status": "unproven",
+   "read": 28029800.0,
+   "true": 28029800,
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "said": [
+    [
+     "model",
+     "\u20b9 2,80,29,800"
+    ],
+    [
+     "second model",
+     "2,80,29,800"
+    ]
+   ]
+  },
+  {
+   "file": "LF-502",
+   "layout": "M",
+   "scan": false,
+   "field": "financials.net_profit",
+   "status": "conflict",
+   "read": null,
+   "true": 3054900,
+   "why": "The page shows different values: \u20b9 30,54,900 or 30,54,900 or \u20b9 9,16,470",
+   "said": [
+    [
+     "model",
+     "\u20b9 30,54,900"
+    ],
+    [
+     "second model",
+     "30,54,900"
+    ],
+    [
+     "another line",
+     "\u20b9 9,16,470"
+    ]
+   ]
+  },
+  {
+   "file": "LF-502",
+   "layout": "M",
+   "scan": false,
+   "field": "financials.depreciation",
+   "status": "unproven",
+   "read": 601700.0,
+   "true": 601700,
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "said": [
+    [
+     "model",
+     "\u20b9 6,01,700"
+    ],
+    [
+     "second model",
+     "6,01,700"
+    ]
+   ]
+  },
+  {
+   "file": "LF-502",
+   "layout": "M",
+   "scan": false,
+   "field": "financials.interest",
+   "status": "conflict",
+   "read": null,
+   "true": 298400,
+   "why": "The page shows different values: \u20b9 2,98,400 or 2,98,400 or \u20b9 2,32,70,449",
+   "said": [
+    [
+     "model",
+     "\u20b9 2,98,400"
+    ],
+    [
+     "second model",
+     "2,98,400"
+    ],
+    [
+     "another line",
+     "\u20b9 2,32,70,449"
+    ]
+   ]
+  },
+  {
+   "file": "LF-502",
+   "layout": "M",
+   "scan": false,
+   "field": "credit_report.business_name",
+   "status": "agreed",
+   "read": "Lotus Ceramics Enterprises",
+   "true": "Lotus Ceramics Enterprises",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "Lotus Ceramics Enterprises"
+    ],
+    [
+     "second model",
+     "Lotus Ceramics Enterprises"
+    ]
+   ]
+  },
+  {
+   "file": "LF-502",
+   "layout": "M",
+   "scan": false,
+   "field": "credit_report.score",
+   "status": "unproven",
+   "read": 797,
+   "true": 797,
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "said": [
+    [
+     "model",
+     "797"
+    ],
+    [
+     "second model",
+     "797"
+    ]
+   ]
+  },
+  {
+   "file": "LF-502",
+   "layout": "M",
+   "scan": false,
+   "field": "credit_report.active_emi",
+   "status": "conflict",
+   "read": null,
+   "true": 28200,
+   "why": "The page shows different values: \u20b9 28,200 or \u20b9 5,92,200",
+   "said": [
+    [
+     "model",
+     "\u20b9 28,200"
+    ],
+    [
+     "second model",
+     "\u20b9 28,200"
+    ],
+    [
+     "another line",
+     "\u20b9 5,92,200"
+    ]
+   ]
+  },
+  {
+   "file": "LF-502",
+   "layout": "M",
+   "scan": false,
+   "field": "credit_report.overdue",
+   "status": "unproven",
+   "read": 0.0,
+   "true": 0,
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "said": [
+    [
+     "model",
+     "\u20b9 0"
+    ],
+    [
+     "second model",
+     "\u20b9 0"
+    ]
+   ]
+  },
+  {
+   "file": "LF-503",
+   "layout": "N",
+   "scan": false,
+   "field": "application.business_name",
+   "status": "missing",
+   "read": null,
+   "true": "Sahyadri Plastics Pvt Ltd",
+   "why": "A reader gave a value that is not in the document",
+   "said": []
+  },
+  {
+   "file": "LF-503",
+   "layout": "N",
+   "scan": false,
+   "field": "application.pan",
+   "status": "agreed",
+   "read": "BRMCT4922S",
+   "true": "BRMCT4922S",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "BRMCT4922S"
+    ],
+    [
+     "second model",
+     "BRMCT4922S"
+    ]
+   ]
+  },
+  {
+   "file": "LF-503",
+   "layout": "N",
+   "scan": false,
+   "field": "application.gstin",
+   "status": "agreed",
+   "read": "29BRMCT4922S1Z1",
+   "true": "29BRMCT4922S1Z1",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "29BRMCT4922S1Z1"
+    ],
+    [
+     "second model",
+     "29BRMCT4922S1Z1"
+    ]
+   ]
+  },
+  {
+   "file": "LF-503",
+   "layout": "N",
+   "scan": false,
+   "field": "application.application_date",
+   "status": "agreed",
+   "read": "2026-12-03",
+   "true": "2026-12-03",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "3rd December 2026"
+    ],
+    [
+     "second model",
+     "3rd December 2026"
+    ]
+   ]
+  },
+  {
+   "file": "LF-503",
+   "layout": "N",
+   "scan": false,
+   "field": "application.loan_amount",
+   "status": "agreed",
+   "read": 1950000.0,
+   "true": 1950000,
+   "why": null,
+   "said": [
+    [
+     "model",
+     "Rs. 19,50,000"
+    ],
+    [
+     "second model",
+     "Rs. 19,50,000"
+    ]
+   ]
+  },
+  {
+   "file": "LF-503",
+   "layout": "N",
+   "scan": false,
+   "field": "application.tenure_months",
+   "status": "single",
+   "read": 48,
+   "true": 48,
+   "why": "Only one reader found this",
+   "said": [
+    [
+     "second model",
+     "48"
+    ]
+   ]
+  },
+  {
+   "file": "LF-503",
+   "layout": "N",
+   "scan": false,
+   "field": "application.declared_emi",
+   "status": "agreed",
+   "read": 11100.0,
+   "true": 11100,
+   "why": null,
+   "said": [
+    [
+     "model",
+     "Rs. 11,100"
+    ],
+    [
+     "second model",
+     "Rs. 11,100"
+    ]
+   ]
+  },
+  {
+   "file": "LF-503",
+   "layout": "N",
+   "scan": false,
+   "field": "application.years_in_business",
+   "status": "single",
+   "read": 14,
+   "true": 14,
+   "why": "Only one reader found this",
+   "said": [
+    [
+     "second model",
+     "14"
+    ]
+   ]
+  },
+  {
+   "file": "LF-503",
+   "layout": "N",
+   "scan": false,
+   "field": "bank_statement.business_name",
+   "status": "no document",
+   "read": null,
+   "true": "Sahyadri Plastics Pvt Ltd",
+   "why": null,
+   "said": []
+  },
+  {
+   "file": "LF-503",
+   "layout": "N",
+   "scan": false,
+   "field": "bank_statement.period_from",
+   "status": "no document",
+   "read": null,
+   "true": "2026-06-01",
+   "why": null,
+   "said": []
+  },
+  {
+   "file": "LF-503",
+   "layout": "N",
+   "scan": false,
+   "field": "bank_statement.period_to",
+   "status": "no document",
+   "read": null,
+   "true": "2026-11-30",
+   "why": null,
+   "said": []
+  },
+  {
+   "file": "LF-503",
+   "layout": "N",
+   "scan": false,
+   "field": "gst_summary.business_name",
+   "status": "agreed",
+   "read": "Sahyadri Plastics Pvt Ltd",
+   "true": "Sahyadri Plastics Pvt Ltd",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "Sahyadri Plastics Pvt Ltd"
+    ],
+    [
+     "second model",
+     "Sahyadri Plastics Pvt Ltd"
+    ]
+   ]
+  },
+  {
+   "file": "LF-503",
+   "layout": "N",
+   "scan": false,
+   "field": "gst_summary.gstin",
+   "status": "agreed",
+   "read": "29BRMCT4922S1Z1",
+   "true": "29BRMCT4922S1Z1",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "29BRMCT4922S1Z1"
+    ],
+    [
+     "second model",
+     "29BRMCT4922S1Z1"
+    ]
+   ]
+  },
+  {
+   "file": "LF-503",
+   "layout": "N",
+   "scan": false,
+   "field": "gst_summary.turnover",
+   "status": "agreed",
+   "read": 12718800.0,
+   "true": 12718800,
+   "why": null,
+   "said": [
+    [
+     "model",
+     "1,27,18,800"
+    ],
+    [
+     "second model",
+     "1,27,18,800"
+    ]
+   ]
+  },
+  {
+   "file": "LF-503",
+   "layout": "N",
+   "scan": false,
+   "field": "financials.business_name",
+   "status": "agreed",
+   "read": "Sahyadri Plastics Pvt Ltd",
+   "true": "Sahyadri Plastics Pvt Ltd",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "Sahyadri Plastics Pvt Ltd"
+    ],
+    [
+     "second model",
+     "Sahyadri Plastics Pvt Ltd"
+    ]
+   ]
+  },
+  {
+   "file": "LF-503",
+   "layout": "N",
+   "scan": false,
+   "field": "financials.sales",
+   "status": "unproven",
+   "read": 12809800.0,
+   "true": 12809800,
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "said": [
+    [
+     "column",
+     "1,28,09,800"
+    ],
+    [
+     "model",
+     "1,28,09,800"
+    ],
+    [
+     "second model",
+     "1,28,09,800"
+    ]
+   ]
+  },
+  {
+   "file": "LF-503",
+   "layout": "N",
+   "scan": false,
+   "field": "financials.net_profit",
+   "status": "unproven",
+   "read": 411100.0,
+   "true": 411100,
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "said": [
+    [
+     "model",
+     "4,11,100"
+    ],
+    [
+     "second model",
+     "4,11,100"
+    ]
+   ]
+  },
+  {
+   "file": "LF-503",
+   "layout": "N",
+   "scan": false,
+   "field": "financials.depreciation",
+   "status": "unproven",
+   "read": 133400.0,
+   "true": 133400,
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "said": [
+    [
+     "column",
+     "1,33,400"
+    ],
+    [
+     "model",
+     "1,33,400"
+    ],
+    [
+     "second model",
+     "1,33,400"
+    ]
+   ]
+  },
+  {
+   "file": "LF-503",
+   "layout": "N",
+   "scan": false,
+   "field": "financials.interest",
+   "status": "unproven",
+   "read": 68200.0,
+   "true": 68200,
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "said": [
+    [
+     "column",
+     "68,200"
+    ],
+    [
+     "model",
+     "68,200"
+    ],
+    [
+     "second model",
+     "68,200"
+    ]
+   ]
+  },
+  {
+   "file": "LF-503",
+   "layout": "N",
+   "scan": false,
+   "field": "credit_report.business_name",
+   "status": "agreed",
+   "read": "Sahyadri Plastics Pvt Ltd",
+   "true": "Sahyadri Plastics Pvt Ltd",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "Sahyadri Plastics Pvt Ltd"
+    ],
+    [
+     "second model",
+     "Sahyadri Plastics Pvt Ltd"
+    ]
+   ]
+  },
+  {
+   "file": "LF-503",
+   "layout": "N",
+   "scan": false,
+   "field": "credit_report.score",
+   "status": "unproven",
+   "read": 762,
+   "true": 762,
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "said": [
+    [
+     "model",
+     "762"
+    ],
+    [
+     "second model",
+     "762"
+    ]
+   ]
+  },
+  {
+   "file": "LF-503",
+   "layout": "N",
+   "scan": false,
+   "field": "credit_report.active_emi",
+   "status": "unproven",
+   "read": 11100.0,
+   "true": 11100,
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "said": [
+    [
+     "model",
+     "Rs. 11,100"
+    ],
+    [
+     "second model",
+     "11,100"
+    ]
+   ]
+  },
+  {
+   "file": "LF-503",
+   "layout": "N",
+   "scan": false,
+   "field": "credit_report.overdue",
+   "status": "unproven",
+   "read": 0.0,
+   "true": 0,
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "said": [
+    [
+     "model",
+     "Rs. 0"
+    ],
+    [
+     "second model",
+     "0"
+    ]
+   ]
+  },
+  {
+   "file": "LF-504",
+   "layout": "N",
+   "scan": false,
+   "field": "application.business_name",
+   "status": "missing",
+   "read": null,
+   "true": "Vistara Engineering Works Enterprises",
+   "why": "A reader gave a value that is not in the document",
+   "said": []
+  },
+  {
+   "file": "LF-504",
+   "layout": "N",
+   "scan": false,
+   "field": "application.pan",
+   "status": "agreed",
+   "read": "UGMFS6747H",
+   "true": "UGMFS6747H",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "UGMFS6747H"
+    ],
+    [
+     "second model",
+     "UGMFS6747H"
+    ]
+   ]
+  },
+  {
+   "file": "LF-504",
+   "layout": "N",
+   "scan": false,
+   "field": "application.gstin",
+   "status": "agreed",
+   "read": "29UGMFS6747H1Z2",
+   "true": "29UGMFS6747H1Z2",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "29UGMFS6747H1Z2"
+    ],
+    [
+     "second model",
+     "29UGMFS6747H1Z2"
+    ]
+   ]
+  },
+  {
+   "file": "LF-504",
+   "layout": "N",
+   "scan": false,
+   "field": "application.application_date",
+   "status": "agreed",
+   "read": "2026-12-05",
+   "true": "2026-12-05",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "5th December 2026"
+    ],
+    [
+     "second model",
+     "5th December 2026"
+    ]
+   ]
+  },
+  {
+   "file": "LF-504",
+   "layout": "N",
+   "scan": false,
+   "field": "application.loan_amount",
+   "status": "agreed",
+   "read": 4400000.0,
+   "true": 4400000,
+   "why": null,
+   "said": [
+    [
+     "model",
+     "Rs. 44,00,000"
+    ],
+    [
+     "second model",
+     "Rs. 44,00,000"
+    ]
+   ]
+  },
+  {
+   "file": "LF-504",
+   "layout": "N",
+   "scan": false,
+   "field": "application.tenure_months",
+   "status": "single",
+   "read": 24,
+   "true": 24,
+   "why": "Only one reader found this",
+   "said": [
+    [
+     "second model",
+     "24"
+    ]
+   ]
+  },
+  {
+   "file": "LF-504",
+   "layout": "N",
+   "scan": false,
+   "field": "application.declared_emi",
+   "status": "agreed",
+   "read": 0.0,
+   "true": 0,
+   "why": null,
+   "said": [
+    [
+     "model",
+     "Rs. 0"
+    ],
+    [
+     "second model",
+     "Rs. 0"
+    ]
+   ]
+  },
+  {
+   "file": "LF-504",
+   "layout": "N",
+   "scan": false,
+   "field": "application.years_in_business",
+   "status": "single",
+   "read": 10,
+   "true": 10,
+   "why": "Only one reader found this",
+   "said": [
+    [
+     "second model",
+     "10"
+    ]
+   ]
+  },
+  {
+   "file": "LF-504",
+   "layout": "N",
+   "scan": false,
+   "field": "bank_statement.business_name",
+   "status": "no document",
+   "read": null,
+   "true": "Vistara Engineering Works Enterprises",
+   "why": null,
+   "said": []
+  },
+  {
+   "file": "LF-504",
+   "layout": "N",
+   "scan": false,
+   "field": "bank_statement.period_from",
+   "status": "no document",
+   "read": null,
+   "true": "2026-06-01",
+   "why": null,
+   "said": []
+  },
+  {
+   "file": "LF-504",
+   "layout": "N",
+   "scan": false,
+   "field": "bank_statement.period_to",
+   "status": "no document",
+   "read": null,
+   "true": "2026-11-30",
+   "why": null,
+   "said": []
+  },
+  {
+   "file": "LF-504",
+   "layout": "N",
+   "scan": false,
+   "field": "gst_summary.business_name",
+   "status": "agreed",
+   "read": "Vistara Engineering Works Enterprises",
+   "true": "Vistara Engineering Works Enterprises",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "Vistara Engineering Works Enterprises"
+    ],
+    [
+     "second model",
+     "Vistara Engineering Works Enterprises"
+    ]
+   ]
+  },
+  {
+   "file": "LF-504",
+   "layout": "N",
+   "scan": false,
+   "field": "gst_summary.gstin",
+   "status": "agreed",
+   "read": "29UGMFS6747H1Z2",
+   "true": "29UGMFS6747H1Z2",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "29UGMFS6747H1Z2"
+    ],
+    [
+     "second model",
+     "29UGMFS6747H1Z2"
+    ]
+   ]
+  },
+  {
+   "file": "LF-504",
+   "layout": "N",
+   "scan": false,
+   "field": "gst_summary.turnover",
+   "status": "agreed",
+   "read": 36078000.0,
+   "true": 36078000,
+   "why": null,
+   "said": [
+    [
+     "model",
+     "Rs. 3,60,78,000"
+    ],
+    [
+     "second model",
+     "3,60,78,000"
+    ]
+   ]
+  },
+  {
+   "file": "LF-504",
+   "layout": "N",
+   "scan": false,
+   "field": "financials.business_name",
+   "status": "agreed",
+   "read": "Vistara Engineering Works Enterprises",
+   "true": "Vistara Engineering Works Enterprises",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "Vistara Engineering Works Enterprises"
+    ],
+    [
+     "second model",
+     "Vistara Engineering Works Enterprises"
+    ]
+   ]
+  },
+  {
+   "file": "LF-504",
+   "layout": "N",
+   "scan": false,
+   "field": "financials.sales",
+   "status": "unproven",
+   "read": 36452200.0,
+   "true": 36452200,
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "said": [
+    [
+     "column",
+     "3,64,52,200"
+    ],
+    [
+     "model",
+     "3,64,52,200"
+    ],
+    [
+     "second model",
+     "3,64,52,200"
+    ]
+   ]
+  },
+  {
+   "file": "LF-504",
+   "layout": "N",
+   "scan": false,
+   "field": "financials.net_profit",
+   "status": "unproven",
+   "read": 3508500.0,
+   "true": 3508500,
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "said": [
+    [
+     "model",
+     "35,08,500"
+    ],
+    [
+     "second model",
+     "35,08,500"
+    ]
+   ]
+  },
+  {
+   "file": "LF-504",
+   "layout": "N",
+   "scan": false,
+   "field": "financials.depreciation",
+   "status": "unproven",
+   "read": 757400.0,
+   "true": 757400,
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "said": [
+    [
+     "column",
+     "7,57,400"
+    ],
+    [
+     "model",
+     "7,57,400"
+    ],
+    [
+     "second model",
+     "7,57,400"
+    ]
+   ]
+  },
+  {
+   "file": "LF-504",
+   "layout": "N",
+   "scan": false,
+   "field": "financials.interest",
+   "status": "unproven",
+   "read": 388300.0,
+   "true": 388300,
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "said": [
+    [
+     "column",
+     "3,88,300"
+    ],
+    [
+     "model",
+     "3,88,300"
+    ],
+    [
+     "second model",
+     "3,88,300"
+    ]
+   ]
+  },
+  {
+   "file": "LF-504",
+   "layout": "N",
+   "scan": true,
+   "field": "credit_report.business_name",
+   "status": "missing",
+   "read": null,
+   "true": "Vistara Engineering Works Enterprises",
+   "why": "A reader gave a value that is not in the document",
+   "said": []
+  },
+  {
+   "file": "LF-504",
+   "layout": "N",
+   "scan": true,
+   "field": "credit_report.score",
+   "status": "missing",
+   "read": null,
+   "true": 730,
+   "why": "A reader gave a value that is not in the document",
+   "said": []
+  },
+  {
+   "file": "LF-504",
+   "layout": "N",
+   "scan": true,
+   "field": "credit_report.active_emi",
+   "status": "unproven",
+   "read": 48600.0,
+   "true": 48600,
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "said": [
+    [
+     "model",
+     "Rs.48,600"
+    ],
+    [
+     "second model",
+     "48,600"
+    ]
+   ]
+  },
+  {
+   "file": "LF-504",
+   "layout": "N",
+   "scan": true,
+   "field": "credit_report.overdue",
+   "status": "missing",
+   "read": null,
+   "true": 0,
+   "why": "A reader gave a value that is not in the document",
+   "said": []
+  },
+  {
+   "file": "LF-505",
+   "layout": "O",
+   "scan": false,
+   "field": "application.business_name",
+   "status": "agreed",
+   "read": "Sahyadri Packaging LLP",
+   "true": "Sahyadri Packaging LLP",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "Sahyadri Packaging LLP"
+    ],
+    [
+     "second model",
+     "Sahyadri Packaging LLP"
+    ]
+   ]
+  },
+  {
+   "file": "LF-505",
+   "layout": "O",
+   "scan": false,
+   "field": "application.pan",
+   "status": "agreed",
+   "read": "PAUCG9704W",
+   "true": "PAUCG9704W",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "PAUCG9704W"
+    ],
+    [
+     "second model",
+     "PAUCG9704W"
+    ]
+   ]
+  },
+  {
+   "file": "LF-505",
+   "layout": "O",
+   "scan": false,
+   "field": "application.gstin",
+   "status": "agreed",
+   "read": "29PAUCG9704W1Z8",
+   "true": "29PAUCG9704W1Z8",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "29PAUCG9704W1Z8"
+    ],
+    [
+     "second model",
+     "29PAUCG9704W1Z8"
+    ]
+   ]
+  },
+  {
+   "file": "LF-505",
+   "layout": "O",
+   "scan": false,
+   "field": "application.application_date",
+   "status": "agreed",
+   "read": "2026-12-09",
+   "true": "2026-12-09",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "09/12/2026"
+    ],
+    [
+     "second model",
+     "09/12/2026"
+    ]
+   ]
+  },
+  {
+   "file": "LF-505",
+   "layout": "O",
+   "scan": false,
+   "field": "application.loan_amount",
+   "status": "agreed",
+   "read": 3800000.0,
+   "true": 3800000,
+   "why": null,
+   "said": [
+    [
+     "model",
+     "Rs 38,00,000.00"
+    ],
+    [
+     "second model",
+     "38,00,000.00"
+    ]
+   ]
+  },
+  {
+   "file": "LF-505",
+   "layout": "O",
+   "scan": false,
+   "field": "application.tenure_months",
+   "status": "agreed",
+   "read": 24,
+   "true": 24,
+   "why": null,
+   "said": [
+    [
+     "model",
+     "24"
+    ],
+    [
+     "second model",
+     "24"
+    ]
+   ]
+  },
+  {
+   "file": "LF-505",
+   "layout": "O",
+   "scan": false,
+   "field": "application.declared_emi",
+   "status": "agreed",
+   "read": 41900.0,
+   "true": 41900,
+   "why": null,
+   "said": [
+    [
+     "model",
+     "Rs 41,900.00"
+    ],
+    [
+     "second model",
+     "41,900.00"
+    ]
+   ]
+  },
+  {
+   "file": "LF-505",
+   "layout": "O",
+   "scan": false,
+   "field": "application.years_in_business",
+   "status": "agreed",
+   "read": 4,
+   "true": 4,
+   "why": null,
+   "said": [
+    [
+     "model",
+     "4"
+    ],
+    [
+     "second model",
+     "4"
+    ]
+   ]
+  },
+  {
+   "file": "LF-505",
+   "layout": "O",
+   "scan": false,
+   "field": "bank_statement.business_name",
+   "status": "agreed",
+   "read": "Sahyadri Packaging LLP",
+   "true": "Sahyadri Packaging LLP",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "Sahyadri Packaging LLP"
+    ],
+    [
+     "second model",
+     "Sahyadri Packaging LLP"
+    ]
+   ]
+  },
+  {
+   "file": "LF-505",
+   "layout": "O",
+   "scan": false,
+   "field": "bank_statement.period_from",
+   "status": "agreed",
+   "read": "2026-06-01",
+   "true": "2026-06-01",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "01/06/2026"
+    ],
+    [
+     "second model",
+     "01/06/2026"
+    ]
+   ]
+  },
+  {
+   "file": "LF-505",
+   "layout": "O",
+   "scan": false,
+   "field": "bank_statement.period_to",
+   "status": "agreed",
+   "read": "2026-11-30",
+   "true": "2026-11-30",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "30/11/2026"
+    ],
+    [
+     "second model",
+     "30/11/2026"
+    ]
+   ]
+  },
+  {
+   "file": "LF-505",
+   "layout": "O",
+   "scan": false,
+   "field": "gst_summary.business_name",
+   "status": "agreed",
+   "read": "Sahyadri Packaging LLP",
+   "true": "Sahyadri Packaging LLP",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "Sahyadri Packaging LLP"
+    ],
+    [
+     "second model",
+     "Sahyadri Packaging LLP"
+    ]
+   ]
+  },
+  {
+   "file": "LF-505",
+   "layout": "O",
+   "scan": false,
+   "field": "gst_summary.gstin",
+   "status": "agreed",
+   "read": "29PAUCG9704W1Z8",
+   "true": "29PAUCG9704W1Z8",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "29PAUCG9704W1Z8"
+    ],
+    [
+     "second model",
+     "29PAUCG9704W1Z8"
+    ]
+   ]
+  },
+  {
+   "file": "LF-505",
+   "layout": "O",
+   "scan": false,
+   "field": "gst_summary.turnover",
+   "status": "agreed",
+   "read": 34895000.0,
+   "true": 34895000,
+   "why": null,
+   "said": [
+    [
+     "model",
+     "Rs 3,48,95,000.00"
+    ],
+    [
+     "second model",
+     "Rs 3,48,95,000.00"
+    ]
+   ]
+  },
+  {
+   "file": "LF-505",
+   "layout": "O",
+   "scan": false,
+   "field": "financials.business_name",
+   "status": "agreed",
+   "read": "Sahyadri Packaging LLP",
+   "true": "Sahyadri Packaging LLP",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "Sahyadri Packaging LLP"
+    ],
+    [
+     "second model",
+     "Sahyadri Packaging LLP"
+    ]
+   ]
+  },
+  {
+   "file": "LF-505",
+   "layout": "O",
+   "scan": false,
+   "field": "financials.sales",
+   "status": "unproven",
+   "read": 34917000.0,
+   "true": 34917000,
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "said": [
+    [
+     "column",
+     "349.17"
+    ],
+    [
+     "model",
+     "349.17"
+    ]
+   ]
+  },
+  {
+   "file": "LF-505",
+   "layout": "O",
+   "scan": false,
+   "field": "financials.net_profit",
+   "status": "unproven",
+   "read": 2942000.0,
+   "true": 2942000,
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "said": [
+    [
+     "column",
+     "29.42"
+    ],
+    [
+     "model",
+     "29.42"
+    ],
+    [
+     "second model",
+     "29.42"
+    ]
+   ]
+  },
+  {
+   "file": "LF-505",
+   "layout": "O",
+   "scan": false,
+   "field": "financials.depreciation",
+   "status": "unproven",
+   "read": 452000.0,
+   "true": 452000,
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "said": [
+    [
+     "column",
+     "4.52"
+    ],
+    [
+     "model",
+     "4.52"
+    ],
+    [
+     "second model",
+     "4.52"
+    ]
+   ]
+  },
+  {
+   "file": "LF-505",
+   "layout": "O",
+   "scan": false,
+   "field": "financials.interest",
+   "status": "unproven",
+   "read": 614000.0,
+   "true": 614000,
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "said": [
+    [
+     "column",
+     "6.14"
+    ],
+    [
+     "model",
+     "6.14"
+    ],
+    [
+     "second model",
+     "6.14"
+    ]
+   ]
+  },
+  {
+   "file": "LF-505",
+   "layout": "O",
+   "scan": false,
+   "field": "credit_report.business_name",
+   "status": "agreed",
+   "read": "Sahyadri Packaging LLP",
+   "true": "Sahyadri Packaging LLP",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "Sahyadri Packaging LLP"
+    ],
+    [
+     "second model",
+     "Sahyadri Packaging LLP"
+    ]
+   ]
+  },
+  {
+   "file": "LF-505",
+   "layout": "O",
+   "scan": false,
+   "field": "credit_report.score",
+   "status": "unproven",
+   "read": 792,
+   "true": 792,
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "said": [
+    [
+     "model",
+     "792"
+    ],
+    [
+     "second model",
+     "792"
+    ]
+   ]
+  },
+  {
+   "file": "LF-505",
+   "layout": "O",
+   "scan": false,
+   "field": "credit_report.active_emi",
+   "status": "agreed",
+   "read": 41900.0,
+   "true": 41900,
+   "why": null,
+   "said": [
+    [
+     "model",
+     "Rs 41,900.00"
+    ],
+    [
+     "second model",
+     "41,900.00"
+    ]
+   ]
+  },
+  {
+   "file": "LF-505",
+   "layout": "O",
+   "scan": false,
+   "field": "credit_report.overdue",
+   "status": "unproven",
+   "read": 0.0,
+   "true": 0,
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "said": [
+    [
+     "model",
+     "Rs 0.00"
+    ],
+    [
+     "second model",
+     "0.00"
+    ]
+   ]
+  },
+  {
+   "file": "LF-506",
+   "layout": "O",
+   "scan": false,
+   "field": "application.business_name",
+   "status": "agreed",
+   "read": "Kaveri Ceramics LLP",
+   "true": "Kaveri Ceramics LLP",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "Kaveri Ceramics LLP"
+    ],
+    [
+     "second model",
+     "Kaveri Ceramics LLP"
+    ]
+   ]
+  },
+  {
+   "file": "LF-506",
+   "layout": "O",
+   "scan": false,
+   "field": "application.pan",
+   "status": "agreed",
+   "read": "FNYPH8442U",
+   "true": "FNYPH8442U",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "FNYPH8442U"
+    ],
+    [
+     "second model",
+     "FNYPH8442U"
+    ]
+   ]
+  },
+  {
+   "file": "LF-506",
+   "layout": "O",
+   "scan": false,
+   "field": "application.gstin",
+   "status": "agreed",
+   "read": "29FNYPH8442U1Z8",
+   "true": "29FNYPH8442U1Z8",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "29FNYPH8442U1Z8"
+    ],
+    [
+     "second model",
+     "29FNYPH8442U1Z8"
+    ]
+   ]
+  },
+  {
+   "file": "LF-506",
+   "layout": "O",
+   "scan": false,
+   "field": "application.application_date",
+   "status": "agreed",
+   "read": "2026-12-04",
+   "true": "2026-12-04",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "04/12/2026"
+    ],
+    [
+     "second model",
+     "04/12/2026"
+    ]
+   ]
+  },
+  {
+   "file": "LF-506",
+   "layout": "O",
+   "scan": false,
+   "field": "application.loan_amount",
+   "status": "agreed",
+   "read": 3000000.0,
+   "true": 3000000,
+   "why": null,
+   "said": [
+    [
+     "model",
+     "Rs 30,00,000.00"
+    ],
+    [
+     "second model",
+     "30,00,000.00"
+    ]
+   ]
+  },
+  {
+   "file": "LF-506",
+   "layout": "O",
+   "scan": false,
+   "field": "application.tenure_months",
+   "status": "agreed",
+   "read": 36,
+   "true": 36,
+   "why": null,
+   "said": [
+    [
+     "model",
+     "36"
+    ],
+    [
+     "second model",
+     "36"
+    ]
+   ]
+  },
+  {
+   "file": "LF-506",
+   "layout": "O",
+   "scan": false,
+   "field": "application.declared_emi",
+   "status": "agreed",
+   "read": 27800.0,
+   "true": 27800,
+   "why": null,
+   "said": [
+    [
+     "model",
+     "Rs 27,800.00"
+    ],
+    [
+     "second model",
+     "27,800.00"
+    ]
+   ]
+  },
+  {
+   "file": "LF-506",
+   "layout": "O",
+   "scan": false,
+   "field": "application.years_in_business",
+   "status": "agreed",
+   "read": 9,
+   "true": 9,
+   "why": null,
+   "said": [
+    [
+     "model",
+     "9"
+    ],
+    [
+     "second model",
+     "9"
+    ]
+   ]
+  },
+  {
+   "file": "LF-506",
+   "layout": "O",
+   "scan": false,
+   "field": "bank_statement.business_name",
+   "status": "agreed",
+   "read": "Kaveri Ceramics LLP",
+   "true": "Kaveri Ceramics LLP",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "Kaveri Ceramics LLP"
+    ],
+    [
+     "second model",
+     "Kaveri Ceramics LLP"
+    ]
+   ]
+  },
+  {
+   "file": "LF-506",
+   "layout": "O",
+   "scan": false,
+   "field": "bank_statement.period_from",
+   "status": "agreed",
+   "read": "2026-06-01",
+   "true": "2026-06-01",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "01/06/2026"
+    ],
+    [
+     "second model",
+     "01/06/2026"
+    ]
+   ]
+  },
+  {
+   "file": "LF-506",
+   "layout": "O",
+   "scan": false,
+   "field": "bank_statement.period_to",
+   "status": "agreed",
+   "read": "2026-11-30",
+   "true": "2026-11-30",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "30/11/2026"
+    ],
+    [
+     "second model",
+     "30/11/2026"
+    ]
+   ]
+  },
+  {
+   "file": "LF-506",
+   "layout": "O",
+   "scan": false,
+   "field": "gst_summary.business_name",
+   "status": "agreed",
+   "read": "Kaveri Ceramics LLP",
+   "true": "Kaveri Ceramics LLP",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "Kaveri Ceramics LLP"
+    ],
+    [
+     "second model",
+     "Kaveri Ceramics LLP"
+    ]
+   ]
+  },
+  {
+   "file": "LF-506",
+   "layout": "O",
+   "scan": false,
+   "field": "gst_summary.gstin",
+   "status": "agreed",
+   "read": "29FNYPH8442U1Z8",
+   "true": "29FNYPH8442U1Z8",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "29FNYPH8442U1Z8"
+    ],
+    [
+     "second model",
+     "29FNYPH8442U1Z8"
+    ]
+   ]
+  },
+  {
+   "file": "LF-506",
+   "layout": "O",
+   "scan": false,
+   "field": "gst_summary.turnover",
+   "status": "agreed",
+   "read": 20094600.0,
+   "true": 20094600,
+   "why": null,
+   "said": [
+    [
+     "model",
+     "Rs 2,00,94,600.00"
+    ],
+    [
+     "second model",
+     "Rs 2,00,94,600.00"
+    ]
+   ]
+  },
+  {
+   "file": "LF-506",
+   "layout": "O",
+   "scan": true,
+   "field": "financials.business_name",
+   "status": "agreed",
+   "read": "Kaveri Ceramics LLP",
+   "true": "Kaveri Ceramics LLP",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "Kaveri Ceramics LLP"
+    ],
+    [
+     "second model",
+     "Kaveri Ceramics LLP"
+    ]
+   ]
+  },
+  {
+   "file": "LF-506",
+   "layout": "O",
+   "scan": true,
+   "field": "financials.sales",
+   "status": "unproven",
+   "read": 20443000.0,
+   "true": 20443000,
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "said": [
+    [
+     "column",
+     "204.43"
+    ],
+    [
+     "model",
+     "204.43"
+    ]
+   ]
+  },
+  {
+   "file": "LF-506",
+   "layout": "O",
+   "scan": true,
+   "field": "financials.net_profit",
+   "status": "unproven",
+   "read": 1412000.0,
+   "true": 1412000,
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "said": [
+    [
+     "column",
+     "14.12"
+    ],
+    [
+     "model",
+     "14.12"
+    ],
+    [
+     "second model",
+     "14.12"
+    ]
+   ]
+  },
+  {
+   "file": "LF-506",
+   "layout": "O",
+   "scan": true,
+   "field": "financials.depreciation",
+   "status": "unproven",
+   "read": 598000.0,
+   "true": 598000,
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "said": [
+    [
+     "column",
+     "5.98"
+    ],
+    [
+     "model",
+     "5.98"
+    ],
+    [
+     "second model",
+     "5.98"
+    ]
+   ]
+  },
+  {
+   "file": "LF-506",
+   "layout": "O",
+   "scan": true,
+   "field": "financials.interest",
+   "status": "unproven",
+   "read": 346000.0,
+   "true": 346000,
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "said": [
+    [
+     "column",
+     "3.46"
+    ],
+    [
+     "model",
+     "3.46"
+    ],
+    [
+     "second model",
+     "3.46"
+    ]
+   ]
+  },
+  {
+   "file": "LF-506",
+   "layout": "O",
+   "scan": false,
+   "field": "credit_report.business_name",
+   "status": "agreed",
+   "read": "Kaveri Ceramics LLP",
+   "true": "Kaveri Ceramics LLP",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "Kaveri Ceramics LLP"
+    ],
+    [
+     "second model",
+     "Kaveri Ceramics LLP"
+    ]
+   ]
+  },
+  {
+   "file": "LF-506",
+   "layout": "O",
+   "scan": false,
+   "field": "credit_report.score",
+   "status": "unproven",
+   "read": 761,
+   "true": 761,
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "said": [
+    [
+     "model",
+     "761"
+    ],
+    [
+     "second model",
+     "761"
+    ]
+   ]
+  },
+  {
+   "file": "LF-506",
+   "layout": "O",
+   "scan": false,
+   "field": "credit_report.active_emi",
+   "status": "agreed",
+   "read": 27800.0,
+   "true": 27800,
+   "why": null,
+   "said": [
+    [
+     "model",
+     "Rs 27,800.00"
+    ],
+    [
+     "second model",
+     "27,800.00"
+    ]
+   ]
+  },
+  {
+   "file": "LF-506",
+   "layout": "O",
+   "scan": false,
+   "field": "credit_report.overdue",
+   "status": "unproven",
+   "read": 0.0,
+   "true": 0,
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "said": [
+    [
+     "model",
+     "Rs 0.00"
+    ],
+    [
+     "second model",
+     "0.00"
+    ]
+   ]
+  },
+  {
+   "file": "LF-507",
+   "layout": "P",
+   "scan": true,
+   "field": "application.business_name",
+   "status": "agreed",
+   "read": "Deccan EngineeringWorksEnterprises",
+   "true": "Deccan Engineering Works Enterprises",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "Deccan EngineeringWorksEnterprises"
+    ],
+    [
+     "second model",
+     "Deccan EngineeringWorksEnterprises"
+    ]
+   ]
+  },
+  {
+   "file": "LF-507",
+   "layout": "P",
+   "scan": true,
+   "field": "application.pan",
+   "status": "agreed",
+   "read": "GMWCR5304W",
+   "true": "GMWCR5304W",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "GMWCR5304W"
+    ],
+    [
+     "second model",
+     "GMWCR5304W"
+    ]
+   ]
+  },
+  {
+   "file": "LF-507",
+   "layout": "P",
+   "scan": true,
+   "field": "application.gstin",
+   "status": "single",
+   "read": "INR1500000",
+   "true": "29GMWCR5304W1Z1",
+   "why": "Only one reader found this",
+   "said": [
+    [
+     "second model",
+     "INR15,00,000"
+    ]
+   ]
+  },
+  {
+   "file": "LF-507",
+   "layout": "P",
+   "scan": true,
+   "field": "application.application_date",
+   "status": "missing",
+   "read": null,
+   "true": "2026-12-05",
+   "why": "A reader gave a value that is not in the document",
+   "said": []
+  },
+  {
+   "file": "LF-507",
+   "layout": "P",
+   "scan": true,
+   "field": "application.loan_amount",
+   "status": "single",
+   "read": 1500000.0,
+   "true": 1500000,
+   "why": "Only one reader found this",
+   "said": [
+    [
+     "model",
+     "INR15,00,000"
+    ]
+   ]
+  },
+  {
+   "file": "LF-507",
+   "layout": "P",
+   "scan": true,
+   "field": "application.tenure_months",
+   "status": "conflict",
+   "read": null,
+   "true": 24,
+   "why": "Readers disagree: 24 or 21",
+   "said": [
+    [
+     "model",
+     "24"
+    ],
+    [
+     "second model",
+     "21"
+    ]
+   ]
+  },
+  {
+   "file": "LF-507",
+   "layout": "P",
+   "scan": true,
+   "field": "application.declared_emi",
+   "status": "single",
+   "read": 9600.0,
+   "true": 9600,
+   "why": "Only one reader found this",
+   "said": [
+    [
+     "model",
+     "INR9,600"
+    ]
+   ]
+  },
+  {
+   "file": "LF-507",
+   "layout": "P",
+   "scan": true,
+   "field": "application.years_in_business",
+   "status": "single",
+   "read": 21,
+   "true": 21,
+   "why": "Only one reader found this",
+   "said": [
+    [
+     "model",
+     "21"
+    ]
+   ]
+  },
+  {
+   "file": "LF-507",
+   "layout": "P",
+   "scan": false,
+   "field": "bank_statement.business_name",
+   "status": "no document",
+   "read": null,
+   "true": "Deccan Engineering Works Enterprises",
+   "why": null,
+   "said": []
+  },
+  {
+   "file": "LF-507",
+   "layout": "P",
+   "scan": false,
+   "field": "bank_statement.period_from",
+   "status": "no document",
+   "read": null,
+   "true": "2026-06-01",
+   "why": null,
+   "said": []
+  },
+  {
+   "file": "LF-507",
+   "layout": "P",
+   "scan": false,
+   "field": "bank_statement.period_to",
+   "status": "no document",
+   "read": null,
+   "true": "2026-11-30",
+   "why": null,
+   "said": []
+  },
+  {
+   "file": "LF-507",
+   "layout": "P",
+   "scan": false,
+   "field": "gst_summary.business_name",
+   "status": "agreed",
+   "read": "Deccan Engineering Works Enterprises",
+   "true": "Deccan Engineering Works Enterprises",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "Deccan Engineering Works Enterprises"
+    ],
+    [
+     "second model",
+     "Deccan Engineering Works Enterprises"
+    ]
+   ]
+  },
+  {
+   "file": "LF-507",
+   "layout": "P",
+   "scan": false,
+   "field": "gst_summary.gstin",
+   "status": "agreed",
+   "read": "29GMWCR5304W1Z1",
+   "true": "29GMWCR5304W1Z1",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "29GMWCR5304W1Z1"
+    ],
+    [
+     "second model",
+     "29GMWCR5304W1Z1"
+    ]
+   ]
+  },
+  {
+   "file": "LF-507",
+   "layout": "P",
+   "scan": false,
+   "field": "gst_summary.turnover",
+   "status": "conflict",
+   "read": null,
+   "true": 11351700,
+   "why": "Readers disagree: INR 1,33,95,006 or INR 1,13,51,700",
+   "said": [
+    [
+     "model",
+     "INR 1,33,95,006"
+    ],
+    [
+     "second model",
+     "INR 1,13,51,700"
+    ]
+   ]
+  },
+  {
+   "file": "LF-507",
+   "layout": "P",
+   "scan": false,
+   "field": "financials.business_name",
+   "status": "agreed",
+   "read": "Deccan Engineering Works Enterprises",
+   "true": "Deccan Engineering Works Enterprises",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "Deccan Engineering Works Enterprises"
+    ],
+    [
+     "second model",
+     "Deccan Engineering Works Enterprises"
+    ]
+   ]
+  },
+  {
+   "file": "LF-507",
+   "layout": "P",
+   "scan": false,
+   "field": "financials.sales",
+   "status": "conflict",
+   "read": null,
+   "true": 11618000,
+   "why": "Readers disagree: INR 1,16,18,000 or INR 98,43,742",
+   "said": [
+    [
+     "model",
+     "INR 1,16,18,000"
+    ],
+    [
+     "second model",
+     "INR 98,43,742"
+    ]
+   ]
+  },
+  {
+   "file": "LF-507",
+   "layout": "P",
+   "scan": false,
+   "field": "financials.net_profit",
+   "status": "conflict",
+   "read": null,
+   "true": 1188100,
+   "why": "Readers disagree: INR 11,88,100 or INR 1,05,800",
+   "said": [
+    [
+     "model",
+     "INR 11,88,100"
+    ],
+    [
+     "second model",
+     "INR 1,05,800"
+    ]
+   ]
+  },
+  {
+   "file": "LF-507",
+   "layout": "P",
+   "scan": false,
+   "field": "financials.depreciation",
+   "status": "unproven",
+   "read": 356430.0,
+   "true": 170400,
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "said": [
+    [
+     "model",
+     "INR 3,56,430"
+    ],
+    [
+     "second model",
+     "INR 3,56,430"
+    ]
+   ]
+  },
+  {
+   "file": "LF-507",
+   "layout": "P",
+   "scan": false,
+   "field": "financials.interest",
+   "status": "conflict",
+   "read": null,
+   "true": 105800,
+   "why": "Readers disagree: INR 15,44,530 or INR 1,70,400",
+   "said": [
+    [
+     "model",
+     "INR 15,44,530"
+    ],
+    [
+     "second model",
+     "INR 1,70,400"
+    ]
+   ]
+  },
+  {
+   "file": "LF-507",
+   "layout": "P",
+   "scan": false,
+   "field": "credit_report.business_name",
+   "status": "agreed",
+   "read": "Deccan Engineering Works Enterprises",
+   "true": "Deccan Engineering Works Enterprises",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "Deccan Engineering Works Enterprises"
+    ],
+    [
+     "second model",
+     "Deccan Engineering Works Enterprises"
+    ]
+   ]
+  },
+  {
+   "file": "LF-507",
+   "layout": "P",
+   "scan": false,
+   "field": "credit_report.score",
+   "status": "conflict",
+   "read": null,
+   "true": 752,
+   "why": "Readers disagree: 752 or 2,01,600",
+   "said": [
+    [
+     "model",
+     "752"
+    ],
+    [
+     "second model",
+     "2,01,600"
+    ]
+   ]
+  },
+  {
+   "file": "LF-507",
+   "layout": "P",
+   "scan": false,
+   "field": "credit_report.active_emi",
+   "status": "conflict",
+   "read": null,
+   "true": 9600,
+   "why": "Readers disagree: INR 22,700 or INR 9,600",
+   "said": [
+    [
+     "model",
+     "INR 22,700"
+    ],
+    [
+     "second model",
+     "INR 9,600"
+    ]
+   ]
+  },
+  {
+   "file": "LF-507",
+   "layout": "P",
+   "scan": false,
+   "field": "credit_report.overdue",
+   "status": "single",
+   "read": 9600.0,
+   "true": 22700,
+   "why": "Only one reader found this",
+   "said": [
+    [
+     "model",
+     "INR 9,600"
+    ]
+   ]
+  },
+  {
+   "file": "LF-508",
+   "layout": "P",
+   "scan": false,
+   "field": "application.business_name",
+   "status": "agreed",
+   "read": "Hemavati Engineering Works LLP",
+   "true": "Hemavati Engineering Works LLP",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "Hemavati Engineering Works LLP"
+    ],
+    [
+     "second model",
+     "Hemavati Engineering Works LLP"
+    ]
+   ]
+  },
+  {
+   "file": "LF-508",
+   "layout": "P",
+   "scan": false,
+   "field": "application.pan",
+   "status": "agreed",
+   "read": "DNWCB1353K",
+   "true": "DNWCB1353K",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "DNWCB1353K"
+    ],
+    [
+     "second model",
+     "DNWCB1353K"
+    ]
+   ]
+  },
+  {
+   "file": "LF-508",
+   "layout": "P",
+   "scan": false,
+   "field": "application.gstin",
+   "status": "agreed",
+   "read": "29DNWCB1353K1Z7",
+   "true": "29DNWCB1353K1Z7",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "29DNWCB1353K1Z7"
+    ],
+    [
+     "second model",
+     "29DNWCB1353K1Z7"
+    ]
+   ]
+  },
+  {
+   "file": "LF-508",
+   "layout": "P",
+   "scan": false,
+   "field": "application.application_date",
+   "status": "agreed",
+   "read": "2026-12-17",
+   "true": "2026-12-17",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "17 Dec 2026"
+    ],
+    [
+     "second model",
+     "17 Dec 2026"
+    ]
+   ]
+  },
+  {
+   "file": "LF-508",
+   "layout": "P",
+   "scan": false,
+   "field": "application.loan_amount",
+   "status": "agreed",
+   "read": 3600000.0,
+   "true": 3600000,
+   "why": null,
+   "said": [
+    [
+     "model",
+     "INR 36,00,000"
+    ],
+    [
+     "second model",
+     "INR 36,00,000"
+    ]
+   ]
+  },
+  {
+   "file": "LF-508",
+   "layout": "P",
+   "scan": false,
+   "field": "application.tenure_months",
+   "status": "conflict",
+   "read": null,
+   "true": 48,
+   "why": "Readers disagree: 48 or 14",
+   "said": [
+    [
+     "model",
+     "48"
+    ],
+    [
+     "second model",
+     "14"
+    ]
+   ]
+  },
+  {
+   "file": "LF-508",
+   "layout": "P",
+   "scan": false,
+   "field": "application.declared_emi",
+   "status": "single",
+   "read": 53800.0,
+   "true": 53800,
+   "why": "Only one reader found this",
+   "said": [
+    [
+     "model",
+     "INR 53,800"
+    ]
+   ]
+  },
+  {
+   "file": "LF-508",
+   "layout": "P",
+   "scan": false,
+   "field": "application.years_in_business",
+   "status": "single",
+   "read": 14,
+   "true": 14,
+   "why": "Only one reader found this",
+   "said": [
+    [
+     "model",
+     "14"
+    ]
+   ]
+  },
+  {
+   "file": "LF-508",
+   "layout": "P",
+   "scan": false,
+   "field": "bank_statement.business_name",
+   "status": "no document",
+   "read": null,
+   "true": "Hemavati Engineering Works LLP",
+   "why": null,
+   "said": []
+  },
+  {
+   "file": "LF-508",
+   "layout": "P",
+   "scan": false,
+   "field": "bank_statement.period_from",
+   "status": "no document",
+   "read": null,
+   "true": "2026-06-01",
+   "why": null,
+   "said": []
+  },
+  {
+   "file": "LF-508",
+   "layout": "P",
+   "scan": false,
+   "field": "bank_statement.period_to",
+   "status": "no document",
+   "read": null,
+   "true": "2026-11-30",
+   "why": null,
+   "said": []
+  },
+  {
+   "file": "LF-508",
+   "layout": "P",
+   "scan": false,
+   "field": "gst_summary.business_name",
+   "status": "agreed",
+   "read": "Hemavati Engineering Works LLP",
+   "true": "Hemavati Engineering Works LLP",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "Hemavati Engineering Works LLP"
+    ],
+    [
+     "second model",
+     "Hemavati Engineering Works LLP"
+    ]
+   ]
+  },
+  {
+   "file": "LF-508",
+   "layout": "P",
+   "scan": false,
+   "field": "gst_summary.gstin",
+   "status": "agreed",
+   "read": "29DNWCB1353K1Z7",
+   "true": "29DNWCB1353K1Z7",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "29DNWCB1353K1Z7"
+    ],
+    [
+     "second model",
+     "29DNWCB1353K1Z7"
+    ]
+   ]
+  },
+  {
+   "file": "LF-508",
+   "layout": "P",
+   "scan": false,
+   "field": "gst_summary.turnover",
+   "status": "conflict",
+   "read": null,
+   "true": 30986500,
+   "why": "Readers disagree: INR 3,65,64,070 or INR 3,09,86,500",
+   "said": [
+    [
+     "model",
+     "INR 3,65,64,070"
+    ],
+    [
+     "second model",
+     "INR 3,09,86,500"
+    ]
+   ]
+  },
+  {
+   "file": "LF-508",
+   "layout": "P",
+   "scan": false,
+   "field": "financials.business_name",
+   "status": "agreed",
+   "read": "Hemavati Engineering Works LLP",
+   "true": "Hemavati Engineering Works LLP",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "Hemavati Engineering Works LLP"
+    ],
+    [
+     "second model",
+     "Hemavati Engineering Works LLP"
+    ]
+   ]
+  },
+  {
+   "file": "LF-508",
+   "layout": "P",
+   "scan": false,
+   "field": "financials.sales",
+   "status": "unproven",
+   "read": 31389800.0,
+   "true": 31389800,
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "said": [
+    [
+     "model",
+     "INR 3,13,89,800"
+    ],
+    [
+     "second model",
+     "3,13,89,800"
+    ]
+   ]
+  },
+  {
+   "file": "LF-508",
+   "layout": "P",
+   "scan": false,
+   "field": "financials.net_profit",
+   "status": "conflict",
+   "read": null,
+   "true": 3079300,
+   "why": "Readers disagree: INR 1,25,559 or 30,79,300",
+   "said": [
+    [
+     "model",
+     "INR 1,25,559"
+    ],
+    [
+     "second model",
+     "30,79,300"
+    ]
+   ]
+  },
+  {
+   "file": "LF-508",
+   "layout": "P",
+   "scan": false,
+   "field": "financials.depreciation",
+   "status": "unproven",
+   "read": 923790.0,
+   "true": 883300,
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "said": [
+    [
+     "model",
+     "INR 9,23,790"
+    ],
+    [
+     "second model",
+     "9,23,790"
+    ]
+   ]
+  },
+  {
+   "file": "LF-508",
+   "layout": "P",
+   "scan": false,
+   "field": "financials.interest",
+   "status": "conflict",
+   "read": null,
+   "true": 273800,
+   "why": "Readers disagree: INR 40,03,090 or 8,83,300",
+   "said": [
+    [
+     "model",
+     "INR 40,03,090"
+    ],
+    [
+     "second model",
+     "8,83,300"
+    ]
+   ]
+  },
+  {
+   "file": "LF-508",
+   "layout": "P",
+   "scan": false,
+   "field": "credit_report.business_name",
+   "status": "agreed",
+   "read": "Hemavati Engineering Works LLP",
+   "true": "Hemavati Engineering Works LLP",
+   "why": null,
+   "said": [
+    [
+     "model",
+     "Hemavati Engineering Works LLP"
+    ],
+    [
+     "second model",
+     "Hemavati Engineering Works LLP"
+    ]
+   ]
+  },
+  {
+   "file": "LF-508",
+   "layout": "P",
+   "scan": false,
+   "field": "credit_report.score",
+   "status": "conflict",
+   "read": null,
+   "true": 773,
+   "why": "Readers disagree: 773 or 53,800",
+   "said": [
+    [
+     "model",
+     "773"
+    ],
+    [
+     "second model",
+     "53,800"
+    ]
+   ]
+  },
+  {
+   "file": "LF-508",
+   "layout": "P",
+   "scan": false,
+   "field": "credit_report.active_emi",
+   "status": "unproven",
+   "read": 0.0,
+   "true": 53800,
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "said": [
+    [
+     "model",
+     "INR 0"
+    ],
+    [
+     "second model",
+     "0"
+    ]
+   ]
+  },
+  {
+   "file": "LF-508",
+   "layout": "P",
+   "scan": false,
+   "field": "credit_report.overdue",
+   "status": "single",
+   "read": 53800.0,
+   "true": 0,
+   "why": "Only one reader found this",
+   "said": [
+    [
+     "model",
+     "INR 53,800"
+    ]
+   ]
+  }
+ ],
+ "loan_files": [
+  {
+   "file": "LF-501",
+   "scenario": "clean",
+   "layout": "M",
+   "expected": "within_policy",
+   "suggested": "needs_information",
+   "right": false,
+   "problem_found": true,
+   "extra_flags": [
+    "BANK-2",
+    "CAP-1",
+    "DEBT-1",
+    "TURN-1"
+   ],
+   "to_confirm": 8
+  },
+  {
+   "file": "LF-502",
+   "scenario": "pan_mismatch",
+   "layout": "M",
+   "expected": "needs_information",
+   "suggested": "needs_information",
+   "right": true,
+   "problem_found": true,
+   "extra_flags": [
+    "BANK-2",
+    "CAP-1",
+    "DEBT-1",
+    "ID-2",
+    "TURN-1"
+   ],
+   "to_confirm": 8
+  },
+  {
+   "file": "LF-503",
+   "scenario": "low_cover",
+   "layout": "N",
+   "expected": "outside_policy",
+   "suggested": "needs_information",
+   "right": false,
+   "problem_found": true,
+   "extra_flags": [
+    "BANK-1",
+    "BANK-2",
+    "DOC-1",
+    "ID-2",
+    "TURN-1"
+   ],
+   "to_confirm": 10
+  },
+  {
+   "file": "LF-504",
+   "scenario": "undeclared_loan",
+   "layout": "N",
+   "expected": "needs_information",
+   "suggested": "needs_information",
+   "right": true,
+   "problem_found": true,
+   "extra_flags": [
+    "BANK-1",
+    "BANK-2",
+    "DEBT-2",
+    "DEBT-3",
+    "DOC-1",
+    "ID-2",
+    "TURN-1"
+   ],
+   "to_confirm": 11
+  },
+  {
+   "file": "LF-505",
+   "scenario": "clean",
+   "layout": "O",
+   "expected": "within_policy",
+   "suggested": "within_policy",
+   "right": true,
+   "problem_found": true,
+   "extra_flags": [],
+   "to_confirm": 6
+  },
+  {
+   "file": "LF-506",
+   "scenario": "bounces",
+   "layout": "O",
+   "expected": "outside_policy",
+   "suggested": "outside_policy",
+   "right": true,
+   "problem_found": true,
+   "extra_flags": [],
+   "to_confirm": 6
+  },
+  {
+   "file": "LF-507",
+   "scenario": "overdue",
+   "layout": "P",
+   "expected": "outside_policy",
+   "suggested": "needs_information",
+   "right": false,
+   "problem_found": true,
+   "extra_flags": [
+    "BANK-1",
+    "BANK-2",
+    "CAP-1",
+    "CAP-2",
+    "DEBT-1",
+    "DEBT-3",
+    "DOC-1",
+    "ID-1",
+    "TURN-1",
+    "TURN-2"
+   ],
+   "to_confirm": 14
+  },
+  {
+   "file": "LF-508",
+   "scenario": "edited_statement",
+   "layout": "P",
+   "expected": "needs_information",
+   "suggested": "needs_information",
+   "right": true,
+   "problem_found": true,
+   "extra_flags": [
+    "BANK-1",
+    "CAP-1",
+    "CAP-2",
+    "DEBT-2",
+    "DEBT-3",
+    "DOC-1",
+    "TURN-1",
+    "TURN-2"
+   ],
+   "to_confirm": 11
+  }
+ ],
+ "invoice_values": [
+  {
+   "file": "IN-M-clean",
+   "field": "invoice.seller",
+   "status": "agreed",
+   "right": true,
+   "read": "Kaveri Traders Pvt Ltd",
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-M-clean",
+   "field": "invoice.seller_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
+   "true": "29ABCDE1234F1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-M-clean",
+   "field": "invoice.buyer",
+   "status": "agreed",
+   "right": true,
+   "read": "Sample Exports Pvt Ltd",
+   "true": "Sample Exports Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-M-clean",
+   "field": "invoice.buyer_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "27NDAEF1774K1Z2",
+   "true": "27NDAEF1774K1Z2",
+   "why": null
+  },
+  {
+   "file": "IN-M-clean",
+   "field": "invoice.invoice_number",
+   "status": "agreed",
+   "right": true,
+   "read": "INV26271386",
+   "true": "INV/26-27/1386",
+   "why": null
+  },
+  {
+   "file": "IN-M-clean",
+   "field": "invoice.invoice_date",
+   "status": "agreed",
+   "right": true,
+   "read": "2026-10-27",
+   "true": "2026-10-27",
+   "why": null
+  },
+  {
+   "file": "IN-M-clean",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "INR",
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-M-clean",
+   "field": "invoice.subtotal",
+   "status": "agreed",
+   "right": true,
+   "read": 193694.17,
+   "true": 193694.17,
+   "why": null
+  },
+  {
+   "file": "IN-M-clean",
+   "field": "invoice.tax",
+   "status": "agreed",
+   "right": true,
+   "read": 34864.96,
+   "true": 34864.96,
+   "why": null
+  },
+  {
+   "file": "IN-M-clean",
+   "field": "invoice.total",
+   "status": "agreed",
+   "right": true,
+   "read": 228559.13,
+   "true": 228559.13,
+   "why": null
+  },
+  {
+   "file": "IN-M-long",
+   "field": "invoice.seller",
+   "status": "agreed",
+   "right": true,
+   "read": "Kaveri Traders Pvt Ltd",
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-M-long",
+   "field": "invoice.seller_gstin",
+   "status": "conflict",
+   "right": false,
+   "read": null,
+   "true": "29ABCDE1234F1Z5",
+   "why": "Readers disagree: 29ABCDE1234F1Z5 or Kaveri Traders Pvt Ltd 29ABCDE1234F1Z5"
+  },
+  {
+   "file": "IN-M-long",
+   "field": "invoice.buyer",
+   "status": "agreed",
+   "right": true,
+   "read": "Example Stores",
+   "true": "Example Stores",
+   "why": null
+  },
+  {
+   "file": "IN-M-long",
+   "field": "invoice.buyer_gstin",
+   "status": "conflict",
+   "right": false,
+   "read": null,
+   "true": "27NAVSK2787K1Z3",
+   "why": "Readers disagree: 27NAVSK2787K1Z3 or Example Stores 27NAVSK2787K1Z3"
+  },
+  {
+   "file": "IN-M-long",
+   "field": "invoice.invoice_number",
+   "status": "agreed",
+   "right": true,
+   "read": "SB26279126",
+   "true": "SB/26-27/9126",
+   "why": null
+  },
+  {
+   "file": "IN-M-long",
+   "field": "invoice.invoice_date",
+   "status": "agreed",
+   "right": true,
+   "read": "2026-10-29",
+   "true": "2026-10-29",
+   "why": null
+  },
+  {
+   "file": "IN-M-long",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "INR",
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-M-long",
+   "field": "invoice.subtotal",
+   "status": "agreed",
+   "right": true,
+   "read": 1059620.45,
+   "true": 1059620.45,
+   "why": null
+  },
+  {
+   "file": "IN-M-long",
+   "field": "invoice.tax",
+   "status": "agreed",
+   "right": true,
+   "read": 190731.68,
+   "true": 190731.68,
+   "why": null
+  },
+  {
+   "file": "IN-M-long",
+   "field": "invoice.total",
+   "status": "agreed",
+   "right": true,
+   "read": 1250352.13,
+   "true": 1250352.13,
+   "why": null
+  },
+  {
+   "file": "IN-M-wrong_total",
+   "field": "invoice.seller",
+   "status": "agreed",
+   "right": true,
+   "read": "Kaveri Traders Pvt Ltd",
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-M-wrong_total",
+   "field": "invoice.seller_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
+   "true": "29ABCDE1234F1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-M-wrong_total",
+   "field": "invoice.buyer",
+   "status": "agreed",
+   "right": true,
+   "read": "Sample Exports Pvt Ltd",
+   "true": "Sample Exports Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-M-wrong_total",
+   "field": "invoice.buyer_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "27BHHWL4209K1Z6",
+   "true": "27BHHWL4209K1Z6",
+   "why": null
+  },
+  {
+   "file": "IN-M-wrong_total",
+   "field": "invoice.invoice_number",
+   "status": "agreed",
+   "right": true,
+   "read": "SB26277424",
+   "true": "SB/26-27/7424",
+   "why": null
+  },
+  {
+   "file": "IN-M-wrong_total",
+   "field": "invoice.invoice_date",
+   "status": "agreed",
+   "right": true,
+   "read": "2026-11-25",
+   "true": "2026-11-25",
+   "why": null
+  },
+  {
+   "file": "IN-M-wrong_total",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "INR",
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-M-wrong_total",
+   "field": "invoice.subtotal",
+   "status": "unproven",
+   "right": true,
+   "read": 157613.34,
+   "true": 157613.34,
+   "why": "Readers agree, but subtotal and tax do not add up to the total on this page"
+  },
+  {
+   "file": "IN-M-wrong_total",
+   "field": "invoice.tax",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 28370.4,
+   "why": "A reader gave a value that is not in the document"
+  },
+  {
+   "file": "IN-M-wrong_total",
+   "field": "invoice.total",
+   "status": "unproven",
+   "right": true,
+   "read": 194983.74,
+   "true": 194983.74,
+   "why": "Readers agree, but subtotal and tax do not add up to the total on this page"
+  },
+  {
+   "file": "IN-M-foreign",
+   "field": "invoice.seller",
+   "status": "agreed",
+   "right": true,
+   "read": "Kaveri Traders Pvt Ltd",
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-M-foreign",
+   "field": "invoice.seller_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
+   "true": "29ABCDE1234F1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-M-foreign",
+   "field": "invoice.buyer",
+   "status": "agreed",
+   "right": true,
+   "read": "Sample Exports Pvt Ltd",
+   "true": "Sample Exports Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-M-foreign",
+   "field": "invoice.buyer_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "27DCLEG9993K1Z7",
+   "true": "27DCLEG9993K1Z7",
+   "why": null
+  },
+  {
+   "file": "IN-M-foreign",
+   "field": "invoice.invoice_number",
+   "status": "agreed",
+   "right": true,
+   "read": "KT26274845",
+   "true": "KT/26-27/4845",
+   "why": null
+  },
+  {
+   "file": "IN-M-foreign",
+   "field": "invoice.invoice_date",
+   "status": "agreed",
+   "right": true,
+   "read": "2026-11-29",
+   "true": "2026-11-29",
+   "why": null
+  },
+  {
+   "file": "IN-M-foreign",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "USD",
+   "true": "USD",
+   "why": null
+  },
+  {
+   "file": "IN-M-foreign",
+   "field": "invoice.subtotal",
+   "status": "agreed",
+   "right": true,
+   "read": 169515.16,
+   "true": 169515.16,
+   "why": null
+  },
+  {
+   "file": "IN-M-foreign",
+   "field": "invoice.tax",
+   "status": "agreed",
+   "right": true,
+   "read": 30512.72,
+   "true": 30512.72,
+   "why": null
+  },
+  {
+   "file": "IN-M-foreign",
+   "field": "invoice.total",
+   "status": "agreed",
+   "right": true,
+   "read": 200027.88,
+   "true": 200027.88,
+   "why": null
+  },
+  {
+   "file": "IN-M-scan",
+   "field": "invoice.seller",
+   "status": "agreed",
+   "right": true,
+   "read": "KaveriTradersPvtLtd",
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-M-scan",
+   "field": "invoice.seller_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
+   "true": "29ABCDE1234F1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-M-scan",
+   "field": "invoice.buyer",
+   "status": "agreed",
+   "right": true,
+   "read": "ExampleStores",
+   "true": "Example Stores",
+   "why": null
+  },
+  {
+   "file": "IN-M-scan",
+   "field": "invoice.buyer_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "27BEGSV1790K1Z4",
+   "true": "27BEGSV1790K1Z4",
+   "why": null
+  },
+  {
+   "file": "IN-M-scan",
+   "field": "invoice.invoice_number",
+   "status": "agreed",
+   "right": true,
+   "read": "SB26276353",
+   "true": "SB/26-27/6353",
+   "why": null
+  },
+  {
+   "file": "IN-M-scan",
+   "field": "invoice.invoice_date",
+   "status": "agreed",
+   "right": true,
+   "read": "2026-11-12",
+   "true": "2026-11-12",
+   "why": null
+  },
+  {
+   "file": "IN-M-scan",
+   "field": "invoice.currency",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "INR",
+   "why": "No currency is named on the page"
+  },
+  {
+   "file": "IN-M-scan",
+   "field": "invoice.subtotal",
+   "status": "agreed",
+   "right": true,
+   "read": 113936.02,
+   "true": 113936.02,
+   "why": null
+  },
+  {
+   "file": "IN-M-scan",
+   "field": "invoice.tax",
+   "status": "agreed",
+   "right": true,
+   "read": 20508.48,
+   "true": 20508.48,
+   "why": null
+  },
+  {
+   "file": "IN-M-scan",
+   "field": "invoice.total",
+   "status": "agreed",
+   "right": true,
+   "read": 134444.5,
+   "true": 134444.5,
+   "why": null
+  },
+  {
+   "file": "IN-N-clean",
+   "field": "invoice.seller",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-N-clean",
+   "field": "invoice.seller_gstin",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "29ABCDE1234F1Z5",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-N-clean",
+   "field": "invoice.buyer",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "Example Stores",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-N-clean",
+   "field": "invoice.buyer_gstin",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "27BLUKD5289K1Z3",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-N-clean",
+   "field": "invoice.invoice_number",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "INV/26-27/6386",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-N-clean",
+   "field": "invoice.invoice_date",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "2026-10-13",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-N-clean",
+   "field": "invoice.currency",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-N-clean",
+   "field": "invoice.subtotal",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 87137.88,
+   "why": "Not found"
+  },
+  {
+   "file": "IN-N-clean",
+   "field": "invoice.tax",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 15684.82,
+   "why": "Not found"
+  },
+  {
+   "file": "IN-N-clean",
+   "field": "invoice.total",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 102822.7,
+   "why": "Not found"
+  },
+  {
+   "file": "IN-N-long",
+   "field": "invoice.seller",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-N-long",
+   "field": "invoice.seller_gstin",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "29ABCDE1234F1Z5",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-N-long",
+   "field": "invoice.buyer",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "Example Stores",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-N-long",
+   "field": "invoice.buyer_gstin",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "27CVMHA4280K1Z7",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-N-long",
+   "field": "invoice.invoice_number",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "SB/26-27/462",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-N-long",
+   "field": "invoice.invoice_date",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "2026-10-20",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-N-long",
+   "field": "invoice.currency",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-N-long",
+   "field": "invoice.subtotal",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 1119932.39,
+   "why": "Not found"
+  },
+  {
+   "file": "IN-N-long",
+   "field": "invoice.tax",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 201587.84,
+   "why": "Not found"
+  },
+  {
+   "file": "IN-N-long",
+   "field": "invoice.total",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 1321520.23,
+   "why": "Not found"
+  },
+  {
+   "file": "IN-N-wrong_total",
+   "field": "invoice.seller",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-N-wrong_total",
+   "field": "invoice.seller_gstin",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "29ABCDE1234F1Z5",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-N-wrong_total",
+   "field": "invoice.buyer",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "Example Stores",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-N-wrong_total",
+   "field": "invoice.buyer_gstin",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "27SRRTR4565K1Z6",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-N-wrong_total",
+   "field": "invoice.invoice_number",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "SB/26-27/8271",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-N-wrong_total",
+   "field": "invoice.invoice_date",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "2026-11-10",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-N-wrong_total",
+   "field": "invoice.currency",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-N-wrong_total",
+   "field": "invoice.subtotal",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 111528.27,
+   "why": "Not found"
+  },
+  {
+   "file": "IN-N-wrong_total",
+   "field": "invoice.tax",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 20075.08,
+   "why": "Not found"
+  },
+  {
+   "file": "IN-N-wrong_total",
+   "field": "invoice.total",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 140603.35,
+   "why": "Not found"
+  },
+  {
+   "file": "IN-N-foreign",
+   "field": "invoice.seller",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-N-foreign",
+   "field": "invoice.seller_gstin",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "29ABCDE1234F1Z5",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-N-foreign",
+   "field": "invoice.buyer",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "Example Stores",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-N-foreign",
+   "field": "invoice.buyer_gstin",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "27RQNRL9542K1Z3",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-N-foreign",
+   "field": "invoice.invoice_number",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "KT/26-27/3057",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-N-foreign",
+   "field": "invoice.invoice_date",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "2026-11-28",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-N-foreign",
+   "field": "invoice.currency",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "USD",
+   "why": null
+  },
+  {
+   "file": "IN-N-foreign",
+   "field": "invoice.subtotal",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 66955.98,
+   "why": "Not found"
+  },
+  {
+   "file": "IN-N-foreign",
+   "field": "invoice.tax",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 12052.08,
+   "why": "Not found"
+  },
+  {
+   "file": "IN-N-foreign",
+   "field": "invoice.total",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 79008.06,
+   "why": "Not found"
+  },
+  {
+   "file": "IN-N-scan",
+   "field": "invoice.seller",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-N-scan",
+   "field": "invoice.seller_gstin",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "29ABCDE1234F1Z5",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-N-scan",
+   "field": "invoice.buyer",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "Demo Retail Mart",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-N-scan",
+   "field": "invoice.buyer_gstin",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "27LWGNB2694K1Z2",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-N-scan",
+   "field": "invoice.invoice_number",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "SB/26-27/9555",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-N-scan",
+   "field": "invoice.invoice_date",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "2026-11-24",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-N-scan",
+   "field": "invoice.currency",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-N-scan",
+   "field": "invoice.subtotal",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 250770.81,
+   "why": "Not found"
+  },
+  {
+   "file": "IN-N-scan",
+   "field": "invoice.tax",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 45138.74,
+   "why": "Not found"
+  },
+  {
+   "file": "IN-N-scan",
+   "field": "invoice.total",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 295909.55,
+   "why": "Not found"
+  },
+  {
+   "file": "IN-O-clean",
+   "field": "invoice.seller",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-O-clean",
+   "field": "invoice.seller_gstin",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "29ABCDE1234F1Z5",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-O-clean",
+   "field": "invoice.buyer",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "Example Stores",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-O-clean",
+   "field": "invoice.buyer_gstin",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "27MFJFP3149K1Z8",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-O-clean",
+   "field": "invoice.invoice_number",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "INV/26-27/7869",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-O-clean",
+   "field": "invoice.invoice_date",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "2026-10-04",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-O-clean",
+   "field": "invoice.currency",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-O-clean",
+   "field": "invoice.subtotal",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 75582.42,
+   "why": "Not found"
+  },
+  {
+   "file": "IN-O-clean",
+   "field": "invoice.tax",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 13604.84,
+   "why": "Not found"
+  },
+  {
+   "file": "IN-O-clean",
+   "field": "invoice.total",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 89187.26,
+   "why": "Not found"
+  },
+  {
+   "file": "IN-O-long",
+   "field": "invoice.seller",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-O-long",
+   "field": "invoice.seller_gstin",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "29ABCDE1234F1Z5",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-O-long",
+   "field": "invoice.buyer",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "Trial Wholesale LLP",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-O-long",
+   "field": "invoice.buyer_gstin",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "27DXLYG2063K1Z4",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-O-long",
+   "field": "invoice.invoice_number",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "SB/26-27/6176",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-O-long",
+   "field": "invoice.invoice_date",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "2026-10-06",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-O-long",
+   "field": "invoice.currency",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-O-long",
+   "field": "invoice.subtotal",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 1222490.81,
+   "why": "Not found"
+  },
+  {
+   "file": "IN-O-long",
+   "field": "invoice.tax",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 220048.34,
+   "why": "Not found"
+  },
+  {
+   "file": "IN-O-long",
+   "field": "invoice.total",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 1442539.15,
+   "why": "Not found"
+  },
+  {
+   "file": "IN-O-wrong_total",
+   "field": "invoice.seller",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-O-wrong_total",
+   "field": "invoice.seller_gstin",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "29ABCDE1234F1Z5",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-O-wrong_total",
+   "field": "invoice.buyer",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "Trial Wholesale LLP",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-O-wrong_total",
+   "field": "invoice.buyer_gstin",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "27JCAAV9251K1Z1",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-O-wrong_total",
+   "field": "invoice.invoice_number",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "SB/26-27/8380",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-O-wrong_total",
+   "field": "invoice.invoice_date",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "2026-11-19",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-O-wrong_total",
+   "field": "invoice.currency",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-O-wrong_total",
+   "field": "invoice.subtotal",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 147146.68,
+   "why": "Not found"
+  },
+  {
+   "file": "IN-O-wrong_total",
+   "field": "invoice.tax",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 26486.4,
+   "why": "Not found"
+  },
+  {
+   "file": "IN-O-wrong_total",
+   "field": "invoice.total",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 182633.08,
+   "why": "Not found"
+  },
+  {
+   "file": "IN-O-foreign",
+   "field": "invoice.seller",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-O-foreign",
+   "field": "invoice.seller_gstin",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "29ABCDE1234F1Z5",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-O-foreign",
+   "field": "invoice.buyer",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "Sample Exports Pvt Ltd",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-O-foreign",
+   "field": "invoice.buyer_gstin",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "27BQMQR7040K1Z1",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-O-foreign",
+   "field": "invoice.invoice_number",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "KT/26-27/9894",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-O-foreign",
+   "field": "invoice.invoice_date",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "2026-11-24",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-O-foreign",
+   "field": "invoice.currency",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "USD",
+   "why": null
+  },
+  {
+   "file": "IN-O-foreign",
+   "field": "invoice.subtotal",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 162333.51,
+   "why": "Not found"
+  },
+  {
+   "file": "IN-O-foreign",
+   "field": "invoice.tax",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 29220.04,
+   "why": "Not found"
+  },
+  {
+   "file": "IN-O-foreign",
+   "field": "invoice.total",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 191553.55,
+   "why": "Not found"
+  },
+  {
+   "file": "IN-O-scan",
+   "field": "invoice.seller",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-O-scan",
+   "field": "invoice.seller_gstin",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "29ABCDE1234F1Z5",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-O-scan",
+   "field": "invoice.buyer",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "Demo Retail Mart",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-O-scan",
+   "field": "invoice.buyer_gstin",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "27YXNVJ8758K1Z1",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-O-scan",
+   "field": "invoice.invoice_number",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "KT/26-27/8972",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-O-scan",
+   "field": "invoice.invoice_date",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "2026-10-13",
+   "why": "Not found"
+  },
+  {
+   "file": "IN-O-scan",
+   "field": "invoice.currency",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-O-scan",
+   "field": "invoice.subtotal",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 75623.61,
+   "why": "Not found"
+  },
+  {
+   "file": "IN-O-scan",
+   "field": "invoice.tax",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 13612.24,
+   "why": "Not found"
+  },
+  {
+   "file": "IN-O-scan",
+   "field": "invoice.total",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 89235.85,
+   "why": "Not found"
+  },
+  {
+   "file": "IN-P-clean",
+   "field": "invoice.seller",
+   "status": "agreed",
+   "right": true,
+   "read": "Kaveri Traders Pvt Ltd",
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-P-clean",
+   "field": "invoice.seller_gstin",
+   "status": "conflict",
+   "right": false,
+   "read": null,
+   "true": "29ABCDE1234F1Z5",
+   "why": "Readers disagree: 29ABCDE1234F1Z5 or Kaveri Traders Pvt Ltd 29ABCDE1234F1Z5"
+  },
+  {
+   "file": "IN-P-clean",
+   "field": "invoice.buyer",
+   "status": "agreed",
+   "right": true,
+   "read": "Trial Wholesale LLP",
+   "true": "Trial Wholesale LLP",
+   "why": null
+  },
+  {
+   "file": "IN-P-clean",
+   "field": "invoice.buyer_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "27WTWWG7624K1Z5",
+   "true": "27WTWWG7624K1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-P-clean",
+   "field": "invoice.invoice_number",
+   "status": "agreed",
+   "right": true,
+   "read": "INV26278772",
+   "true": "INV/26-27/8772",
+   "why": null
+  },
+  {
+   "file": "IN-P-clean",
+   "field": "invoice.invoice_date",
+   "status": "agreed",
+   "right": true,
+   "read": "2026-11-08",
+   "true": "2026-11-08",
+   "why": null
+  },
+  {
+   "file": "IN-P-clean",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "INR",
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-P-clean",
+   "field": "invoice.subtotal",
+   "status": "agreed",
+   "right": true,
+   "read": 98329.58,
+   "true": 98329.58,
+   "why": null
+  },
+  {
+   "file": "IN-P-clean",
+   "field": "invoice.tax",
+   "status": "agreed",
+   "right": true,
+   "read": 17699.32,
+   "true": 17699.32,
+   "why": null
+  },
+  {
+   "file": "IN-P-clean",
+   "field": "invoice.total",
+   "status": "agreed",
+   "right": true,
+   "read": 116028.9,
+   "true": 116028.9,
+   "why": null
+  },
+  {
+   "file": "IN-P-long",
+   "field": "invoice.seller",
+   "status": "agreed",
+   "right": true,
+   "read": "Kaveri Traders Pvt Ltd",
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-P-long",
+   "field": "invoice.seller_gstin",
+   "status": "conflict",
+   "right": false,
+   "read": null,
+   "true": "29ABCDE1234F1Z5",
+   "why": "Readers disagree: 29ABCDE1234F1Z5 or Kaveri Traders Pvt Ltd 29ABCDE1234F1Z5"
+  },
+  {
+   "file": "IN-P-long",
+   "field": "invoice.buyer",
+   "status": "agreed",
+   "right": true,
+   "read": "Demo Retail Mart",
+   "true": "Demo Retail Mart",
+   "why": null
+  },
+  {
+   "file": "IN-P-long",
+   "field": "invoice.buyer_gstin",
+   "status": "conflict",
+   "right": false,
+   "read": null,
+   "true": "27XCCSP1391K1Z1",
+   "why": "Readers disagree: 27XCCSP1391K1Z1 or Demo Retail Mart 27XCCSP1391K1Z1"
+  },
+  {
+   "file": "IN-P-long",
+   "field": "invoice.invoice_number",
+   "status": "agreed",
+   "right": true,
+   "read": "INV26277562",
+   "true": "INV/26-27/7562",
+   "why": null
+  },
+  {
+   "file": "IN-P-long",
+   "field": "invoice.invoice_date",
+   "status": "agreed",
+   "right": true,
+   "read": "2026-10-14",
+   "true": "2026-10-14",
+   "why": null
+  },
+  {
+   "file": "IN-P-long",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "INR",
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-P-long",
+   "field": "invoice.subtotal",
+   "status": "agreed",
+   "right": true,
+   "read": 1022237.98,
+   "true": 1022237.98,
+   "why": null
+  },
+  {
+   "file": "IN-P-long",
+   "field": "invoice.tax",
+   "status": "agreed",
+   "right": true,
+   "read": 184002.84,
+   "true": 184002.84,
+   "why": null
+  },
+  {
+   "file": "IN-P-long",
+   "field": "invoice.total",
+   "status": "agreed",
+   "right": true,
+   "read": 1206240.82,
+   "true": 1206240.82,
+   "why": null
+  },
+  {
+   "file": "IN-P-wrong_total",
+   "field": "invoice.seller",
+   "status": "agreed",
+   "right": true,
+   "read": "Kaveri Traders Pvt Ltd",
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-P-wrong_total",
+   "field": "invoice.seller_gstin",
+   "status": "agreed",
+   "right": false,
+   "read": "KAVERITRADERSPVTLTD29ABCDE1234F1Z5",
+   "true": "29ABCDE1234F1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-P-wrong_total",
+   "field": "invoice.buyer",
+   "status": "agreed",
+   "right": true,
+   "read": "Demo Retail Mart",
+   "true": "Demo Retail Mart",
+   "why": null
+  },
+  {
+   "file": "IN-P-wrong_total",
+   "field": "invoice.buyer_gstin",
+   "status": "conflict",
+   "right": false,
+   "read": null,
+   "true": "27EYPNT1105K1Z3",
+   "why": "Readers disagree: 27EYPNT1105K1Z3 or Demo Retail Mart 27EYPNT1105K1Z3"
+  },
+  {
+   "file": "IN-P-wrong_total",
+   "field": "invoice.invoice_number",
+   "status": "agreed",
+   "right": true,
+   "read": "INV26273249",
+   "true": "INV/26-27/3249",
+   "why": null
+  },
+  {
+   "file": "IN-P-wrong_total",
+   "field": "invoice.invoice_date",
+   "status": "agreed",
+   "right": true,
+   "read": "2026-10-14",
+   "true": "2026-10-14",
+   "why": null
+  },
+  {
+   "file": "IN-P-wrong_total",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "INR",
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-P-wrong_total",
+   "field": "invoice.subtotal",
+   "status": "unproven",
+   "right": true,
+   "read": 62130.66,
+   "true": 62130.66,
+   "why": "Readers agree, but subtotal and tax do not add up to the total on this page"
+  },
+  {
+   "file": "IN-P-wrong_total",
+   "field": "invoice.tax",
+   "status": "unproven",
+   "right": true,
+   "read": 11183.52,
+   "true": 11183.52,
+   "why": "Readers agree, but subtotal and tax do not add up to the total on this page"
+  },
+  {
+   "file": "IN-P-wrong_total",
+   "field": "invoice.total",
+   "status": "unproven",
+   "right": true,
+   "read": 82314.18,
+   "true": 82314.18,
+   "why": "Readers agree, but subtotal and tax do not add up to the total on this page"
+  },
+  {
+   "file": "IN-P-foreign",
+   "field": "invoice.seller",
+   "status": "agreed",
+   "right": true,
+   "read": "Kaveri Traders Pvt Ltd",
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-P-foreign",
+   "field": "invoice.seller_gstin",
+   "status": "conflict",
+   "right": false,
+   "read": null,
+   "true": "29ABCDE1234F1Z5",
+   "why": "Readers disagree: 29ABCDE1234F1Z5 or Kaveri Traders Pvt Ltd 29ABCDE1234F1Z5"
+  },
+  {
+   "file": "IN-P-foreign",
+   "field": "invoice.buyer",
+   "status": "agreed",
+   "right": true,
+   "read": "Demo Retail Mart",
+   "true": "Demo Retail Mart",
+   "why": null
+  },
+  {
+   "file": "IN-P-foreign",
+   "field": "invoice.buyer_gstin",
+   "status": "conflict",
+   "right": false,
+   "read": null,
+   "true": "27RUXXF3287K1Z6",
+   "why": "Readers disagree: 27RUXXF3287K1Z6 or Demo Retail Mart 27RUXXF3287K1Z6"
+  },
+  {
+   "file": "IN-P-foreign",
+   "field": "invoice.invoice_number",
+   "status": "conflict",
+   "right": false,
+   "read": null,
+   "true": "SB/26-27/4193",
+   "why": "Readers disagree: SB/26-27/4193 or Invoice no."
+  },
+  {
+   "file": "IN-P-foreign",
+   "field": "invoice.invoice_date",
+   "status": "single",
+   "right": true,
+   "read": "2026-11-03",
+   "true": "2026-11-03",
+   "why": "Only one reader found this"
+  },
+  {
+   "file": "IN-P-foreign",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "USD",
+   "true": "USD",
+   "why": null
+  },
+  {
+   "file": "IN-P-foreign",
+   "field": "invoice.subtotal",
+   "status": "agreed",
+   "right": true,
+   "read": 174562.18,
+   "true": 174562.18,
+   "why": null
+  },
+  {
+   "file": "IN-P-foreign",
+   "field": "invoice.tax",
+   "status": "agreed",
+   "right": true,
+   "read": 31421.2,
+   "true": 31421.2,
+   "why": null
+  },
+  {
+   "file": "IN-P-foreign",
+   "field": "invoice.total",
+   "status": "agreed",
+   "right": true,
+   "read": 205983.38,
+   "true": 205983.38,
+   "why": null
+  },
+  {
+   "file": "IN-P-scan",
+   "field": "invoice.seller",
+   "status": "agreed",
+   "right": true,
+   "read": "Kaveri Traders Pvt Ltd",
+   "true": "Kaveri Traders Pvt Ltd",
+   "why": null
+  },
+  {
+   "file": "IN-P-scan",
+   "field": "invoice.seller_gstin",
+   "status": "agreed",
+   "right": false,
+   "read": "KAVERITRADERSPVTLTD29ABCDE1234F1Z5",
+   "true": "29ABCDE1234F1Z5",
+   "why": null
+  },
+  {
+   "file": "IN-P-scan",
+   "field": "invoice.buyer",
+   "status": "agreed",
+   "right": true,
+   "read": "Trial Wholesale LLP",
+   "true": "Trial Wholesale LLP",
+   "why": null
+  },
+  {
+   "file": "IN-P-scan",
+   "field": "invoice.buyer_gstin",
+   "status": "agreed",
+   "right": true,
+   "read": "27FDXAJ1598K1Z2",
+   "true": "27FDXAJ1598K1Z2",
+   "why": null
+  },
+  {
+   "file": "IN-P-scan",
+   "field": "invoice.invoice_number",
+   "status": "agreed",
+   "right": true,
+   "read": "INV26277579",
+   "true": "INV/26-27/7579",
+   "why": null
+  },
+  {
+   "file": "IN-P-scan",
+   "field": "invoice.invoice_date",
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "2026-10-27",
+   "why": "A reader gave a value that is not in the document"
+  },
+  {
+   "file": "IN-P-scan",
+   "field": "invoice.currency",
+   "status": "agreed",
+   "right": true,
+   "read": "INR",
+   "true": "INR",
+   "why": null
+  },
+  {
+   "file": "IN-P-scan",
+   "field": "invoice.subtotal",
+   "status": "unproven",
+   "right": true,
+   "read": 115042.22,
+   "true": 115042.22,
+   "why": "Readers agree, but subtotal and tax do not add up to the total on this page"
+  },
+  {
+   "file": "IN-P-scan",
+   "field": "invoice.tax",
+   "status": "unproven",
+   "right": true,
+   "read": 20707.6,
+   "true": 20707.6,
+   "why": "Readers agree, but subtotal and tax do not add up to the total on this page"
+  },
+  {
+   "file": "IN-P-scan",
+   "field": "invoice.total",
+   "status": "unproven",
+   "right": true,
+   "read": 135749.82,
+   "true": 135749.82,
+   "why": "Readers agree, but subtotal and tax do not add up to the total on this page"
+  }
+ ],
+ "invoice_documents": [
+  {
+   "file": "IN-M-clean",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 3.2,
+   "failed": 0,
+   "rows": 7,
+   "cells_right": 21,
+   "cells": 21
+  },
+  {
+   "file": "IN-M-long",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 3.15,
+   "failed": 0,
+   "rows": 54,
+   "cells_right": 162,
+   "cells": 162
+  },
+  {
+   "file": "IN-M-wrong_total",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 3.1500000000000004,
+   "failed": 0,
+   "rows": 6,
+   "cells_right": 18,
+   "cells": 18
+  },
+  {
+   "file": "IN-M-foreign",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 2.98,
+   "failed": 0,
+   "rows": 7,
+   "cells_right": 21,
+   "cells": 21
+  },
+  {
+   "file": "IN-M-scan",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 2.94,
+   "failed": 0,
+   "rows": 6,
+   "cells_right": 18,
+   "cells": 18
+  },
+  {
+   "file": "IN-N-clean",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 0.0,
+   "failed": 0,
+   "rows": 4,
+   "cells_right": 12,
+   "cells": 12
+  },
+  {
+   "file": "IN-N-long",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 0.0,
+   "failed": 0,
+   "rows": 57,
+   "cells_right": 171,
+   "cells": 171
+  },
+  {
+   "file": "IN-N-wrong_total",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 0.0,
+   "failed": 0,
+   "rows": 3,
+   "cells_right": 9,
+   "cells": 9
+  },
+  {
+   "file": "IN-N-foreign",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 0.0,
+   "failed": 0,
+   "rows": 4,
+   "cells_right": 12,
+   "cells": 12
+  },
+  {
+   "file": "IN-N-scan",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 0.0,
+   "failed": 0,
+   "rows": 6,
+   "cells_right": 18,
+   "cells": 18
+  },
+  {
+   "file": "IN-O-clean",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 0.0,
+   "failed": 0,
+   "rows": 4,
+   "cells_right": 12,
+   "cells": 12
+  },
+  {
+   "file": "IN-O-long",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 0.0,
+   "failed": 0,
+   "rows": 55,
+   "cells_right": 165,
+   "cells": 165
+  },
+  {
+   "file": "IN-O-wrong_total",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 0.0,
+   "failed": 0,
+   "rows": 6,
+   "cells_right": 18,
+   "cells": 18
+  },
+  {
+   "file": "IN-O-foreign",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 0.0,
+   "failed": 0,
+   "rows": 6,
+   "cells_right": 18,
+   "cells": 18
+  },
+  {
+   "file": "IN-O-scan",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 0.0,
+   "failed": 0,
+   "rows": 3,
+   "cells_right": 0,
+   "cells": 9
+  },
+  {
+   "file": "IN-P-clean",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 3.39,
+   "failed": 0,
+   "rows": 5,
+   "cells_right": 15,
+   "cells": 15
+  },
+  {
+   "file": "IN-P-long",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 3.33,
+   "failed": 0,
+   "rows": 56,
+   "cells_right": 168,
+   "cells": 168
+  },
+  {
+   "file": "IN-P-wrong_total",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 3.25,
+   "failed": 0,
+   "rows": 5,
+   "cells_right": 15,
+   "cells": 15
+  },
+  {
+   "file": "IN-P-foreign",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 3.2,
+   "failed": 0,
+   "rows": 8,
+   "cells_right": 24,
+   "cells": 24
+  },
+  {
+   "file": "IN-P-scan",
+   "kind": "invoice",
+   "known": false,
+   "seconds": 3.34,
+   "failed": 0,
+   "rows": 5,
+   "cells_right": 15,
+   "cells": 15
+  }
+ ],
+ "real": [
+  {
+   "file": "adanilogistics-16",
+   "field": "business_name",
+   "recognised": true,
+   "status": "agreed",
+   "right": true,
+   "read": "Adani Logistics Limited",
+   "true": "Adani Logistics Limited",
+   "said": [
+    "Adani Logistics Limited",
+    "Adani Logistics Limited"
+   ],
+   "why": null,
+   "seconds": 1.67
+  },
+  {
+   "file": "adanilogistics-16",
+   "field": "sales",
+   "recognised": true,
+   "status": "unproven",
+   "right": true,
+   "read": 35871600000.0,
+   "true": 35871600000.0,
+   "said": [
+    "3,587.16",
+    "21,587.16 crore"
+   ],
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "seconds": 1.67
+  },
+  {
+   "file": "adanilogistics-16",
+   "field": "net_profit",
+   "recognised": true,
+   "status": "unproven",
+   "right": true,
+   "read": 1066600000.0,
+   "true": 1066600000.0,
+   "said": [
+    "106.66",
+    "106.66 crore"
+   ],
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "seconds": 1.67
+  },
+  {
+   "file": "adanilogistics-16",
+   "field": "depreciation",
+   "recognised": true,
+   "status": "unproven",
+   "right": true,
+   "read": 2356900000.0,
+   "true": 2356900000.0,
+   "said": [
+    "235.69",
+    "235.69 crore"
+   ],
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "seconds": 1.67
+  },
+  {
+   "file": "adanilogistics-16",
+   "field": "interest",
+   "recognised": true,
+   "status": "conflict",
+   "right": false,
+   "read": null,
+   "true": 2393700000.0,
+   "said": [
+    "239.37",
+    "239.37 crore"
+   ],
+   "why": "The page shows different values: 2 or 239.37",
+   "seconds": 1.67
+  },
+  {
+   "file": "anlon-102",
+   "field": "business_name",
+   "recognised": true,
+   "status": "agreed",
+   "right": true,
+   "read": "Anlon Technology Solutions Limited",
+   "true": "Anlon Technology Solutions Limited",
+   "said": [
+    "Anlon Technology Solutions Limited",
+    "Anlon Technology Solutions Limited"
+   ],
+   "why": null,
+   "seconds": 1.7599999999999998
+  },
+  {
+   "file": "anlon-102",
+   "field": "sales",
+   "recognised": true,
+   "status": "conflict",
+   "right": false,
+   "read": null,
+   "true": 1059169000.0,
+   "said": [
+    "10,591.69",
+    "10,657.56"
+   ],
+   "why": "The page shows different values: 10,591.69 or 10,657.56",
+   "seconds": 1.7599999999999998
+  },
+  {
+   "file": "anlon-102",
+   "field": "net_profit",
+   "recognised": true,
+   "status": "unproven",
+   "right": true,
+   "read": 138753000.0,
+   "true": 138753000.0,
+   "said": [
+    "1,387.53",
+    "1,387.53"
+   ],
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "seconds": 1.7599999999999998
+  },
+  {
+   "file": "anlon-102",
+   "field": "depreciation",
+   "recognised": true,
+   "status": "unproven",
+   "right": true,
+   "read": 11152000.0,
+   "true": 11152000.0,
+   "said": [
+    "111.52",
+    "111.52"
+   ],
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "seconds": 1.7599999999999998
+  },
+  {
+   "file": "anlon-102",
+   "field": "interest",
+   "recognised": true,
+   "status": "unproven",
+   "right": true,
+   "read": 18436000.0,
+   "true": 18436000.0,
+   "said": [
+    "184.36",
+    "184.36"
+   ],
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "seconds": 1.7599999999999998
+  },
+  {
+   "file": "bmetrics-47",
+   "field": "business_name",
+   "recognised": false,
+   "status": "agreed",
+   "right": false,
+   "read": "Supply Chain Limited",
+   "true": "Bombay Metrics Supply Chain Limited",
+   "said": [
+    "Supply Chain Limited",
+    "Supply Chain Limited"
+   ],
+   "why": null,
+   "seconds": 1.9500000000000002
+  },
+  {
+   "file": "bmetrics-47",
+   "field": "sales",
+   "recognised": false,
+   "status": "conflict",
+   "right": false,
+   "read": null,
+   "true": 912377000.0,
+   "said": [
+    "9,123.77",
+    "9,233.07"
+   ],
+   "why": "Readers disagree: 9,123.77 or 9,233.07",
+   "seconds": 1.9500000000000002
+  },
+  {
+   "file": "bmetrics-47",
+   "field": "net_profit",
+   "recognised": false,
+   "status": "unproven",
+   "right": true,
+   "read": 15479000.0,
+   "true": 15479000.0,
+   "said": [
+    "154.79",
+    "154.79"
+   ],
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "seconds": 1.9500000000000002
+  },
+  {
+   "file": "bmetrics-47",
+   "field": "depreciation",
+   "recognised": false,
+   "status": "unproven",
+   "right": true,
+   "read": 11576000.0,
+   "true": 11576000.0,
+   "said": [
+    "115.76",
+    "115.76"
+   ],
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "seconds": 1.9500000000000002
+  },
+  {
+   "file": "bmetrics-47",
+   "field": "interest",
+   "recognised": false,
+   "status": "unproven",
+   "right": true,
+   "read": 11449000.0,
+   "true": 11449000.0,
+   "said": [
+    "114.49",
+    "114.49"
+   ],
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "seconds": 1.9500000000000002
+  },
+  {
+   "file": "dnamedia-73",
+   "field": "business_name",
+   "recognised": true,
+   "status": "missing",
+   "right": true,
+   "read": null,
+   "true": null,
+   "said": [
+    null,
+    "MGB & Co. LLP"
+   ],
+   "why": "A reader gave a value that is not in the document",
+   "seconds": 1.5499999999999998
+  },
+  {
+   "file": "dnamedia-73",
+   "field": "sales",
+   "recognised": true,
+   "status": "unproven",
+   "right": true,
+   "read": 65088000.0,
+   "true": 65088000.0,
+   "said": [
+    "706.38",
+    "2,692.11"
+   ],
+   "why": "Read from the column of the latest year. A model says 706.38 or 2,692.11",
+   "seconds": 1.5499999999999998
+  },
+  {
+   "file": "dnamedia-73",
+   "field": "net_profit",
+   "recognised": true,
+   "status": "unproven",
+   "right": true,
+   "read": -88754000.0,
+   "true": -88754000.0,
+   "said": [
+    "-887.54",
+    "1,361.85"
+   ],
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "seconds": 1.5499999999999998
+  },
+  {
+   "file": "dnamedia-73",
+   "field": "depreciation",
+   "recognised": true,
+   "status": "unproven",
+   "right": true,
+   "read": 435000.0,
+   "true": 435000.0,
+   "said": [
+    "4.35",
+    "13.28"
+   ],
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "seconds": 1.5499999999999998
+  },
+  {
+   "file": "dnamedia-73",
+   "field": "interest",
+   "recognised": true,
+   "status": "unproven",
+   "right": true,
+   "read": 1566000.0,
+   "true": 1566000.0,
+   "said": [
+    "15.66",
+    "87.97"
+   ],
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "seconds": 1.5499999999999998
+  },
+  {
+   "file": "inm-132",
+   "field": "business_name",
+   "recognised": true,
+   "status": "agreed",
+   "right": true,
+   "read": "INTERIORS & MORE LIMITED",
+   "true": "Interiors & More Limited",
+   "said": [
+    "INTERIORS & MORE LIMITED",
+    "INTERIORS & MORE LIMITED"
+   ],
+   "why": null,
+   "seconds": 1.7999999999999998
+  },
+  {
+   "file": "inm-132",
+   "field": "sales",
+   "recognised": true,
+   "status": "unproven",
+   "right": true,
+   "read": 794939000.0,
+   "true": 794939000.0,
+   "said": [
+    "7,949.39",
+    "8,035.23"
+   ],
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "seconds": 1.7999999999999998
+  },
+  {
+   "file": "inm-132",
+   "field": "net_profit",
+   "recognised": true,
+   "status": "unproven",
+   "right": true,
+   "read": 115473000.0,
+   "true": 115473000.0,
+   "said": [
+    "1,154.73",
+    "1,154.73"
+   ],
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "seconds": 1.7999999999999998
+  },
+  {
+   "file": "inm-132",
+   "field": "depreciation",
+   "recognised": true,
+   "status": "unproven",
+   "right": true,
+   "read": 17730000.0,
+   "true": 17730000.0,
+   "said": [
+    "177.30",
+    "177.30"
+   ],
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "seconds": 1.7999999999999998
+  },
+  {
+   "file": "inm-132",
+   "field": "interest",
+   "recognised": true,
+   "status": "unproven",
+   "right": true,
+   "read": 22794000.0,
+   "true": 22794000.0,
+   "said": [
+    "227.94",
+    "227.94"
+   ],
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "seconds": 1.7999999999999998
+  },
+  {
+   "file": "kore-63",
+   "field": "business_name",
+   "recognised": true,
+   "status": "agreed",
+   "right": true,
+   "read": "Jay Jalaram Technologies Limited",
+   "true": "Jay Jalaram Technologies Limited",
+   "said": [
+    "Jay Jalaram Technologies Limited",
+    "Jay Jalaram Technologies Limited"
+   ],
+   "why": null,
+   "seconds": 1.77
+  },
+  {
+   "file": "kore-63",
+   "field": "sales",
+   "recognised": true,
+   "status": "unproven",
+   "right": true,
+   "read": 8517966000.0,
+   "true": 8517966000.0,
+   "said": [
+    "85,179.66",
+    "66,872.46 lakh"
+   ],
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "seconds": 1.77
+  },
+  {
+   "file": "kore-63",
+   "field": "net_profit",
+   "recognised": true,
+   "status": "unproven",
+   "right": true,
+   "read": 87675000.0,
+   "true": 87675000.0,
+   "said": [
+    "876.75",
+    "676.08 lakh"
+   ],
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "seconds": 1.77
+  },
+  {
+   "file": "kore-63",
+   "field": "depreciation",
+   "recognised": true,
+   "status": "unproven",
+   "right": true,
+   "read": 18399000.0,
+   "true": 18399000.0,
+   "said": [
+    "183.99",
+    "148.29 lakh"
+   ],
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "seconds": 1.77
+  },
+  {
+   "file": "kore-63",
+   "field": "interest",
+   "recognised": true,
+   "status": "unproven",
+   "right": true,
+   "read": 32160000.0,
+   "true": 32160000.0,
+   "said": [
+    "321.60",
+    "352.72 lakh"
+   ],
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "seconds": 1.77
+  },
+  {
+   "file": "maks-67",
+   "field": "business_name",
+   "recognised": true,
+   "status": "agreed",
+   "right": true,
+   "read": "MAKS ENERGY SOLUTIONS INDIA LIMITED",
+   "true": "Maks Energy Solutions India Limited",
+   "said": [
+    "MAKS ENERGY SOLUTIONS INDIA LIMITED",
+    "MAKS ENERGY SOLUTIONS INDIA LIMITED"
+   ],
+   "why": null,
+   "seconds": 1.75
+  },
+  {
+   "file": "maks-67",
+   "field": "sales",
+   "recognised": true,
+   "status": "unproven",
+   "right": true,
+   "read": 540778000.0,
+   "true": 540778000.0,
+   "said": [
+    "5,407.78",
+    "6,648.16"
+   ],
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "seconds": 1.75
+  },
+  {
+   "file": "maks-67",
+   "field": "net_profit",
+   "recognised": true,
+   "status": "unproven",
+   "right": true,
+   "read": 6648000.0,
+   "true": 6648000.0,
+   "said": [
+    "66.48",
+    "66.48"
+   ],
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "seconds": 1.75
+  },
+  {
+   "file": "maks-67",
+   "field": "depreciation",
+   "recognised": true,
+   "status": "unproven",
+   "right": true,
+   "read": 196000.0,
+   "true": 196000.0,
+   "said": [
+    "1.96",
+    "2.72"
+   ],
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "seconds": 1.75
+  },
+  {
+   "file": "maks-67",
+   "field": "interest",
+   "recognised": true,
+   "status": "unproven",
+   "right": true,
+   "read": 21294000.0,
+   "true": 21294000.0,
+   "said": [
+    "212.94",
+    "217.49"
+   ],
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "seconds": 1.75
+  },
+  {
+   "file": "manali-79",
+   "field": "business_name",
+   "recognised": false,
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": "PennWhite India Private Limited",
+   "said": [
+    null,
+    null
+   ],
+   "why": "Not found",
+   "seconds": 0.89
+  },
+  {
+   "file": "manali-79",
+   "field": "sales",
+   "recognised": false,
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 34332000.0,
+   "said": [
+    null,
+    null
+   ],
+   "why": "Not found",
+   "seconds": 0.89
+  },
+  {
+   "file": "manali-79",
+   "field": "net_profit",
+   "recognised": false,
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": -49538000.0,
+   "said": [
+    null,
+    null
+   ],
+   "why": "Not found",
+   "seconds": 0.89
+  },
+  {
+   "file": "manali-79",
+   "field": "depreciation",
+   "recognised": false,
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 27753000.0,
+   "said": [
+    null,
+    null
+   ],
+   "why": "Not found",
+   "seconds": 0.89
+  },
+  {
+   "file": "manali-79",
+   "field": "interest",
+   "recognised": false,
+   "status": "missing",
+   "right": false,
+   "read": null,
+   "true": 4109000.0,
+   "said": [
+    null,
+    null
+   ],
+   "why": "Not found",
+   "seconds": 0.89
+  },
+  {
+   "file": "trancemarine-12",
+   "field": "business_name",
+   "recognised": true,
+   "status": "agreed",
+   "right": true,
+   "read": "TRANCEMARINE AND CONFREIGHT LOGISTICS PRIVATE LIMITED",
+   "true": "Trancemarine and Confreight Logistics Private Limited",
+   "said": [
+    "TRANCEMARINE AND CONFREIGHT LOGISTICS PRIVATE LIMITED",
+    "TRANCEMARINE AND CONFREIGHT LOGISTICS PRIVATE LIMITED"
+   ],
+   "why": null,
+   "seconds": 1.7200000000000002
+  },
+  {
+   "file": "trancemarine-12",
+   "field": "sales",
+   "recognised": true,
+   "status": "unproven",
+   "right": true,
+   "read": 140072000.0,
+   "true": 140072000.0,
+   "said": [
+    "1,400.72",
+    "3,767.36"
+   ],
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "seconds": 1.7200000000000002
+  },
+  {
+   "file": "trancemarine-12",
+   "field": "net_profit",
+   "recognised": true,
+   "status": "unproven",
+   "right": true,
+   "read": -2270000.0,
+   "true": -2270000.0,
+   "said": [
+    "(22.70)",
+    "39.66"
+   ],
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "seconds": 1.7200000000000002
+  },
+  {
+   "file": "trancemarine-12",
+   "field": "depreciation",
+   "recognised": true,
+   "status": "unproven",
+   "right": true,
+   "read": 565000.0,
+   "true": 565000.0,
+   "said": [
+    "5.65",
+    "17.56"
+   ],
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "seconds": 1.7200000000000002
+  },
+  {
+   "file": "trancemarine-12",
+   "field": "interest",
+   "recognised": true,
+   "status": "unproven",
+   "right": true,
+   "read": 5802000.0,
+   "true": 5802000.0,
+   "said": [
+    "58.02",
+    "101.27"
+   ],
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "seconds": 1.7200000000000002
+  },
+  {
+   "file": "unilex-83",
+   "field": "business_name",
+   "recognised": true,
+   "status": "single",
+   "right": true,
+   "read": "M/S.UNILEXCOLOURSANDCHEMICALSLTD.",
+   "true": "Unilex Colours and Chemicals Limited",
+   "said": [
+    "M/S.UNILEXCOLOURSANDCHEMICALSLTD.",
+    "M/S. UNILEX COLOURS AND CHEMICALS LTD."
+   ],
+   "why": "Only one reader found this",
+   "seconds": 2.11
+  },
+  {
+   "file": "unilex-83",
+   "field": "sales",
+   "recognised": true,
+   "status": "conflict",
+   "right": false,
+   "read": null,
+   "true": 1249844000.0,
+   "said": [
+    "12,498.44",
+    "15,143.92"
+   ],
+   "why": "Readers disagree: 12,498.44 or 15,143.92",
+   "seconds": 2.11
+  },
+  {
+   "file": "unilex-83",
+   "field": "net_profit",
+   "recognised": true,
+   "status": "conflict",
+   "right": false,
+   "read": null,
+   "true": 69390000.0,
+   "said": [
+    "641.20",
+    "863.82"
+   ],
+   "why": "Readers disagree: 641.20 or 863.82",
+   "seconds": 2.11
+  },
+  {
+   "file": "unilex-83",
+   "field": "depreciation",
+   "recognised": true,
+   "status": "unproven",
+   "right": true,
+   "read": 7282000.0,
+   "true": 7282000.0,
+   "said": [
+    "72.82",
+    "64.54"
+   ],
+   "why": "Readers agree, but an added line could fool them all. Look at the page",
+   "seconds": 2.11
+  },
+  {
+   "file": "unilex-83",
+   "field": "interest",
+   "recognised": true,
+   "status": "conflict",
+   "right": false,
+   "read": null,
+   "true": 9296000.0,
+   "said": [
+    "92.96",
+    "138.34"
+   ],
+   "why": "Readers disagree: 92.96 or 138.34",
+   "seconds": 2.11
+  }
+ ]
+}
