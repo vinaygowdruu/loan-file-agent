@@ -1,0 +1,122 @@
+[
+ {
+  "file": "adanilogistics",
+  "url": "https://www.adaniports.com/-/media/project/ports/investors/fy25-26/adani-logistics-limited.pdf",
+  "page": 16,
+  "truth": {
+   "business_name": "Adani Logistics Limited",
+   "sales": 35871600000.0,
+   "net_profit": 1066600000.0,
+   "depreciation": 2356900000.0,
+   "interest": 2393700000.0
+  }
+ },
+ {
+  "file": "anlon",
+  "url": "https://archives.nseindia.com/annual_reports/SME_AR_29869_ANLON_2025_2026_A_1736346_17072026192247.pdf",
+  "page": 102,
+  "truth": {
+   "business_name": "Anlon Technology Solutions Limited",
+   "sales": 1059169000.0,
+   "net_profit": 138753000.0,
+   "depreciation": 11152000.0,
+   "interest": 18436000.0
+  }
+ },
+ {
+  "file": "bmetrics",
+  "url": "https://nsearchives.nseindia.com/annual_reports/SME_AR_32050_BMETRICS_2025_2026_U_10044010_18092026135435.pdf",
+  "page": 47,
+  "truth": {
+   "business_name": "Bombay Metrics Supply Chain Limited",
+   "sales": 912377000.0,
+   "net_profit": 15479000.0,
+   "depreciation": 11576000.0,
+   "interest": 11449000.0
+  }
+ },
+ {
+  "file": "dnamedia",
+  "url": "https://nsearchives.nseindia.com/annual_reports/AR_32032_DNAMEDIA_2025_2026_U_6778825_11092026214115.pdf",
+  "page": 73,
+  "truth": {
+   "business_name": null,
+   "sales": 65088000.0,
+   "net_profit": -88754000.0,
+   "depreciation": 435000.0,
+   "interest": 1566000.0
+  }
+ },
+ {
+  "file": "inm",
+  "url": "https://archives.nseindia.com/annual_reports/SME_AR_31197_INM_2025_2026_A_18056421_03092026104546.pdf",
+  "page": 132,
+  "truth": {
+   "business_name": "Interiors & More Limited",
+   "sales": 794939000.0,
+   "net_profit": 115473000.0,
+   "depreciation": 17730000.0,
+   "interest": 22794000.0
+  }
+ },
+ {
+  "file": "kore",
+  "url": "https://nsearchives.nseindia.com/annual_reports/SME_AR_31661_KORE_2025_2026_A_4710745_07092026115549.pdf",
+  "page": 63,
+  "truth": {
+   "business_name": "Jay Jalaram Technologies Limited",
+   "sales": 8517966000.0,
+   "net_profit": 87675000.0,
+   "depreciation": 18399000.0,
+   "interest": 32160000.0
+  }
+ },
+ {
+  "file": "maks",
+  "url": "https://archives.nseindia.com/annual_reports/SME_AR_30844_MAKS_2025_2026_A_1257385_29082026203004.pdf",
+  "page": 67,
+  "truth": {
+   "business_name": "Maks Energy Solutions India Limited",
+   "sales": 540778000.0,
+   "net_profit": 6648000.0,
+   "depreciation": 196000.0,
+   "interest": 21294000.0
+  }
+ },
+ {
+  "file": "manali",
+  "url": "https://www.manalipetro.com/wp-content/uploads/2026/09/Subsidiaries_FS_Final_2025-26.pdf",
+  "page": 79,
+  "truth": {
+   "business_name": "PennWhite India Private Limited",
+   "sales": 34332000.0,
+   "net_profit": -49538000.0,
+   "depreciation": 27753000.0,
+   "interest": 4109000.0
+  }
+ },
+ {
+  "file": "trancemarine",
+  "url": "https://www.himadri.com/home/uploads/performance/subsidiary_fin_doc/1778852841_8._Trancemarine_and_Confreight_Logistics_Private_Limited_FY_2025-26.pdf",
+  "page": 12,
+  "truth": {
+   "business_name": "Trancemarine and Confreight Logistics Private Limited",
+   "sales": 140072000.0,
+   "net_profit": -2270000.0,
+   "depreciation": 565000.0,
+   "interest": 5802000.0
+  }
+ },
+ {
+  "file": "unilex",
+  "url": "https://archives.nseindia.com/annual_reports/SME_AR_30996_UNILEX_2025_2026_A_2283227_01092026163601.pdf",
+  "page": 83,
+  "truth": {
+   "business_name": "Unilex Colours and Chemicals Limited",
+   "sales": 1249844000.0,
+   "net_profit": 69390000.0,
+   "depreciation": 7282000.0,
+   "interest": 9296000.0
+  }
+ }
+]
