@@ -1,0 +1,122 @@
+[
+ {
+  "file": "sail",
+  "url": "https://nsearchives.nseindia.com/annual_reports/AR_32277_SAIL_2025_2026_U_11159108_23122026183012.pdf",
+  "page": 76,
+  "truth": {
+   "business_name": "Steel Authority of India Limited",
+   "sales": 1108102400000.0,
+   "net_profit": 32334800000.0,
+   "depreciation": 59854200000.0,
+   "interest": 21581000000.0
+  }
+ },
+ {
+  "file": "sawaliya",
+  "url": "https://nsearchives.nseindia.com/annual_reports/SME_AR_32274_SAWALIYA_2025_2026_A_2280394_09122026234001.pdf",
+  "page": 72,
+  "truth": {
+   "business_name": "Sawaliya Food Products Limited",
+   "sales": 413066000.0,
+   "net_profit": 80049000.0,
+   "depreciation": 4808000.0,
+   "interest": 16897000.0
+  }
+ },
+ {
+  "file": "cmicables",
+  "url": "https://nsearchives.nseindia.com/annual_reports/AR_32273_CMICABLES_2025_2026_A_1971911_05122026213902.pdf",
+  "page": 113,
+  "truth": {
+   "business_name": "CMI Limited",
+   "sales": 553406000.0,
+   "net_profit": -113580000.0,
+   "depreciation": 74360000.0,
+   "interest": 6447000.0
+  }
+ },
+ {
+  "file": "navnet",
+  "url": "https://nsearchives.nseindia.com/annual_reports/AR_32272_NAVNETEDUL_2025_2026_A_11480592_05122026145825.pdf",
+  "page": 97,
+  "truth": {
+   "business_name": "Navneet Education Limited",
+   "sales": 16830000000.0,
+   "net_profit": 2960000000.0,
+   "depreciation": 780000000.0,
+   "interest": 140000000.0
+  }
+ },
+ {
+  "file": "vikaseco",
+  "url": "https://nsearchives.nseindia.com/annual_reports/AR_32268_VIKASECO_2025_2026_A_4982562_04122026192542.pdf",
+  "page": 85,
+  "truth": {
+   "business_name": "Vikas Ecotech Limited",
+   "sales": 2616348000.0,
+   "net_profit": 1272000.0,
+   "depreciation": 42111000.0,
+   "interest": 42847000.0
+  }
+ },
+ {
+  "file": "akshar",
+  "url": "https://nsearchives.nseindia.com/annual_reports/AR_32267_AKSHAR_2025_2026_U_8680774_04122026141108.pdf",
+  "page": 164,
+  "truth": {
+   "business_name": "Akshar Spintex Limited",
+   "sales": 1172812000.0,
+   "net_profit": -73894000.0,
+   "depreciation": 68494000.0,
+   "interest": 4117000.0
+  }
+ },
+ {
+  "file": "dpsc",
+  "url": "https://nsearchives.nseindia.com/annual_reports/AR_32266_DPSCLTD_2025_2026_A_4823983_04122026140556.pdf",
+  "page": 135,
+  "truth": {
+   "business_name": "India Power Corporation Limited",
+   "sales": 6470201000.0,
+   "net_profit": -2297579000.0,
+   "depreciation": 357049000.0,
+   "interest": 185650000.0
+  }
+ },
+ {
+  "file": "gsmfoils",
+  "url": "https://nsearchives.nseindia.com/annual_reports/SME_AR_32260_GSMFOILS_2025_2026_A_3838656_27112026193246.pdf",
+  "page": 84,
+  "truth": {
+   "business_name": "GSM Foils Limited",
+   "sales": 2581544000.0,
+   "net_profit": 198370000.0,
+   "depreciation": 4630000.0,
+   "interest": 33697000.0
+  }
+ },
+ {
+  "file": "jiwanram",
+  "url": "https://nsearchives.nseindia.com/annual_reports/SME_AR_32255_JIWANRAM_2025_2026_A_47956576_17112026135651.pdf",
+  "page": 86,
+  "truth": {
+   "business_name": "Jiwanram Sheoduttrai Industries Limited",
+   "sales": 538721000.0,
+   "net_profit": 10136000.0,
+   "depreciation": 4415000.0,
+   "interest": 17518000.0
+  }
+ },
+ {
+  "file": "madhurknit",
+  "url": "https://nsearchives.nseindia.com/annual_reports/SME_AR_32248_MADHURKNIT_2025_2026_A_1155209_06112026181919.pdf",
+  "page": 52,
+  "truth": {
+   "business_name": "Madhur Knit Crafts Limited",
+   "sales": 2110345000.0,
+   "net_profit": 130189000.0,
+   "depreciation": 26583000.0,
+   "interest": 74554000.0
+  }
+ }
+]

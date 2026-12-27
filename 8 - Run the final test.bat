@@ -28,15 +28,15 @@ for %%m in (qwen3:14b granite4:micro) do (
   )
 )
 echo This is the last test, on 70 new documents. It takes about 5 minutes.
-if exist logs\final-done.txt del logs\final-done.txt
-.venv\Scripts\python -m evals.locked3.run --record --pages "..\loan-file-agent-real-pages" --machine "RTX 4070 Ti Super, 16 GB" > logs\final.txt 2>&1
+if exist logs\final4-done.txt del logs\final4-done.txt
+.venv\Scripts\python -m evals.locked4.run --record --pages "..\loan-file-agent-real-pages" --machine "RTX 4070 Ti Super, 16 GB" > logs\final4.txt 2>&1
 if errorlevel 1 (
-  echo Something went wrong. The details are in logs\final.txt
+  echo Something went wrong. The details are in logs\final4.txt
   pause
   exit /b 1
 )
-type logs\final.txt
-echo done > logs\final-done.txt
+type logs\final4.txt
+echo done > logs\final4-done.txt
 echo.
 echo Finished. Go back to the chat and type: done
 pause
