@@ -46,16 +46,17 @@ Same 32 practice files, small models only:
 
 Every field, with time per document: [practice report](evals/reports/practice.md).
 
-**New documents, written after the rules were frozen, are the honest measure.** There were two rounds. After the first, five faults were fixed, and the second used a completely new set.
+**New documents, written after the rules were frozen, are the honest measure.** There were three rounds. Each used a completely new set, and faults were fixed between them.
 
-| | First round | Second round |
-|---|---|---|
-| Wrong values accepted, 60 made-up documents | 1 of 193 | **0 of 271** |
-| Values for a person per loan file (target: 8 or fewer) | 14.6 | **9.8** |
-| Ten real company pages: figures shown to a person and right | 0 of 37 | **22 of 34** |
-| Ten real company pages: wrong values accepted | 0 of 8 | **1 of 6**, an auditor's name |
+| | First | Second | Third |
+|---|---|---|---|
+| Wrong values accepted, 60 made-up documents | 1 of 193 | 0 of 271 | **2 of 177** |
+| Wrong values accepted, ten real company pages | 0 of 8 | 1 of 6 | **1 of 7** |
+| Values for a person per loan file (target: 8 or fewer) | 14.6 | 9.8 | **10.8** |
+| Bad files that look fine | 0 | 0 | **0** |
+| Real pages: figures suggested to a person and right | 0 of 37 | 22 of 34 | **30 of 40** |
 
-Version 2 is therefore not released yet. Details: [first test](docs/v2-results-1.md), [second test](docs/v2-results-2.md).
+No wrong money value was accepted in any round. The wrong ones were names and GST numbers. Version 2 is not released yet. Details: [first](docs/v2-results-1.md), [second](docs/v2-results-2.md), [third](docs/v2-results-3.md), and [the choice of models](docs/v2-models.md).
 
 **The tables above are practice results.** The rules were built on these files, so they are flattering. The table above from new documents is the one to trust.
 

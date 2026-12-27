@@ -1,5 +1,9 @@
 # Changelog
 
+## Third locked and real test - 27 December 2026
+
+Frozen as v2-frozen-3 with Qwen3 14B and Granite 4 Micro. Three wrong values were accepted (two GST numbers, one name) and the review target was missed, so there is no release. Details: docs/v2-results-3.md
+
 ## After the second test - 27 December 2026
 
 Fixed, each with a test:
