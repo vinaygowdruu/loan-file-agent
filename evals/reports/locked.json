@@ -2,24 +2,41 @@
  "loan": {
   "model": "qwen3:1.7b (recorded)",
   "second_model": "granite4:micro (recorded)",
-  "reader_failed": [],
+  "reader_failed": [
+   "application, granite4:micro (recorded): LookupError",
+   "application, granite4:micro (recorded): LookupError",
+   "application, qwen3:1.7b (recorded): LookupError",
+   "application, qwen3:1.7b (recorded): LookupError",
+   "bank_statement, granite4:micro (recorded): LookupError",
+   "bank_statement, granite4:micro (recorded): LookupError",
+   "bank_statement, qwen3:1.7b (recorded): LookupError",
+   "bank_statement, qwen3:1.7b (recorded): LookupError",
+   "credit_report, granite4:micro (recorded): LookupError",
+   "credit_report, qwen3:1.7b (recorded): LookupError",
+   "financials, granite4:micro (recorded): LookupError",
+   "financials, granite4:micro (recorded): LookupError",
+   "financials, qwen3:1.7b (recorded): LookupError",
+   "financials, qwen3:1.7b (recorded): LookupError",
+   "gst_summary, granite4:micro (recorded): LookupError",
+   "gst_summary, qwen3:1.7b (recorded): LookupError"
+  ],
   "files": 8,
   "reading": {
-   "new layouts, model": "149/184",
-   "new layouts, patterns": "2/184",
-   "new layouts, second model": "176/184"
+   "new layouts, model": "117/184",
+   "new layouts, patterns": "4/184",
+   "new layouts, second model": "137/184"
   },
   "by_status": {
-   "agreed": "106 right of 106",
-   "single": "17 right of 18",
-   "conflict": "0 right of 15",
-   "unproven": "38 right of 41",
-   "missing": "0 right of 4"
+   "missing": "0 right of 39",
+   "single": "13 right of 14",
+   "agreed": "83 right of 83",
+   "conflict": "0 right of 11",
+   "unproven": "34 right of 37"
   },
   "to_confirm_per_file": {
    "new layouts": {
-    "average": 9.8,
-    "most": 11
+    "average": 12.6,
+    "most": 23
    }
   },
   "wrong_values_accepted": [],
@@ -66,13 +83,20 @@
     "right": false,
     "problem_found": true,
     "extra_flags": [
+     "BANK-1",
      "BANK-2",
+     "BUS-1",
      "CAP-1",
+     "CAP-2",
      "DEBT-1",
      "DEBT-2",
-     "TURN-1"
+     "DEBT-3",
+     "ID-1",
+     "ID-2",
+     "TURN-1",
+     "TURN-2"
     ],
-    "to_confirm": 10
+    "to_confirm": 23
    },
    {
     "file": "LF-302",
@@ -83,12 +107,17 @@
     "right": false,
     "problem_found": true,
     "extra_flags": [
+     "BANK-1",
      "BANK-2",
+     "BUS-1",
      "CAP-2",
+     "DEBT-1",
+     "ID-1",
+     "ID-2",
      "TURN-1",
      "TURN-2"
     ],
-    "to_confirm": 10
+    "to_confirm": 20
    },
    {
     "file": "LF-303",
@@ -189,98 +218,98 @@
    {
     "file": "LF-301",
     "field": "application.business_name",
-    "status": "agreed",
-    "right": true
+    "status": "missing",
+    "right": false
    },
    {
     "file": "LF-301",
     "field": "application.pan",
-    "status": "agreed",
-    "right": true
+    "status": "missing",
+    "right": false
    },
    {
     "file": "LF-301",
     "field": "application.gstin",
-    "status": "agreed",
-    "right": true
+    "status": "missing",
+    "right": false
    },
    {
     "file": "LF-301",
     "field": "application.application_date",
-    "status": "agreed",
-    "right": true
+    "status": "missing",
+    "right": false
    },
    {
     "file": "LF-301",
     "field": "application.loan_amount",
-    "status": "agreed",
-    "right": true
+    "status": "missing",
+    "right": false
    },
    {
     "file": "LF-301",
     "field": "application.tenure_months",
-    "status": "single",
-    "right": true
+    "status": "missing",
+    "right": false
    },
    {
     "file": "LF-301",
     "field": "application.declared_emi",
-    "status": "agreed",
-    "right": true
+    "status": "missing",
+    "right": false
    },
    {
     "file": "LF-301",
     "field": "application.years_in_business",
-    "status": "single",
-    "right": true
+    "status": "missing",
+    "right": false
    },
    {
     "file": "LF-301",
     "field": "bank_statement.business_name",
-    "status": "agreed",
-    "right": true
+    "status": "missing",
+    "right": false
    },
    {
     "file": "LF-301",
     "field": "bank_statement.period_from",
-    "status": "agreed",
-    "right": true
+    "status": "missing",
+    "right": false
    },
    {
     "file": "LF-301",
     "field": "bank_statement.period_to",
-    "status": "agreed",
-    "right": true
+    "status": "missing",
+    "right": false
    },
    {
     "file": "LF-301",
     "field": "gst_summary.business_name",
-    "status": "agreed",
-    "right": true
+    "status": "missing",
+    "right": false
    },
    {
     "file": "LF-301",
     "field": "gst_summary.gstin",
-    "status": "agreed",
-    "right": true
+    "status": "missing",
+    "right": false
    },
    {
     "file": "LF-301",
     "field": "gst_summary.turnover",
-    "status": "single",
-    "right": true
+    "status": "missing",
+    "right": false
    },
    {
     "file": "LF-301",
     "field": "financials.business_name",
-    "status": "agreed",
-    "right": true
+    "status": "missing",
+    "right": false
    },
    {
     "file": "LF-301",
     "field": "financials.sales",
-    "status": "single",
-    "right": true
+    "status": "missing",
+    "right": false
    },
    {
     "file": "LF-301",
@@ -291,104 +320,104 @@
    {
     "file": "LF-301",
     "field": "financials.depreciation",
-    "status": "conflict",
-    "right": false
-   },
-   {
-    "file": "LF-301",
-    "field": "financials.interest",
     "status": "single",
     "right": true
    },
    {
     "file": "LF-301",
+    "field": "financials.interest",
+    "status": "missing",
+    "right": false
+   },
+   {
+    "file": "LF-301",
     "field": "credit_report.business_name",
-    "status": "agreed",
-    "right": true
+    "status": "missing",
+    "right": false
    },
    {
     "file": "LF-301",
     "field": "credit_report.score",
-    "status": "unproven",
-    "right": true
+    "status": "missing",
+    "right": false
    },
    {
     "file": "LF-301",
     "field": "credit_report.active_emi",
-    "status": "conflict",
+    "status": "missing",
     "right": false
    },
    {
     "file": "LF-301",
     "field": "credit_report.overdue",
-    "status": "conflict",
+    "status": "missing",
     "right": false
    },
    {
     "file": "LF-302",
     "field": "application.business_name",
-    "status": "agreed",
-    "right": true
+    "status": "missing",
+    "right": false
    },
    {
     "file": "LF-302",
     "field": "application.pan",
-    "status": "agreed",
-    "right": true
+    "status": "missing",
+    "right": false
    },
    {
     "file": "LF-302",
     "field": "application.gstin",
-    "status": "agreed",
-    "right": true
+    "status": "missing",
+    "right": false
    },
    {
     "file": "LF-302",
     "field": "application.application_date",
-    "status": "agreed",
-    "right": true
+    "status": "missing",
+    "right": false
    },
    {
     "file": "LF-302",
     "field": "application.loan_amount",
-    "status": "agreed",
-    "right": true
+    "status": "missing",
+    "right": false
    },
    {
     "file": "LF-302",
     "field": "application.tenure_months",
-    "status": "single",
-    "right": true
+    "status": "missing",
+    "right": false
    },
    {
     "file": "LF-302",
     "field": "application.declared_emi",
-    "status": "agreed",
-    "right": true
+    "status": "missing",
+    "right": false
    },
    {
     "file": "LF-302",
     "field": "application.years_in_business",
-    "status": "single",
-    "right": true
+    "status": "missing",
+    "right": false
    },
    {
     "file": "LF-302",
     "field": "bank_statement.business_name",
-    "status": "agreed",
-    "right": true
+    "status": "missing",
+    "right": false
    },
    {
     "file": "LF-302",
     "field": "bank_statement.period_from",
-    "status": "agreed",
-    "right": true
+    "status": "missing",
+    "right": false
    },
    {
     "file": "LF-302",
     "field": "bank_statement.period_to",
-    "status": "agreed",
-    "right": true
+    "status": "missing",
+    "right": false
    },
    {
     "file": "LF-302",
@@ -411,32 +440,32 @@
    {
     "file": "LF-302",
     "field": "financials.business_name",
-    "status": "agreed",
-    "right": true
+    "status": "missing",
+    "right": false
    },
    {
     "file": "LF-302",
     "field": "financials.sales",
-    "status": "unproven",
-    "right": true
+    "status": "missing",
+    "right": false
    },
    {
     "file": "LF-302",
     "field": "financials.net_profit",
-    "status": "unproven",
+    "status": "single",
     "right": true
    },
    {
     "file": "LF-302",
     "field": "financials.depreciation",
-    "status": "conflict",
-    "right": false
+    "status": "single",
+    "right": true
    },
    {
     "file": "LF-302",
     "field": "financials.interest",
-    "status": "unproven",
-    "right": true
+    "status": "missing",
+    "right": false
    },
    {
     "file": "LF-302",
@@ -1296,43 +1325,43 @@
     "file": "LF-301",
     "kind": "application",
     "known": false,
-    "seconds": 58.27
+    "seconds": 0.0
    },
    {
     "file": "LF-301",
     "kind": "bank_statement",
     "known": false,
-    "seconds": 38.32
+    "seconds": 0.0
    },
    {
     "file": "LF-301",
     "kind": "gst_summary",
     "known": false,
-    "seconds": 38.45
+    "seconds": 0.0
    },
    {
     "file": "LF-301",
     "kind": "financials",
     "known": false,
-    "seconds": 50.11
+    "seconds": 0.0
    },
    {
     "file": "LF-301",
     "kind": "credit_report",
     "known": false,
-    "seconds": 34.41
+    "seconds": 0.0
    },
    {
     "file": "LF-302",
     "kind": "application",
     "known": false,
-    "seconds": 97.78
+    "seconds": 0.0
    },
    {
     "file": "LF-302",
     "kind": "bank_statement",
     "known": false,
-    "seconds": 35.93
+    "seconds": 0.0
    },
    {
     "file": "LF-302",
@@ -1344,7 +1373,7 @@
     "file": "LF-302",
     "kind": "financials",
     "known": false,
-    "seconds": 45.41
+    "seconds": 0.0
    },
    {
     "file": "LF-302",
@@ -1538,29 +1567,29 @@
   {
    "file": "IN-E-clean",
    "field": "invoice.seller",
-   "status": "agreed",
-   "right": true,
-   "read": "Kaveri Traders Pvt Ltd",
+   "status": "missing",
+   "right": false,
+   "read": null,
    "true": "Kaveri Traders Pvt Ltd",
-   "why": null
+   "why": "Not found"
   },
   {
    "file": "IN-E-clean",
    "field": "invoice.seller_gstin",
-   "status": "agreed",
+   "status": "single",
    "right": true,
    "read": "29ABCDE1234F1Z5",
    "true": "29ABCDE1234F1Z5",
-   "why": null
+   "why": "Only one reader found this"
   },
   {
    "file": "IN-E-clean",
    "field": "invoice.buyer",
-   "status": "conflict",
+   "status": "missing",
    "right": false,
    "read": null,
    "true": "Trial Wholesale LLP",
-   "why": "Readers disagree: Synthetic Test Document or Trial Wholesale LLP"
+   "why": "Not found"
   },
   {
    "file": "IN-E-clean",
@@ -1574,20 +1603,20 @@
   {
    "file": "IN-E-clean",
    "field": "invoice.invoice_number",
-   "status": "agreed",
-   "right": true,
-   "read": "KT26276904",
+   "status": "missing",
+   "right": false,
+   "read": null,
    "true": "KT/26-27/6904",
-   "why": null
+   "why": "Not found"
   },
   {
    "file": "IN-E-clean",
    "field": "invoice.invoice_date",
-   "status": "agreed",
-   "right": true,
-   "read": "2026-10-28",
+   "status": "missing",
+   "right": false,
+   "read": null,
    "true": "2026-10-28",
-   "why": null
+   "why": "Not found"
   },
   {
    "file": "IN-E-clean",
@@ -1601,56 +1630,56 @@
   {
    "file": "IN-E-clean",
    "field": "invoice.subtotal",
-   "status": "agreed",
-   "right": true,
-   "read": 105817.42,
+   "status": "missing",
+   "right": false,
+   "read": null,
    "true": 105817.42,
-   "why": null
+   "why": "Not found"
   },
   {
    "file": "IN-E-clean",
    "field": "invoice.tax",
-   "status": "agreed",
-   "right": true,
-   "read": 19047.14,
+   "status": "missing",
+   "right": false,
+   "read": null,
    "true": 19047.14,
-   "why": null
+   "why": "Not found"
   },
   {
    "file": "IN-E-clean",
    "field": "invoice.total",
-   "status": "agreed",
-   "right": true,
-   "read": 124864.56,
+   "status": "missing",
+   "right": false,
+   "read": null,
    "true": 124864.56,
-   "why": null
+   "why": "Not found"
   },
   {
    "file": "IN-E-long",
    "field": "invoice.seller",
-   "status": "agreed",
-   "right": true,
-   "read": "Kaveri Traders Pvt Ltd",
+   "status": "missing",
+   "right": false,
+   "read": null,
    "true": "Kaveri Traders Pvt Ltd",
-   "why": null
+   "why": "Not found"
   },
   {
    "file": "IN-E-long",
    "field": "invoice.seller_gstin",
-   "status": "agreed",
+   "status": "single",
    "right": true,
    "read": "29ABCDE1234F1Z5",
    "true": "29ABCDE1234F1Z5",
-   "why": null
+   "why": "Only one reader found this"
   },
   {
    "file": "IN-E-long",
    "field": "invoice.buyer",
-   "status": "conflict",
+   "status": "missing",
    "right": false,
    "read": null,
    "true": "Demo Retail Mart",
-   "why": "Readers disagree: Synthetic Test Document or Demo Retail Mart"
+   "why": "Not found"
   },
   {
    "file": "IN-E-long",
@@ -1664,20 +1693,20 @@
   {
    "file": "IN-E-long",
    "field": "invoice.invoice_number",
-   "status": "agreed",
-   "right": true,
-   "read": "SB26277955",
+   "status": "missing",
+   "right": false,
+   "read": null,
    "true": "SB/26-27/7955",
-   "why": null
+   "why": "Not found"
   },
   {
    "file": "IN-E-long",
    "field": "invoice.invoice_date",
-   "status": "agreed",
-   "right": true,
-   "read": "2026-10-12",
+   "status": "missing",
+   "right": false,
+   "read": null,
    "true": "2026-10-12",
-   "why": null
+   "why": "Not found"
   },
   {
    "file": "IN-E-long",
@@ -1691,56 +1720,56 @@
   {
    "file": "IN-E-long",
    "field": "invoice.subtotal",
-   "status": "agreed",
-   "right": true,
-   "read": 1180043.53,
+   "status": "missing",
+   "right": false,
+   "read": null,
    "true": 1180043.53,
-   "why": null
+   "why": "Not found"
   },
   {
    "file": "IN-E-long",
    "field": "invoice.tax",
-   "status": "agreed",
-   "right": true,
-   "read": 212407.84,
+   "status": "missing",
+   "right": false,
+   "read": null,
    "true": 212407.84,
-   "why": null
+   "why": "Not found"
   },
   {
    "file": "IN-E-long",
    "field": "invoice.total",
-   "status": "agreed",
-   "right": true,
-   "read": 1392451.37,
+   "status": "missing",
+   "right": false,
+   "read": null,
    "true": 1392451.37,
-   "why": null
+   "why": "Not found"
   },
   {
    "file": "IN-E-wrong_total",
    "field": "invoice.seller",
-   "status": "agreed",
-   "right": true,
-   "read": "Kaveri Traders Pvt Ltd",
+   "status": "missing",
+   "right": false,
+   "read": null,
    "true": "Kaveri Traders Pvt Ltd",
-   "why": null
+   "why": "Not found"
   },
   {
    "file": "IN-E-wrong_total",
    "field": "invoice.seller_gstin",
-   "status": "agreed",
+   "status": "single",
    "right": true,
    "read": "29ABCDE1234F1Z5",
    "true": "29ABCDE1234F1Z5",
-   "why": null
+   "why": "Only one reader found this"
   },
   {
    "file": "IN-E-wrong_total",
    "field": "invoice.buyer",
-   "status": "conflict",
+   "status": "missing",
    "right": false,
    "read": null,
    "true": "Trial Wholesale LLP",
-   "why": "Readers disagree: Synthetic Test Document or Trial Wholesale LLP"
+   "why": "Not found"
   },
   {
    "file": "IN-E-wrong_total",
@@ -1754,20 +1783,20 @@
   {
    "file": "IN-E-wrong_total",
    "field": "invoice.invoice_number",
-   "status": "agreed",
-   "right": true,
-   "read": "KT26276826",
+   "status": "missing",
+   "right": false,
+   "read": null,
    "true": "KT/26-27/6826",
-   "why": null
+   "why": "Not found"
   },
   {
    "file": "IN-E-wrong_total",
    "field": "invoice.invoice_date",
-   "status": "agreed",
-   "right": true,
-   "read": "2026-10-28",
+   "status": "missing",
+   "right": false,
+   "read": null,
    "true": "2026-10-28",
-   "why": null
+   "why": "Not found"
   },
   {
    "file": "IN-E-wrong_total",
@@ -1781,11 +1810,11 @@
   {
    "file": "IN-E-wrong_total",
    "field": "invoice.subtotal",
-   "status": "unproven",
-   "right": true,
-   "read": 162930.63,
+   "status": "missing",
+   "right": false,
+   "read": null,
    "true": 162930.63,
-   "why": "Readers agree, but subtotal and tax do not add up to the total on this page"
+   "why": "Not found"
   },
   {
    "file": "IN-E-wrong_total",
@@ -1794,43 +1823,43 @@
    "right": false,
    "read": null,
    "true": 29327.52,
-   "why": "A reader gave a value that is not in the document"
+   "why": "Not found"
   },
   {
    "file": "IN-E-wrong_total",
    "field": "invoice.total",
-   "status": "unproven",
-   "right": true,
-   "read": 201258.15,
+   "status": "missing",
+   "right": false,
+   "read": null,
    "true": 201258.15,
-   "why": "Readers agree, but subtotal and tax do not add up to the total on this page"
+   "why": "Not found"
   },
   {
    "file": "IN-E-foreign",
    "field": "invoice.seller",
-   "status": "agreed",
-   "right": true,
-   "read": "Kaveri Traders Pvt Ltd",
+   "status": "missing",
+   "right": false,
+   "read": null,
    "true": "Kaveri Traders Pvt Ltd",
-   "why": null
+   "why": "Not found"
   },
   {
    "file": "IN-E-foreign",
    "field": "invoice.seller_gstin",
-   "status": "agreed",
+   "status": "single",
    "right": true,
    "read": "29ABCDE1234F1Z5",
    "true": "29ABCDE1234F1Z5",
-   "why": null
+   "why": "Only one reader found this"
   },
   {
    "file": "IN-E-foreign",
    "field": "invoice.buyer",
-   "status": "single",
-   "right": true,
-   "read": "Trial Wholesale LLP",
+   "status": "missing",
+   "right": false,
+   "read": null,
    "true": "Trial Wholesale LLP",
-   "why": "Only one reader found this"
+   "why": "Not found"
   },
   {
    "file": "IN-E-foreign",
@@ -1844,20 +1873,20 @@
   {
    "file": "IN-E-foreign",
    "field": "invoice.invoice_number",
-   "status": "agreed",
-   "right": true,
-   "read": "KT26276582",
+   "status": "missing",
+   "right": false,
+   "read": null,
    "true": "KT/26-27/6582",
-   "why": null
+   "why": "Not found"
   },
   {
    "file": "IN-E-foreign",
    "field": "invoice.invoice_date",
-   "status": "agreed",
-   "right": true,
-   "read": "2026-11-12",
+   "status": "missing",
+   "right": false,
+   "read": null,
    "true": "2026-11-12",
-   "why": null
+   "why": "Not found"
   },
   {
    "file": "IN-E-foreign",
@@ -1871,29 +1900,29 @@
   {
    "file": "IN-E-foreign",
    "field": "invoice.subtotal",
-   "status": "agreed",
-   "right": true,
-   "read": 155023.72,
+   "status": "missing",
+   "right": false,
+   "read": null,
    "true": 155023.72,
-   "why": null
+   "why": "Not found"
   },
   {
    "file": "IN-E-foreign",
    "field": "invoice.tax",
-   "status": "agreed",
-   "right": true,
-   "read": 27904.26,
+   "status": "missing",
+   "right": false,
+   "read": null,
    "true": 27904.26,
-   "why": null
+   "why": "Not found"
   },
   {
    "file": "IN-E-foreign",
    "field": "invoice.total",
-   "status": "agreed",
-   "right": true,
-   "read": 182927.98,
+   "status": "missing",
+   "right": false,
+   "read": null,
    "true": 182927.98,
-   "why": null
+   "why": "Not found"
   },
   {
    "file": "IN-E-scan",
@@ -3341,8 +3370,8 @@
    "file": "IN-E-clean",
    "kind": "invoice",
    "known": false,
-   "seconds": 82.66,
-   "failed": 0,
+   "seconds": 0.0,
+   "failed": 2,
    "rows": 7,
    "cells_right": 21,
    "cells": 21
@@ -3351,8 +3380,8 @@
    "file": "IN-E-long",
    "kind": "invoice",
    "known": false,
-   "seconds": 124.85999999999999,
-   "failed": 0,
+   "seconds": 0.0,
+   "failed": 2,
    "rows": 56,
    "cells_right": 168,
    "cells": 168
@@ -3361,8 +3390,8 @@
    "file": "IN-E-wrong_total",
    "kind": "invoice",
    "known": false,
-   "seconds": 269.56,
-   "failed": 0,
+   "seconds": 0.0,
+   "failed": 2,
    "rows": 6,
    "cells_right": 18,
    "cells": 18
@@ -3371,8 +3400,8 @@
    "file": "IN-E-foreign",
    "kind": "invoice",
    "known": false,
-   "seconds": 75.49000000000001,
-   "failed": 0,
+   "seconds": 0.0,
+   "failed": 2,
    "rows": 6,
    "cells_right": 18,
    "cells": 18

@@ -84,10 +84,10 @@ def main() -> None:
     }
     print(json.dumps(summary, indent=1))
     report = {"summary": summary, "loan_values": details(done), "loan_files": loan["details"], "invoice_values": values, "invoice_documents": papers, "real": real}  # fmt: skip
-    (REPORTS / "locked-3.json").write_text(json.dumps(report, indent=1), "utf-8")
+    (REPORTS / "locked-3-practice.json").write_text(json.dumps(report, indent=1), "utf-8")
     text = write(everything, loan["documents"] + papers, a.machine, None, 8).replace("# Practice results", "# Third locked results")  # fmt: skip
     text = text.replace("Made by `python -m evals.report`. These are the files the rules were built on, so the numbers are flattering.", "Made by `python -m evals.locked3.run`. The rules and models were frozen before these documents were written.")  # fmt: skip
-    (REPORTS / "locked-3.md").write_text(text, "utf-8")
+    (REPORTS / "locked-3-practice.md").write_text(text, "utf-8")
 
 
 if __name__ == "__main__":

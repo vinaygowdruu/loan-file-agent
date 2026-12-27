@@ -1542,29 +1542,29 @@
   {
    "file": "IN-C-scan",
    "field": "invoice.seller_gstin",
-   "status": "conflict",
-   "right": false,
-   "read": null,
-   "true": "29ABCDE1234F1Z5",
-   "why": "Readers disagree: GSTregn29ABCDE1234F1Z5 or 29ABCDE1234F1Z5"
-  },
-  {
-   "file": "IN-C-scan",
-   "field": "invoice.buyer",
    "status": "agreed",
    "right": true,
-   "read": "SampleExportsPvtLtd",
-   "true": "Sample Exports Pvt Ltd",
+   "read": "29ABCDE1234F1Z5",
+   "true": "29ABCDE1234F1Z5",
    "why": null
   },
   {
    "file": "IN-C-scan",
+   "field": "invoice.buyer",
+   "status": "unproven",
+   "right": true,
+   "read": "SampleExportsPvtLtd",
+   "true": "Sample Exports Pvt Ltd",
+   "why": "Readers agree, but the name seems to start on the line above"
+  },
+  {
+   "file": "IN-C-scan",
    "field": "invoice.buyer_gstin",
-   "status": "conflict",
-   "right": false,
-   "read": null,
+   "status": "agreed",
+   "right": true,
+   "read": "27WVMQL5504K1Z3",
    "true": "27WVMQL5504K1Z3",
-   "why": "Readers disagree: GSTregn27WVMQL5504K1Z3 or 27WVMQL5504K1Z3"
+   "why": null
   },
   {
    "file": "IN-C-scan",
@@ -2082,11 +2082,11 @@
   {
    "file": "IN-D-scan",
    "field": "invoice.seller_gstin",
-   "status": "conflict",
+   "status": "unproven",
    "right": false,
-   "read": null,
+   "read": "27RPRMV5018K1Z1",
    "true": "29ABCDE1234F1Z5",
-   "why": "Readers disagree: GSTIN27RPRMV5018K1Z1 or 27RPRMV5018K1Z1"
+   "why": "About 22% of the print on this scan could not be read, so compare every value on it"
   },
   {
    "file": "IN-D-scan",
@@ -2101,8 +2101,8 @@
    "file": "IN-D-scan",
    "field": "invoice.buyer_gstin",
    "status": "single",
-   "right": false,
-   "read": "GSTIN27RPRMV5018K1Z1",
+   "right": true,
+   "read": "27RPRMV5018K1Z1",
    "true": "27RPRMV5018K1Z1",
    "why": "Only one reader found this"
   },

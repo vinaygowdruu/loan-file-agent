@@ -1,5 +1,19 @@
 # Changelog
 
+## After the third test - 27 December 2026
+
+General fixes, each with a test:
+
+- Whole numbers may be answered as numbers. Before, Qwen wrote "use" or "testing" for months and years, at every size
+- A GSTIN and a PAN must have their fixed pattern. A name stuck to the number is cut off
+- A paper with an unknown title is sorted by two models that must agree, and code checks that it has the parts of such a paper
+- Cards and dashboards are read card by card, not straight across the page
+- A page whose letters are drawn as shapes is read with OCR
+- A name that starts on the line above goes to a person
+- The column reader finds years on two lines, and reads 96 of 111 figures on the 30 real pages used so far, none wrong
+
+The third locked set and its ten real pages are now practice.
+
 ## Third locked and real test - 27 December 2026
 
 Frozen as v2-frozen-3 with Qwen3 14B and Granite 4 Micro. Three wrong values were accepted (two GST numbers, one name) and the review target was missed, so there is no release. Details: docs/v2-results-3.md

@@ -14,7 +14,7 @@ from typing import Any
 from evals.run import REPORTS
 from loan_file_agent.fields import FIELDS, parse, same
 from loan_file_agent.proof import known_layout, prove_invoice
-from loan_file_agent.readers import HttpModel, Model, Recorded, classify, combine, read_with_model, read_with_patterns
+from loan_file_agent.readers import HttpModel, Model, Recorded, combine, read_with_model, read_with_patterns, sort_paper
 from loan_file_agent.reading import read_pdf
 from loan_file_agent.synth_invoice import Invoice, practice
 from loan_file_agent.table import line_items
@@ -45,18 +45,19 @@ def measure(
         known = known_layout("invoice", by_pattern)
         answers: list[dict[str, str | None]] = [{}, {}]
         seconds, failed = 0.0, 0
+        kind = sort_paper(doc, first, second)
         for i, reader in enumerate((first, None if known else second)):
-            if reader and classify(doc) == "invoice":
+            if reader and kind == "invoice":
                 try:
                     answers[i], used = read_with_model(reader, "invoice", rest)
                     seconds += used["seconds"]
                 except LookupError:
                     failed += 1
-        if classify(doc) != "invoice":  # the app sets such a paper aside, so none of its values count as read
+        if kind != "invoice":  # the app sets such a paper aside, so none of its values count as read
             by_pattern, answers = dict.fromkeys(by_pattern), [{}, {}]
             print("  type not recognised:", inv.id)
         fields = combine("invoice", doc, by_pattern, *answers)
-        if classify(doc) != "invoice":
+        if kind != "invoice":
             fields = {n: {**f, "status": "missing", "value": None} for n, f in fields.items()}
         prove_invoice(doc, fields)
         for name, f in fields.items():

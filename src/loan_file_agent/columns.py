@@ -8,14 +8,14 @@ from loan_file_agent.reading import Doc, Word, lines
 _YEAR = re.compile(r"(?<!\d)(20\d\d)(?:\s*[-/]\s*(?:20)?(\d\d))?(?!\d)")
 _FIGURE = re.compile(r"^\(?-?(?:\d[\d,]*(?:\.\d+)?|\.\d+)\)?$")
 _NIL = re.compile(r"^[-–—]+$")
-_PREFIX = re.compile(r"^(?:\(?[a-z0-9]{1,4}[).]\s+|[ivx]{1,5}\s+|[-–•]\s*)+", re.I)
+_PREFIX = re.compile(r"^(?:\(?(?:[a-z]|[ivxl]{1,6}|\d{1,2}[a-z]?)[).]\s*|[ivx]{1,5}\s+|\d{1,2}\s+|[-–•]\s*)+", re.I)
 _LABELS = {
     "sales": r"revenue from operations?\b|income from operations?\b|(?:net )?sales?\b|(?:net )?turnover\b|sale of (?:goods|products|services)",
     "net_profit": r"(?:net\s+)?\(?(?:profit|loss)\)?(?:\s*/\s*\(?(?:profit|loss)\)?)?\s*(?:after tax|for the (?:year|period))",
     "depreciation": r"depreciation\b",
     "interest": r"(?:finance|financial|financing) (?:costs?|charges|expenses?)\b|interest\b",
 }
-_NOT = re.compile(r"\bbefore\b|\bcomprehensive\b|\bgross\b|\bper share\b", re.I)
+_NOT = re.compile(r"\bbefore\b|\bcomprehensive\b|\bgross\b|\bper share\b|\binterest (?:income|received|earned)\b", re.I)
 
 
 @dataclass
@@ -49,13 +49,18 @@ def read_columns(doc: Doc) -> Columns | None:
     """None unless one heading row names two or more different years, side by side."""
     for page in doc.pages:
         found: Columns | None = None
-        for row in lines(page.words):
+        rows = lines(page.words)
+        for at, row in enumerate(rows):
             if found is None:
                 years = _years(row)
+                if len(years) == 1 and at + 1 < len(rows):  # "March, 2026" can stand a line above "2025"
+                    both = sorted(years + _years(rows[at + 1]), key=lambda y: y[1])
+                    if len(both) == 2 and abs(both[0][0] - both[1][0]) == 1:  # not a year inside a company number
+                        years = both
                 apart = all(b[1] - a[1] > 0.06 for a, b in zip(years, years[1:], strict=False))
                 if len(years) >= 2 and len({y for y, _ in years}) == len(years) and apart and years[0][1] > 0.35:
                     found = Columns(max(range(len(years)), key=lambda i: years[i][0]))  # noqa: B023
-                    count = len(years)
+                    count, places = len(years), [x for _, x in years]
                 continue
             tail: list[Word] = []
             for w in reversed(row):
@@ -63,7 +68,8 @@ def read_columns(doc: Doc) -> Columns | None:
                     tail.insert(0, w)
                 else:
                     break
-            if len(tail) == count and len(row) > count:
+            under = all(abs((w[1] + w[3]) / 2 - x) < 0.09 for w, x in zip(tail, places, strict=False))
+            if len(tail) == count and len(row) > count and under:
                 text = " ".join(w[0] for w in row)
                 label = " ".join(w[0] for w in row[: len(row) - count])
                 found.rows.append(Row(_PREFIX.sub("", label), text, tail))

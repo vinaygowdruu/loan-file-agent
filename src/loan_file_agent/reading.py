@@ -137,6 +137,63 @@ def lines(words: list[tuple[str, float, float, float, float]]) -> list[list[tupl
     return [sorted(row, key=lambda w: w[1]) for row in out]
 
 
+def _pieces(row: list[Word]) -> list[Word]:
+    """One line cut at wide gaps, each piece with its own box."""
+    out = [row[0]]
+    for w in row[1:]:
+        text, x0, top, x1, bottom = out[-1]
+        if w[1] - x1 > 0.03:
+            out.append(w)
+        else:
+            out[-1] = (f"{text} {w[0]}", x0, min(top, w[2]), w[3], max(bottom, w[4]))
+    return out
+
+
+def _cards(above: list[Word], below: list[Word], going: str) -> tuple[str, list[str]] | None:
+    """Cards and dashboards print a small label over or under a larger value, several side by side.
+    Read straight across, the values of neighbours mix. Returns which line holds the labels, and 'label: value' lines."""
+    a, b = _pieces(above), _pieces(below)
+    if len(a) != len(b) or (len(a) < 2 and not going):
+        return None
+    if any(abs(p[1] - q[1]) > 0.012 and abs(p[1] + p[3] - q[1] - q[3]) > 0.024 for p, q in zip(a, b, strict=True)):
+        return None
+    ha, hb = [p[4] - p[2] for p in a], [p[4] - p[2] for p in b]
+    if min(q[2] for q in b) - max(p[4] for p in a) > 1.6 * max(ha + hb):
+        return None
+    where = "above" if max(ha) * 1.2 <= min(hb) else "below" if max(hb) * 1.2 <= min(ha) else ""
+    labels, values = (a, b) if where == "above" else (b, a)
+    if not where or (going and going != where) or not all(re.search(r"^\D*[A-Za-z]{2}\D*$", p[0]) for p in labels):
+        return None
+    return where, [f"{p[0]}: {q[0]}" for p, q in zip(labels, values, strict=True)]
+
+
+def page_text(rows: list[list[Word]]) -> str:
+    """The text of a page, line by line. Cards are read one by one, when at least two rows of them follow each other."""
+
+    def cards(i: int, going: str) -> tuple[str, list[str]] | None:
+        return _cards(rows[i], rows[i + 1], going) if i + 1 < len(rows) else None
+
+    out: list[str] = []
+    i, going = 0, ""
+    while i < len(rows):
+        found = cards(i, going)
+        if not going and i:
+            # The first row may hold one card only. Then the next row decides.
+            after = cards(i + 2, "")
+            found = cards(i, after[0]) if after else None
+        elif not going:
+            found = None  # the first line is a title
+        if found:
+            going = found[0]
+            out += found[1]
+            i += 2
+        else:
+            going = ""
+            out.append(" ".join(w[0] for w in rows[i]))
+            i += 1
+    return "\n".join(out)
+
+
 _ocr: Any = None
 _pdfium = threading.RLock()  # PDFium crashes the whole process if two threads use it at once
 
@@ -190,6 +247,8 @@ def _ocr_words(data: bytes, index: int) -> tuple[list[Word], float, float]:
 
 def _dpi(page: Any) -> int:
     """Of the largest picture on the page."""
+    if not page.images:
+        return 0  # letters drawn as shapes: as sharp as we like
     big = max(page.images, key=lambda i: i["x1"] - i["x0"])
     return round(big["srcsize"][0] / max(big["x1"] - big["x0"], 1) * 72)
 
@@ -200,6 +259,8 @@ def _route(page: Any, visible: str) -> tuple[str, str]:
     picture = max(((i["x1"] - i["x0"]) * (i["bottom"] - i["top"]) for i in page.images), default=0) / area
     if not page.chars and page.images:
         return "ocr", "The page is a picture without text"
+    if len(visible.strip()) < 20:
+        return "ocr", "The file holds almost no text for this page, so it is read as people see it"
     if picture > 0.6:
         return "ocr", "The page is a picture. Text stored under it may differ from what people see, so it is not used"
     if picture > 0.25 and len(visible.strip()) < 60:
@@ -228,7 +289,7 @@ def read_pdf(name: str, data: bytes) -> Doc:
             quality, unread = 1.0, 0.0
             if route == "ocr":
                 words, quality, unread = _ocr_words(data, i)
-            text = "\n".join(" ".join(v[0] for v in row) for row in lines(words))
+            text = page_text(lines(words))
             doc.pages.append(
                 Page(
                     i + 1,
@@ -270,6 +331,27 @@ def _find_joined(doc: Doc, printed: str) -> dict[str, Any] | None:
     return None
 
 
+def _find_wrapped(doc: Doc, printed: str) -> dict[str, Any] | None:
+    """A name inside a sentence can go on in the next line: '... for Vistara Engineering Works / Enterprises, to be'."""
+    want = _plain(printed)
+    if re.search(r"\d", printed) or len(printed.split()) < 2:
+        return None
+    for page in doc.pages:
+        rows = lines(page.words)
+        for row, after in zip(rows, rows[1:], strict=False):
+            if abs(row[0][1] - after[0][1]) > 0.03 or row[-1][3] < 0.6 or after[0][2] - row[0][4] > 0.02:
+                continue
+            for start in range(max(0, len(row) - 6), len(row)):
+                got = "".join(w[0] for w in row[start:]).lower()
+                for w in after[:6]:
+                    got += w[0].lower()
+                    if _plain(got) == want:
+                        part = row[start:]
+                        box = [part[0][1], min(p[2] for p in part), part[-1][3], max(p[4] for p in part)]
+                        return {"page": page.number, "box": [round(b, 4) for b in box]}
+    return None
+
+
 def find(doc: Doc, printed: str) -> dict[str, Any] | None:
     """Where on the page is this printed value? None means it is not there (made up)."""
     want = _plain(printed)
@@ -292,7 +374,7 @@ def find(doc: Doc, printed: str) -> dict[str, Any] | None:
                         return {"page": page.number, "box": [round(b, 4) for b in box]}
                     if len(_plain(got)) > len(want) + 4:
                         break
-    return _find_joined(doc, printed)
+    return _find_joined(doc, printed) or _find_wrapped(doc, printed)
 
 
 def render(data: bytes, page: int, scale: float = 1.7) -> bytes:

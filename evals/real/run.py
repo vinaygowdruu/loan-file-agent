@@ -21,7 +21,7 @@ import pypdfium2
 from evals.run import REPORTS
 from loan_file_agent.fields import FIELDS, same
 from loan_file_agent.proof import known_layout
-from loan_file_agent.readers import HttpModel, Model, Recorded, classify, combine, read_with_model, read_with_patterns
+from loan_file_agent.readers import HttpModel, Model, Recorded, combine, read_with_model, read_with_patterns, sort_paper
 from loan_file_agent.reading import read_pdf
 
 HERE = Path(__file__).parent
@@ -41,7 +41,7 @@ def measure(first: Model, second: Model | None, pages: list[tuple[dict[str, Any]
     for item, data in pages:
         doc = read_pdf(item["file"], data)
         by_pattern = read_with_patterns("financials", doc.text)
-        kind = classify(doc)
+        kind = sort_paper(doc, first, second)
         both = [read_with_model(m, "financials", doc.text) if m else ({}, {"seconds": 0.0}) for m in (first, second)]
         answers = [x[0] for x in both]
         fields = combine("financials", doc, by_pattern, *answers)

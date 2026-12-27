@@ -5,7 +5,7 @@ from dataclasses import asdict, dataclass
 from typing import Any
 
 from loan_file_agent.fields import well_formed
-from loan_file_agent.reading import Doc, Word, lines
+from loan_file_agent.reading import Doc, Word, lines, page_text
 
 _HEAD = {  # scans often join two words: "Unitprice"
     "text": re.compile(r"^(description|particulars|goods|item|items|details|maal|saman|vastu)$", re.I),
@@ -60,6 +60,7 @@ def line_items(doc: Doc) -> tuple[list[Line], str]:
     rest: list[str] = []
     done = False
     for page in doc.pages:
+        left_over: list[list[Word]] = []
         head: dict[str, tuple[float, float]] | None = None
         last_bottom = 0.0
         for row in lines(page.words):
@@ -69,7 +70,7 @@ def line_items(doc: Doc) -> tuple[list[Line], str]:
                 continue
             printed = " ".join(w[0] for w in row)
             if head is None:
-                rest.append(printed)
+                left_over.append(row)
                 continue
             left = head["text"][0]
             cells: dict[str, str] = {}
@@ -99,7 +100,9 @@ def line_items(doc: Doc) -> tuple[list[Line], str]:
             else:
                 head = None  # the totals start here, or the page ends
                 done = "amount" in cells
-                rest.append(printed)
+                left_over.append(row)
+        if left_over:
+            rest.append(page_text(left_over))
     return out, "\n".join(rest)
 
 

@@ -127,6 +127,8 @@ def broken_name(doc: Doc, printed: str) -> str | None:
                         trouble = "Readers agree, but the name seems to start earlier"
                     elif end + 1 < len(row) and _goes_on(part[-1], row[end + 1]):
                         trouble = "Readers agree, but the name seems to go on"
+                    elif r and _continues(rows[r - 1], row, start):
+                        trouble = "Readers agree, but the name seems to start on the line above"
                     elif start == 0 and r and _wraps(rows[r - 1], row):
                         trouble = "Readers agree, but the name seems to start on the line above"
                     else:
@@ -144,6 +146,37 @@ _NOT_IN_ID = re.compile(
 def joined_id(printed: str) -> bool:
     """'SB/26-27/7221,18Nov2026': a scan closed the gap between the number and the date beside it."""
     return bool(_NOT_IN_ID.search(printed))
+
+
+_NOT_NAME = re.compile(
+    r"\b(?:name|holder|borrower|applicant|sellers?|buyer|customer|supplier|client|firm|entity|taxpayer|bill(?:ed)?|sold|ship(?:ped)?"
+    r"|from|to|for|dear|statement|report|account|invoice|summary|profit|loss|application|original|copy|bank|bureau|date|year)\b",
+    re.I,
+)
+
+
+def _continues(above: list[Word], row: list[Word], start: int) -> bool:
+    """'Bombay Metrics' over 'Supply Chain Limited': same place, same size, close together, and no label."""
+    first = row[start]
+    if start and first[1] - row[start - 1][3] < 0.03:
+        return False
+    over = [w for w in above if first[1] - 0.004 <= w[1] < first[1] + 0.35]
+    piece = over[:1]
+    for w in over[1:]:
+        if w[1] - piece[-1][3] > 0.03:
+            break
+        piece.append(w)
+    if not piece or abs(piece[0][1] - first[1]) > 0.004 or len(piece) > 4:
+        return False
+    high, tall = piece[0][4] - piece[0][2], first[4] - first[2]
+    text = " ".join(w[0] for w in piece)
+    return (
+        abs(high - tall) < 0.08 * tall
+        and first[2] - piece[0][4] < 0.8 * tall
+        and all(w[0][0].isupper() or w[0] in "&-" for w in piece)
+        and not re.search(r"\d|:$", text)
+        and not _NOT_NAME.search(text)
+    )
 
 
 def _wraps(above: list[Word], row: list[Word]) -> bool:
@@ -164,6 +197,8 @@ def rivals(doc: Doc, name: str, value: object, columns: Columns | None = None) -
             continue
         if name != "score" and re.search(r"\b(?:ended|ending|as at|as on)\b", whole, re.I) and whole not in this_year:
             continue  # a title: "for the year ended 31 March 2026"
+        if whole in this_year and name == "sales" and re.match(r"\W*(?:[ivx]+\b\W*)?total\b", whole, re.I):
+            continue  # "Total revenue" also counts other income
         if whole in this_year:  # a row with two years: last year's figure is not a rival
             figure = this_year[whole]
             line, after = (figure[0] if figure else ""), ""

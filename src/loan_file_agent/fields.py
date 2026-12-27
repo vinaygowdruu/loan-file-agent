@@ -146,6 +146,23 @@ def currencies(text: str) -> list[str]:
     return [code for code, rx in _CURRENCY.items() if re.search(rx, text, re.I)]
 
 
+_IDS = {
+    "gstin": re.compile(r"(?<!\d)\d{2}[A-Z]{5}\d{4}[A-Z][0-9A-Z]Z[0-9A-Z](?![0-9A-Z])"),
+    "pan": re.compile(r"(?<![0-9A-Z])[A-Z]{5}\d{4}[A-Z](?![0-9A-Z])"),
+}
+
+
+def only_id(name: str, printed: str) -> str | None:
+    """A GSTIN has 15 characters and a PAN 10, in a fixed pattern. 'Kaveri Traders 29ABCDE1234F1Z5' -> the number alone.
+    None when the pattern is not there once. Other numbers, such as an invoice number, stay as they are."""
+    rx = next((rx for k, rx in _IDS.items() if name == k or name.endswith(f"_{k}")), None)
+    if rx is None:
+        return printed
+    s = printed.upper()
+    found = set(rx.findall(s)) or set(rx.findall(re.sub(r"\s+", "", s)))
+    return found.pop() if len(found) == 1 else None
+
+
 def only_number(printed: str) -> str:
     """'48 months' -> '48'. Two numbers, as in '300 to 900', stay as they are."""
     found = re.findall(r"\d[\d,]*", printed)

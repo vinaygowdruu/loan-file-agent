@@ -15,7 +15,7 @@ from loan_file_agent.checks import run_checks, suggest, to_confirm
 from loan_file_agent.fields import FIELDS, OPTIONAL, kind_of
 from loan_file_agent.memo import write_note
 from loan_file_agent.proof import known_layout, prove_across, prove_invoice, prove_names
-from loan_file_agent.readers import Model, classify, combine, read_with_model, read_with_patterns
+from loan_file_agent.readers import Model, combine, read_with_model, read_with_patterns, sort_paper
 from loan_file_agent.reading import Doc, read_pdf
 from loan_file_agent.statement import facts, transactions
 from loan_file_agent.store import Store
@@ -49,7 +49,7 @@ def build(store: Store, model: Model | None, saver: BaseCheckpointSaver[Any], se
             except Exception as exc:  # noqa: BLE001 - a broken PDF must not stop the file
                 extra.append(f"{name}: cannot be opened ({type(exc).__name__})")
                 continue
-            kind = classify(doc)
+            kind = sort_paper(doc, model, second)
             if kind in OPTIONAL:
                 same = sum(kind_of(k) == kind for k in docs)
                 kind = f"{kind}-{same + 1}" if same else kind

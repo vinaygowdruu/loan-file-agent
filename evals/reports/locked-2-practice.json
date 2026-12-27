@@ -2318,11 +2318,11 @@
   {
    "file": "IN-J-scan",
    "field": "invoice.seller_gstin",
-   "status": "conflict",
-   "right": false,
-   "read": null,
+   "status": "single",
+   "right": true,
+   "read": "29ABCDE1234F1Z5",
    "true": "29ABCDE1234F1Z5",
-   "why": "Readers disagree: INVOICENO KT/26-27/3875 or 29ABCDE1234F1Z5"
+   "why": "Only one reader found this"
   },
   {
    "file": "IN-J-scan",
