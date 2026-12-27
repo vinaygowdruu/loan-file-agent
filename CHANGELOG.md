@@ -7,6 +7,7 @@ Fixed, each with a test:
 - An auditor who signs the accounts is not taken as the business. A name in only one document goes to a person
 - Dates such as "Dec 18, 2026" and "18th December 2026"
 - Amounts "in '000"
+- An invoice number that a scan joined to the date beside it goes to a person. The comparison of models found this
 - Tables of goods with headings in two languages ("Nag / Qty"), or with a discount column
 
 New: `6 - Compare the models.bat` reads the same 140 documents in six ways and shows quality, time and electricity.

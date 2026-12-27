@@ -4,9 +4,9 @@ import pytest
 from test_proof import line_of, page
 
 from evals.locked2.layouts import FILES, INVOICES, invoice, loan_file
-from loan_file_agent.fields import page_unit, parse
-from loan_file_agent.proof import prove_names, signs_as_auditor
-from loan_file_agent.readers import classify
+from loan_file_agent.fields import FIELDS, page_unit, parse
+from loan_file_agent.proof import joined_id, prove_names, signs_as_auditor
+from loan_file_agent.readers import classify, combine
 from loan_file_agent.reading import Doc, Page, read_pdf
 from loan_file_agent.table import line_items
 
@@ -95,6 +95,27 @@ def test_tables_of_goods(layout):
 def test_every_document_is_recognised(n):
     _, files = loan_file(*FILES[n])
     assert {k: classify(read_pdf(k, b)) for k, b in files.items()} == {k: k for k in files}
+
+
+@pytest.mark.parametrize(
+    ("printed", "joined"),
+    [
+        ("SB/26-27/7221,18NoV2026", True),
+        ("SB/26-27/7221 18 Nov 2026", True),
+        ("INV-88 05/11/2026", True),
+        ("SB/26-27/7221", False),
+        ("INV/2026-27/0414", False),
+        ("29ABCDE1234F1Z5", False),
+        ("29MARKP1234F1Z5", False),
+        ("KT-MAR-0012", False),
+        ("12/11/2026-27", False),
+    ],
+)
+def test_a_number_joined_to_the_date_goes_to_a_person(printed, joined):
+    assert joined_id(printed) is joined
+    said = {"invoice_number": printed}
+    f = combine("invoice", page(printed), dict.fromkeys(FIELDS["invoice"]), said, said)["invoice_number"]
+    assert f["status"] == ("unproven" if joined else "agreed")
 
 
 # ------------------------------------------------------------ choosing between models

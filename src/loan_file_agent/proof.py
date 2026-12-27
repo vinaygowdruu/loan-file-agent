@@ -134,6 +134,18 @@ def broken_name(doc: Doc, printed: str) -> str | None:
     return trouble
 
 
+_NOT_IN_ID = re.compile(
+    r",|\d\W*(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sept?(?:ember)?"
+    r"|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\W*20\d\d(?!\d)|(?<!\d)\d{1,2}([/.-])\d{1,2}\1\d{4}(?![\d-])",
+    re.I,
+)
+
+
+def joined_id(printed: str) -> bool:
+    """'SB/26-27/7221,18Nov2026': a scan closed the gap between the number and the date beside it."""
+    return bool(_NOT_IN_ID.search(printed))
+
+
 def _wraps(above: list[Word], row: list[Word]) -> bool:
     """A sentence that runs to the right edge and ends in a capital word goes on below."""
     last = above[-1]
@@ -228,6 +240,8 @@ def judge(
         f |= {"status": "unproven", "why": poor}
     elif FIELDS[kind][name][0] == "text" and (cut := broken_name(doc, f["printed"])):
         f |= {"status": "unproven", "why": cut}
+    elif FIELDS[kind][name][0] == "id" and joined_id(f["printed"]):
+        f |= {"status": "unproven", "why": "Readers agree, but this looks like two values joined together"}
     elif f["level"] == "sensitive" and not known:
         f |= {"status": "unproven", "why": "Readers agree, but an added line could fool them all. Look at the page"}
     elif kind == "invoice" and f["level"] == "sum":
