@@ -50,6 +50,8 @@ It takes about 2 seconds of model time per document on an RTX 4070 Ti Super.
 
 I left these faults in on purpose: fixing them after the last test would mean releasing something I never measured.
 
+The history shows the order: rules frozen, then new documents, then the run, then the result. The frozen versions: [test 1](https://github.com/vinaygowdruu/loan-file-agent/commit/f71113eb5c6bf24eb5b999e2fe9e6b2235b45f69) · [test 2](https://github.com/vinaygowdruu/loan-file-agent/commit/4fd63dfd8a072829e7b31a3d89e1dd8a316b37f9) · [test 3](https://github.com/vinaygowdruu/loan-file-agent/commit/795d0739ac8c682b073391a559b7e69b95b8ffc6) · [test 4](https://github.com/vinaygowdruu/loan-file-agent/commit/ee5dfd2610711582beb3548ae346190107d1d70c).
+
 Details: test [1](docs/v2-results-1.md), [2](docs/v2-results-2.md), [3](docs/v2-results-3.md), [4](docs/v2-results-4.md) · [choice of models](docs/v2-models.md) · [requirements](docs/v2-requirements.md) · [design](docs/v2-design.md)
 
 ### What I learned
