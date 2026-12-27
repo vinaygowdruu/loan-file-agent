@@ -18,6 +18,12 @@
 122,
 25.01
 ],
+"14dbb8b2e6f0c131f26be02d": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Demo Retail Mart\",\n  \"buyer_gstin\": \"27MFELT4985K1Z3\",\n  \"invoice_number\": \"INV/26-27/7855\",\n  \"invoice_date\": \"11-11-2026\",\n  \"subtotal\": \"US$ 1,81,162.00\",\n  \"tax\": \"US$ 32,609.16\",\n  \"total\": \"US$ 2,13,771.16\"\n}",
+399,
+159,
+21.8
+],
 "21280711c7b042f27e61e470": [
 "{\n  \"seller\": \"KaveriTraders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Example Stores\",\n  \"buyer_gstin\": \"27KDHEV7456K1Z7\",\n  \"invoice_number\": \"KT/26-27/7692\",\n  \"invoice_date\": \"19-0ct-2026\",\n  \"subtotal\": \"35,455.22\",\n  \"tax\": \"26,535.10\",\n  \"total\": \"1,73,952.28\"\n}",
 574,
@@ -149,6 +155,12 @@
 229,
 53,
 11.56
+],
+"787642b34c62185d16fc5445": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Sample Exports Pvt Ltd\",\n  \"buyer_gstin\": \"27GLGZK5848K1Z6\",\n  \"invoice_number\": \"INV/26-27/7196\",\n  \"invoice_date\": \"14-11-2026\",\n  \"subtotal\": \"11,67,193.92\",\n  \"tax\": \"2,10,094.90\",\n  \"total\": \"13,77,288.82\"\n}",
+403,
+157,
+38.69
 ],
 "7c07b66cd27d15031db14ae3": [
 "{\n  \"business_name\": \"Sahyadri Printers Enterprises\",\n  \"score\": \"775\",\n  \"active_emi\": \"INR 24,700\",\n  \"overdue\": \"INR 0\"\n}",
@@ -305,6 +317,12 @@
 510,
 49,
 14.6
+],
+"ecb32df6e7be2f74bacb897f": [
+"{\n  \"seller\": \"Kaveri Traders Pvt Ltd\",\n  \"seller_gstin\": \"29ABCDE1234F1Z5\",\n  \"buyer\": \"Sample Exports Pvt Ltd\",\n  \"buyer_gstin\": \"27JSTZR3861K1Z5\",\n  \"invoice_number\": \"INV/26-27/8794\",\n  \"invoice_date\": \"04-10-2026\",\n  \"subtotal\": \"1,97,381.85\",\n  \"tax\": \"35,528.74\",\n  \"total\": \"2,32,910.59\"\n}",
+398,
+152,
+53.59
 ],
 "ed30887c12161e046c12c689": [
 "{\n  \"business_name\": \"Tunga Engineering Works Enterprises\",\n  \"score\": \"770\",\n  \"active_emi\": \"Rs 48,200\",\n  \"overdue\": \"Rs 26,700\"\n}",

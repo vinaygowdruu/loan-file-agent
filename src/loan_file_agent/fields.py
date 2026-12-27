@@ -83,11 +83,18 @@ _PAGE_UNIT = re.compile(
     rf"|^\W*\w{{0,2}}\W*in\s*({_UNIT})s?\W*$",
     re.I | re.M,
 )
+# "(Rs. in '000)", "Amount in ₹ '000", "₹ in 000's". Three zeros on their own, so "Rs. 5,000" does not count.
+_PAGE_THOUSANDS = re.compile(
+    r"(?:₹|`|\brs\b\.?|\binr\b|\brupees\b)\s*(?:in\b)?\s*(?:['’‘`]\s*000|(?<=\s)000['’‘]\s*s)(?!\d)", re.I
+)
 _DATES = ("%d/%m/%Y", "%d-%m-%Y", "%d-%b-%Y", "%d %b %Y", "%d %B %Y", "%Y-%m-%d", "%d/%m/%y", "%d.%m.%Y", "%d-%m-%y")
+_DATES += ("%b %d %Y", "%B %d %Y", "%d-%b-%y")  # commas and "18th" are cleaned first
 
 
 def page_unit(text: str) -> int:
     """'(Rs. in lakhs)' at the top of a page multiplies every bare number on it."""
+    if _PAGE_THOUSANDS.search(text):
+        return 1_000
     found = _PAGE_UNIT.search(text)
     return _UNITS[(found.group(1) or found.group(2)).lower()] if found else 1
 
@@ -146,7 +153,8 @@ def only_number(printed: str) -> str:
 
 
 def day(printed: str) -> date | None:
-    s = re.sub(r"\s+", " ", printed.strip().rstrip("."))
+    s = re.sub(r"\s*,\s*|\s+", " ", printed.strip().rstrip("."))
+    s = re.sub(r"\b(\d{1,2})(?:st|nd|rd|th)\b", r"\1", s, flags=re.I)
     for fmt in _DATES:
         try:
             return datetime.strptime(s, fmt).date()

@@ -1,0 +1,752 @@
+[
+ {
+  "file": "aspire-37",
+  "field": "business_name",
+  "recognised": true,
+  "status": "single",
+  "right": false,
+  "read": "STATEMENT OF PROFIT AND LOSS",
+  "true": null,
+  "said": [
+   "STATEMENT OF PROFIT AND LOSS",
+   "SIG MAC & Co."
+  ],
+  "why": "Only one reader found this",
+  "seconds": 67.17
+ },
+ {
+  "file": "aspire-37",
+  "field": "sales",
+  "recognised": true,
+  "status": "unproven",
+  "right": true,
+  "read": 1762326000.0,
+  "true": 1762326000.0,
+  "said": [
+   "17,623.26",
+   "17,929.28 lakh"
+  ],
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 67.17
+ },
+ {
+  "file": "aspire-37",
+  "field": "net_profit",
+  "recognised": true,
+  "status": "unproven",
+  "right": true,
+  "read": 25613000.0,
+  "true": 25613000.0,
+  "said": [
+   "343.05",
+   "256.13 lakh"
+  ],
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 67.17
+ },
+ {
+  "file": "aspire-37",
+  "field": "depreciation",
+  "recognised": true,
+  "status": "unproven",
+  "right": true,
+  "read": 4614000.0,
+  "true": 4614000.0,
+  "said": [
+   "46.14",
+   "46.14 lakh"
+  ],
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 67.17
+ },
+ {
+  "file": "aspire-37",
+  "field": "interest",
+  "recognised": true,
+  "status": "unproven",
+  "right": true,
+  "read": 10127000.0,
+  "true": 10127000.0,
+  "said": [
+   "101.27",
+   "101.27 lakh"
+  ],
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 67.17
+ },
+ {
+  "file": "cselectric-15",
+  "field": "business_name",
+  "recognised": true,
+  "status": "agreed",
+  "right": true,
+  "read": "C&S Electric Limited",
+  "true": "C&S Electric Limited",
+  "said": [
+   "C&S Electric Limited",
+   "C&S Electric Limited"
+  ],
+  "why": null,
+  "seconds": 88.75
+ },
+ {
+  "file": "cselectric-15",
+  "field": "sales",
+  "recognised": true,
+  "status": "unproven",
+  "right": true,
+  "read": 28773700000.0,
+  "true": 28773700000.0,
+  "said": [
+   "28,773.70",
+   "23,944.73 million"
+  ],
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 88.75
+ },
+ {
+  "file": "cselectric-15",
+  "field": "net_profit",
+  "recognised": true,
+  "status": "unproven",
+  "right": true,
+  "read": 3209110000.0,
+  "true": 3209110000.0,
+  "said": [
+   "4,295.53",
+   "3,209.11 million"
+  ],
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 88.75
+ },
+ {
+  "file": "cselectric-15",
+  "field": "depreciation",
+  "recognised": true,
+  "status": "unproven",
+  "right": true,
+  "read": 648630000.0,
+  "true": 648630000.0,
+  "said": [
+   "335.77",
+   "648.63 million"
+  ],
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 88.75
+ },
+ {
+  "file": "cselectric-15",
+  "field": "interest",
+  "recognised": true,
+  "status": "unproven",
+  "right": true,
+  "read": 69230000.0,
+  "true": 69230000.0,
+  "said": [
+   "18.98",
+   "69.23 million"
+  ],
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 88.75
+ },
+ {
+  "file": "dhararail-118",
+  "field": "business_name",
+  "recognised": true,
+  "status": "missing",
+  "right": false,
+  "read": null,
+  "true": "Dhara Rail Projects Limited",
+  "said": [
+   "Mundra & Co.",
+   "Mundra & Co."
+  ],
+  "why": "A reader gave a value that is not in the document",
+  "seconds": 64.92
+ },
+ {
+  "file": "dhararail-118",
+  "field": "sales",
+  "recognised": true,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": 567372000.0,
+  "said": [
+   "5,832.96",
+   "5,832.96 ` Lakhs"
+  ],
+  "why": "The page shows different values: 5,832.96 or 5,673.72",
+  "seconds": 64.92
+ },
+ {
+  "file": "dhararail-118",
+  "field": "net_profit",
+  "recognised": true,
+  "status": "single",
+  "right": true,
+  "read": 154413000.0,
+  "true": 154413000.0,
+  "said": [
+   "1,544.13",
+   "1,544.13 ` Lakhs"
+  ],
+  "why": "Only one reader found this",
+  "seconds": 64.92
+ },
+ {
+  "file": "dhararail-118",
+  "field": "depreciation",
+  "recognised": true,
+  "status": "unproven",
+  "right": true,
+  "read": 418000.0,
+  "true": 418000.0,
+  "said": [
+   "4.18",
+   "4.18 ` Lakhs"
+  ],
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 64.92
+ },
+ {
+  "file": "dhararail-118",
+  "field": "interest",
+  "recognised": true,
+  "status": "unproven",
+  "right": true,
+  "read": 9233000.0,
+  "true": 9233000.0,
+  "said": [
+   "92.33",
+   "92.33 ` Lakhs"
+  ],
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 64.92
+ },
+ {
+  "file": "griptronics-19",
+  "field": "business_name",
+  "recognised": true,
+  "status": "agreed",
+  "right": true,
+  "read": "Griptronics Enterprises Private Limited",
+  "true": "Griptronics Enterprises Private Limited",
+  "said": [
+   "Griptronics Enterprises Private Limited",
+   "Griptronics Enterprises Private Limited"
+  ],
+  "why": null,
+  "seconds": 46.3
+ },
+ {
+  "file": "griptronics-19",
+  "field": "sales",
+  "recognised": true,
+  "status": "missing",
+  "right": true,
+  "read": null,
+  "true": null,
+  "said": [
+   null,
+   null
+  ],
+  "why": "The page prints a dash for this year",
+  "seconds": 46.3
+ },
+ {
+  "file": "griptronics-19",
+  "field": "net_profit",
+  "recognised": true,
+  "status": "missing",
+  "right": false,
+  "read": null,
+  "true": -61000.0,
+  "said": [
+   null,
+   null
+  ],
+  "why": "Not found",
+  "seconds": 46.3
+ },
+ {
+  "file": "griptronics-19",
+  "field": "depreciation",
+  "recognised": true,
+  "status": "unproven",
+  "right": false,
+  "read": 61000.0,
+  "true": null,
+  "said": [
+   "0.61",
+   "0.61"
+  ],
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 46.3
+ },
+ {
+  "file": "griptronics-19",
+  "field": "interest",
+  "recognised": true,
+  "status": "single",
+  "right": false,
+  "read": -8000.0,
+  "true": null,
+  "said": [
+   null,
+   "- 0.08"
+  ],
+  "why": "Only one reader found this",
+  "seconds": 46.3
+ },
+ {
+  "file": "midwest-87",
+  "field": "business_name",
+  "recognised": true,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": "Midwest Limited",
+  "said": [
+   "M S K A & Associates LLP (Formerly known as M S K A & Associates)",
+   "Chartered Accountants Midwest Limited (Formerly known as Midwest Private Limited)"
+  ],
+  "why": "Readers disagree: M S K A & Associates LLP (Formerly known as M S K A & Associates) or Chartered Accountants Midwest Limited (Formerly known as Midwest Private Limited)",
+  "seconds": 120.97
+ },
+ {
+  "file": "midwest-87",
+  "field": "sales",
+  "recognised": true,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": 4217710000.0,
+  "said": [
+   null,
+   "4,217.71"
+  ],
+  "why": "The page shows different values: 4,217.71 or 25",
+  "seconds": 120.97
+ },
+ {
+  "file": "midwest-87",
+  "field": "net_profit",
+  "recognised": true,
+  "status": "single",
+  "right": true,
+  "read": 976280000.0,
+  "true": 976280000.0,
+  "said": [
+   "Yes",
+   "976.28"
+  ],
+  "why": "Only one reader found this",
+  "seconds": 120.97
+ },
+ {
+  "file": "midwest-87",
+  "field": "depreciation",
+  "recognised": true,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": 190300000.0,
+  "said": [
+   "Yes",
+   "190.30"
+  ],
+  "why": "The page shows different values: 190.30 or 35",
+  "seconds": 120.97
+ },
+ {
+  "file": "midwest-87",
+  "field": "interest",
+  "recognised": true,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": 84170000.0,
+  "said": [
+   null,
+   "84.17"
+  ],
+  "why": "The page shows different values: 84.17 or 34",
+  "seconds": 120.97
+ },
+ {
+  "file": "mos-107",
+  "field": "business_name",
+  "recognised": true,
+  "status": "agreed",
+  "right": true,
+  "read": "MOS Utility Limited",
+  "true": "MOS Utility Limited",
+  "said": [
+   "MOS Utility Limited",
+   "MOS Utility Limited"
+  ],
+  "why": null,
+  "seconds": 75.72
+ },
+ {
+  "file": "mos-107",
+  "field": "sales",
+  "recognised": true,
+  "status": "unproven",
+  "right": true,
+  "read": 2410735000.0,
+  "true": 2410735000.0,
+  "said": [
+   "24107.35",
+   "24760.96"
+  ],
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 75.72
+ },
+ {
+  "file": "mos-107",
+  "field": "net_profit",
+  "recognised": true,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": 148669000.0,
+  "said": [
+   "1486.69",
+   "1486.69"
+  ],
+  "why": "The page shows different values: 1486.69 or 0.58",
+  "seconds": 75.72
+ },
+ {
+  "file": "mos-107",
+  "field": "depreciation",
+  "recognised": true,
+  "status": "unproven",
+  "right": true,
+  "read": 38758000.0,
+  "true": 38758000.0,
+  "said": [
+   "387.58",
+   "387.58"
+  ],
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 75.72
+ },
+ {
+  "file": "mos-107",
+  "field": "interest",
+  "recognised": true,
+  "status": "unproven",
+  "right": true,
+  "read": 43082000.0,
+  "true": 43082000.0,
+  "said": [
+   "430.82",
+   "430.82"
+  ],
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 75.72
+ },
+ {
+  "file": "mymudra-74",
+  "field": "business_name",
+  "recognised": true,
+  "status": "missing",
+  "right": true,
+  "read": null,
+  "true": null,
+  "said": [
+   "Sangita Gupta & Associates",
+   "SANGITA GUPTA & ASSOCIATES"
+  ],
+  "why": "A reader gave a value that is not in the document",
+  "seconds": 63.28
+ },
+ {
+  "file": "mymudra-74",
+  "field": "sales",
+  "recognised": true,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": 1173418000.0,
+  "said": [
+   "11,779.39",
+   "11,779.39"
+  ],
+  "why": "The page shows different values: 11,779.39 or 11,734.18",
+  "seconds": 63.28
+ },
+ {
+  "file": "mymudra-74",
+  "field": "net_profit",
+  "recognised": true,
+  "status": "unproven",
+  "right": true,
+  "read": 120033000.0,
+  "true": 120033000.0,
+  "said": [
+   "1,200.33",
+   "1,200.33"
+  ],
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 63.28
+ },
+ {
+  "file": "mymudra-74",
+  "field": "depreciation",
+  "recognised": true,
+  "status": "unproven",
+  "right": true,
+  "read": 15389000.0,
+  "true": 15389000.0,
+  "said": [
+   "153.89",
+   "153.89"
+  ],
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 63.28
+ },
+ {
+  "file": "mymudra-74",
+  "field": "interest",
+  "recognised": true,
+  "status": "unproven",
+  "right": true,
+  "read": 14286000.0,
+  "true": 14286000.0,
+  "said": [
+   "420.18",
+   "142.86"
+  ],
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 63.28
+ },
+ {
+  "file": "pilife-13",
+  "field": "business_name",
+  "recognised": true,
+  "status": "agreed",
+  "right": true,
+  "read": "PI Life Science Research Limited",
+  "true": "PI Life Science Research Limited",
+  "said": [
+   "PI Life Science Research Limited",
+   "PI Life Science Research Limited"
+  ],
+  "why": null,
+  "seconds": 76.77000000000001
+ },
+ {
+  "file": "pilife-13",
+  "field": "sales",
+  "recognised": true,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": 80720000.0,
+  "said": [
+   "201.60",
+   "80.72 million"
+  ],
+  "why": "Readers disagree: 201.60 or 80.72",
+  "seconds": 76.77000000000001
+ },
+ {
+  "file": "pilife-13",
+  "field": "net_profit",
+  "recognised": true,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": 180230000.0,
+  "said": [
+   "180.23",
+   "47.03 million"
+  ],
+  "why": "Readers disagree: 180.23 or 47.03",
+  "seconds": 76.77000000000001
+ },
+ {
+  "file": "pilife-13",
+  "field": "depreciation",
+  "recognised": true,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": 200000.0,
+  "said": [
+   "0.20",
+   "0.20 million"
+  ],
+  "why": "The page shows different values: 0.20 or 23",
+  "seconds": 76.77000000000001
+ },
+ {
+  "file": "pilife-13",
+  "field": "interest",
+  "recognised": true,
+  "status": "conflict",
+  "right": true,
+  "read": null,
+  "true": null,
+  "said": [
+   "24.91",
+   "52.98 million"
+  ],
+  "why": "Readers disagree: (24.91) or 24.91 or 52.98",
+  "seconds": 76.77000000000001
+ },
+ {
+  "file": "subros-92",
+  "field": "business_name",
+  "recognised": true,
+  "status": "agreed",
+  "right": true,
+  "read": "Subros Limited",
+  "true": "Subros Limited",
+  "said": [
+   "Subros Limited",
+   "Subros Limited"
+  ],
+  "why": null,
+  "seconds": 67.36
+ },
+ {
+  "file": "subros-92",
+  "field": "sales",
+  "recognised": true,
+  "status": "unproven",
+  "right": true,
+  "read": 37555166000.0,
+  "true": 37555166000.0,
+  "said": [
+   "3,79,416.50",
+   "3,79,416.50"
+  ],
+  "why": "Read from the column of the latest year. A model says 3,79,416.50",
+  "seconds": 67.36
+ },
+ {
+  "file": "subros-92",
+  "field": "net_profit",
+  "recognised": true,
+  "status": "unproven",
+  "right": true,
+  "read": 1657775000.0,
+  "true": 1657775000.0,
+  "said": [
+   "16,577.75",
+   "16,577.75"
+  ],
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 67.36
+ },
+ {
+  "file": "subros-92",
+  "field": "depreciation",
+  "recognised": true,
+  "status": "unproven",
+  "right": true,
+  "read": 1249286000.0,
+  "true": 1249286000.0,
+  "said": [
+   "12,492.86",
+   "12,492.86"
+  ],
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 67.36
+ },
+ {
+  "file": "subros-92",
+  "field": "interest",
+  "recognised": true,
+  "status": "unproven",
+  "right": true,
+  "read": 96306000.0,
+  "true": 96306000.0,
+  "said": [
+   "5,451.23",
+   "963.06"
+  ],
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 67.36
+ },
+ {
+  "file": "tatapower-12",
+  "field": "business_name",
+  "recognised": false,
+  "status": "unproven",
+  "right": false,
+  "read": "Tr Jeluri Hinlewndi rower Transmlston Umited",
+  "true": "TP Jejuri Hinjewadi Power Transmission Limited",
+  "said": [
+   "Tr Jeluri Hinlewndi rower Transmlston Umited",
+   "Tr Jeluri Hinlewndi rower Transmlston Umited"
+  ],
+  "why": "About 17% of the print on this scan could not be read, so compare every value on it",
+  "seconds": 62.989999999999995
+ },
+ {
+  "file": "tatapower-12",
+  "field": "sales",
+  "recognised": false,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": 25025000.0,
+  "said": [
+   "14 250.25",
+   "250.25"
+  ],
+  "why": "The page shows different values: 250.25 or 14",
+  "seconds": 62.989999999999995
+ },
+ {
+  "file": "tatapower-12",
+  "field": "net_profit",
+  "recognised": false,
+  "status": "conflict",
+  "right": false,
+  "read": null,
+  "true": -550000.0,
+  "said": [
+   "5.50",
+   "5.50"
+  ],
+  "why": "The page shows different values: 5.50 or (5.50)",
+  "seconds": 62.989999999999995
+ },
+ {
+  "file": "tatapower-12",
+  "field": "depreciation",
+  "recognised": false,
+  "status": "single",
+  "right": false,
+  "read": 8.12,
+  "true": null,
+  "said": [
+   "15 247.84",
+   "8.12"
+  ],
+  "why": "Only one reader found this",
+  "seconds": 62.989999999999995
+ },
+ {
+  "file": "tatapower-12",
+  "field": "interest",
+  "recognised": false,
+  "status": "unproven",
+  "right": false,
+  "read": 12.0,
+  "true": null,
+  "said": [
+   "12",
+   "12"
+  ],
+  "why": "About 17% of the print on this scan could not be read, so compare every value on it",
+  "seconds": 62.989999999999995
+ }
+]

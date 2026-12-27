@@ -26,7 +26,15 @@ from loan_file_agent.fields import (
     well_formed,
     without_unit,
 )
-from loan_file_agent.proof import is_issuer, judge, judge_currency, known_layout, nothing_printed, tidy_name
+from loan_file_agent.proof import (
+    is_issuer,
+    judge,
+    judge_currency,
+    known_layout,
+    nothing_printed,
+    signs_as_auditor,
+    tidy_name,
+)
 from loan_file_agent.reading import Doc, find, segments
 
 PROMPT_VERSION = "extract-1"
@@ -278,7 +286,7 @@ def combine(
             printed = answers.get(name)
             if value_kind == "text":
                 printed = tidy_name(printed)
-                if printed and is_issuer(kind, doc, printed):
+                if printed and (is_issuer(kind, doc, printed) or signs_as_auditor(doc, printed)):
                     continue
             if printed and value_kind == "money":
                 printed = without_unit(printed, unit)

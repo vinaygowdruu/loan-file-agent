@@ -54,10 +54,10 @@ def main() -> None:
     print(json.dumps(short, indent=1))
     for f in loan["details"]:
         print(f)
-    (REPORTS / "locked-2.json").write_text(json.dumps({"loan": loan, "invoice_values": values, "invoice_documents": papers}, indent=1), "utf-8")  # fmt: skip
-    text = write(everything, loan["documents"] + papers, a.machine, None, 8).replace("# Practice results", "# Second locked results")  # fmt: skip
-    text = text.replace("Made by `python -m evals.report`. These are the files the rules were built on, so the numbers are flattering.", "Made by `python -m evals.locked2.run`. The rules were frozen before these documents were written.")  # fmt: skip
-    (REPORTS / "locked-2.md").write_text(text, "utf-8")
+    (REPORTS / "locked-2-practice.json").write_text(json.dumps({"loan": loan, "invoice_values": values, "invoice_documents": papers}, indent=1), "utf-8")  # fmt: skip
+    text = write(everything, loan["documents"] + papers, a.machine, None, 8).replace("# Practice results", "# Second locked set, now practice")  # fmt: skip
+    text = text.replace("Made by `python -m evals.report`. These are the files the rules were built on, so the numbers are flattering.", "Made by `python -m evals.locked2.run`. The rules were corrected on these documents, so the numbers are flattering. The one honest run is in locked-2.md.")  # fmt: skip
+    (REPORTS / "locked-2-practice.md").write_text(text, "utf-8")
 
 
 if __name__ == "__main__":

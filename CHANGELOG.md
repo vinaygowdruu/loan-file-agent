@@ -1,5 +1,18 @@
 # Changelog
 
+## After the second test - 27 December 2026
+
+Fixed, each with a test:
+
+- An auditor who signs the accounts is not taken as the business. A name in only one document goes to a person
+- Dates such as "Dec 18, 2026" and "18th December 2026"
+- Amounts "in '000"
+- Tables of goods with headings in two languages ("Nag / Qty"), or with a discount column
+
+New: `6 - Compare the models.bat` reads the same 140 documents in six ways and shows quality, time and electricity.
+
+The second locked set and the second ten real pages are now practice. The next honest result needs new documents.
+
 ## Second locked and real test - 27 December 2026
 
 Fixed after the first test, each with a test in the repository: an adviser's name taken as the business name, white titles on dark bars removed as hidden text, amounts in lakh, crore and million with the rupee sign, units inside quantity cells, and last year's column taken for this year's.

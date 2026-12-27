@@ -11,7 +11,8 @@
    "STANDALONE PROFIT AND LOSS STATEMENT",
    "STANDALONE"
   ],
-  "why": "Readers disagree: STANDALONE PROFIT AND LOSS STATEMENT or STANDALONE"
+  "why": "Readers disagree: STANDALONE PROFIT AND LOSS STATEMENT or STANDALONE",
+  "seconds": 60.07000000000001
  },
  {
   "file": "balaji-122",
@@ -25,7 +26,8 @@
    "13,547.64",
    "24,13,547.64"
   ],
-  "why": "Readers agree, but an added line could fool them all. Look at the page"
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 60.07000000000001
  },
  {
   "file": "balaji-122",
@@ -39,7 +41,8 @@
    "943.69",
    "943.69"
   ],
-  "why": "Readers agree, but an added line could fool them all. Look at the page"
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 60.07000000000001
  },
  {
   "file": "balaji-122",
@@ -53,7 +56,8 @@
    "99.65",
    "99.65"
   ],
-  "why": "Readers agree, but an added line could fool them all. Look at the page"
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 60.07000000000001
  },
  {
   "file": "balaji-122",
@@ -67,7 +71,8 @@
    "321.81",
    "321.81"
   ],
-  "why": "Readers agree, but an added line could fool them all. Look at the page"
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 60.07000000000001
  },
  {
   "file": "omnitech-104",
@@ -81,7 +86,8 @@
    "Omnitech Engineering Limited",
    "Omnitech Engineering Limited"
   ],
-  "why": null
+  "why": null,
+  "seconds": 66.87
  },
  {
   "file": "omnitech-104",
@@ -95,7 +101,8 @@
    "5,116.82",
    "3,448.16"
   ],
-  "why": "Readers agree, but an added line could fool them all. Look at the page"
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 66.87
  },
  {
   "file": "omnitech-104",
@@ -109,7 +116,8 @@
    "771.97",
    "435.91"
   ],
-  "why": "Readers agree, but an added line could fool them all. Look at the page"
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 66.87
  },
  {
   "file": "omnitech-104",
@@ -123,7 +131,8 @@
    "460.33",
    "365.83"
   ],
-  "why": "Readers agree, but an added line could fool them all. Look at the page"
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 66.87
  },
  {
   "file": "omnitech-104",
@@ -137,21 +146,23 @@
    "390.58",
    "292.32"
   ],
-  "why": "Readers agree, but an added line could fool them all. Look at the page"
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 66.87
  },
  {
   "file": "likhitha-142",
   "field": "business_name",
   "recognised": true,
-  "status": "conflict",
-  "right": true,
-  "read": null,
+  "status": "single",
+  "right": false,
+  "read": "Corporate Statutory Financial",
   "true": null,
   "said": [
    "Corporate Statutory Financial",
    "NSVR & ASSOCIATES LLP"
   ],
-  "why": "Readers disagree: Corporate Statutory Financial or NSVR & ASSOCIATES LLP"
+  "why": "Only one reader found this",
+  "seconds": 77.36
  },
  {
   "file": "likhitha-142",
@@ -165,7 +176,8 @@
    "45,673.44",
    "51,791.08"
   ],
-  "why": "Readers agree, but an added line could fool them all. Look at the page"
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 77.36
  },
  {
   "file": "likhitha-142",
@@ -179,7 +191,8 @@
    "4,002.10",
    "6,936.99"
   ],
-  "why": "Readers agree, but an added line could fool them all. Look at the page"
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 77.36
  },
  {
   "file": "likhitha-142",
@@ -193,7 +206,8 @@
    "712.17",
    "593.41"
   ],
-  "why": "Readers agree, but an added line could fool them all. Look at the page"
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 77.36
  },
  {
   "file": "likhitha-142",
@@ -207,7 +221,8 @@
    "106.53",
    "112.77"
   ],
-  "why": "Readers agree, but an added line could fool them all. Look at the page"
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 77.36
  },
  {
   "file": "yudiz-57",
@@ -221,7 +236,8 @@
    "Yudiz Solutions Limited",
    "Yudiz Solutions Limited"
   ],
-  "why": null
+  "why": null,
+  "seconds": 70.3
  },
  {
   "file": "yudiz-57",
@@ -235,7 +251,8 @@
    "2,332.41",
    "2,397.42 lakhs"
   ],
-  "why": "Read from the column of the latest year. A model says 2,332.41 or 2,397.42"
+  "why": "Read from the column of the latest year. A model says 2,332.41 or 2,397.42",
+  "seconds": 70.3
  },
  {
   "file": "yudiz-57",
@@ -249,7 +266,8 @@
    "36.03",
    "56.06 lakhs"
   ],
-  "why": "Readers agree, but an added line could fool them all. Look at the page"
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 70.3
  },
  {
   "file": "yudiz-57",
@@ -263,7 +281,8 @@
    "59.45",
    "59.45 lakhs"
   ],
-  "why": "Read from the column of the latest year. A model says 59.45"
+  "why": "Read from the column of the latest year. A model says 59.45",
+  "seconds": 70.3
  },
  {
   "file": "yudiz-57",
@@ -277,7 +296,8 @@
    "7.50",
    "7.50 lakhs"
   ],
-  "why": "Read from the column of the latest year. A model says 7.50"
+  "why": "Read from the column of the latest year. A model says 7.50",
+  "seconds": 70.3
  },
  {
   "file": "powergrid-24",
@@ -291,7 +311,8 @@
    "POWERGRID Khavda II-C Transmission Limited",
    "POWERGRID Khavda II-C Transmission Limited"
   ],
-  "why": null
+  "why": null,
+  "seconds": 57.17
  },
  {
   "file": "powergrid-24",
@@ -305,7 +326,8 @@
    "30,866.75",
    "30,960.41"
   ],
-  "why": "Readers agree, but an added line could fool them all. Look at the page"
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 57.17
  },
  {
   "file": "powergrid-24",
@@ -319,7 +341,8 @@
    "5,256.83",
    "5,256.83"
   ],
-  "why": "Readers agree, but an added line could fool them all. Look at the page"
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 57.17
  },
  {
   "file": "powergrid-24",
@@ -333,7 +356,8 @@
    "959.02",
    "959.02"
   ],
-  "why": "Readers agree, but an added line could fool them all. Look at the page"
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 57.17
  },
  {
   "file": "powergrid-24",
@@ -347,7 +371,8 @@
    "20,426.45",
    "20,426.45"
   ],
-  "why": "Readers agree, but an added line could fool them all. Look at the page"
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 57.17
  },
  {
   "file": "aaidea-15",
@@ -361,7 +386,8 @@
    "Aaidea Solutions Limited",
    "AAIDEA SOLUTIONS LIMITED"
   ],
-  "why": null
+  "why": null,
+  "seconds": 57.0
  },
  {
   "file": "aaidea-15",
@@ -375,7 +401,8 @@
    "68.66",
    "68.66 crore"
   ],
-  "why": "The page shows different values: 58.19 or 68.66"
+  "why": "The page shows different values: 58.19 or 68.66",
+  "seconds": 57.0
  },
  {
   "file": "aaidea-15",
@@ -389,7 +416,8 @@
    "4.81",
    "4.81 crore"
   ],
-  "why": "Readers agree, but an added line could fool them all. Look at the page"
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 57.0
  },
  {
   "file": "aaidea-15",
@@ -403,7 +431,8 @@
    "5.23",
    "5.23 crore"
   ],
-  "why": "Readers agree, but an added line could fool them all. Look at the page"
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 57.0
  },
  {
   "file": "aaidea-15",
@@ -417,7 +446,8 @@
    "5.00",
    "4.51 crore"
   ],
-  "why": "Readers agree, but an added line could fool them all. Look at the page"
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 57.0
  },
  {
   "file": "mahindra-12",
@@ -431,7 +461,8 @@
    "2 X 2 LOGISTICS PRIVATE LIMITED",
    "2 X 2 LOGISTICS PRIVATE LIMITED"
   ],
-  "why": null
+  "why": null,
+  "seconds": 68.57
  },
  {
   "file": "mahindra-12",
@@ -445,7 +476,8 @@
    "20",
    "11,120.60 lakh"
   ],
-  "why": "Readers agree, but an added line could fool them all. Look at the page"
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 68.57
  },
  {
   "file": "mahindra-12",
@@ -459,7 +491,8 @@
    "1,441.23",
    "1,441.23 lakh"
   ],
-  "why": "Readers agree, but an added line could fool them all. Look at the page"
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 68.57
  },
  {
   "file": "mahindra-12",
@@ -473,7 +506,8 @@
    "608.76",
    "608.76 lakh"
   ],
-  "why": "Readers agree, but an added line could fool them all. Look at the page"
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 68.57
  },
  {
   "file": "mahindra-12",
@@ -487,7 +521,8 @@
    "- 322.78",
    "328.24 lakh"
   ],
-  "why": "Readers agree, but an added line could fool them all. Look at the page"
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 68.57
  },
  {
   "file": "mahindra-130",
@@ -501,7 +536,8 @@
    "MLL EXPRESS SERVICES PRIVATE LIMITED",
    "MLL EXPRESS SERVICES PRIVATE LIMITED"
   ],
-  "why": null
+  "why": null,
+  "seconds": 71.89
  },
  {
   "file": "mahindra-130",
@@ -515,7 +551,8 @@
    "45,915.58",
    "45,915.58 lakhs"
   ],
-  "why": "Readers agree, but an added line could fool them all. Look at the page"
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 71.89
  },
  {
   "file": "mahindra-130",
@@ -529,7 +566,8 @@
    "-6,826.70",
    "-6,826.70 lakhs"
   ],
-  "why": "Readers agree, but an added line could fool them all. Look at the page"
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 71.89
  },
  {
   "file": "mahindra-130",
@@ -543,7 +581,8 @@
    "2,476.50",
    "2,476.50 lakhs"
   ],
-  "why": "Readers agree, but an added line could fool them all. Look at the page"
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 71.89
  },
  {
   "file": "mahindra-130",
@@ -557,7 +596,8 @@
    "2,470.21",
    "1,235.01 lakhs"
   ],
-  "why": "Readers agree, but an added line could fool them all. Look at the page"
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 71.89
  },
  {
   "file": "pillstrong-infra-17",
@@ -571,7 +611,8 @@
    "PILLSTRONG INFRA PRIVATE LIMITED",
    "PILLSTRONG INFRA PRIVATE LIMITED"
   ],
-  "why": null
+  "why": null,
+  "seconds": 51.5
  },
  {
   "file": "pillstrong-infra-17",
@@ -585,7 +626,8 @@
    "5.57",
    "5.57"
   ],
-  "why": "Read from the column of the latest year. A model says 5.57"
+  "why": "Read from the column of the latest year. A model says 5.57",
+  "seconds": 51.5
  },
  {
   "file": "pillstrong-infra-17",
@@ -599,7 +641,8 @@
    "-1.96",
    "0.38"
   ],
-  "why": "Readers agree, but an added line could fool them all. Look at the page"
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 51.5
  },
  {
   "file": "pillstrong-infra-17",
@@ -613,7 +656,8 @@
    "7.60",
    null
   ],
-  "why": "Only one reader found this"
+  "why": "Only one reader found this",
+  "seconds": 51.5
  },
  {
   "file": "pillstrong-infra-17",
@@ -627,7 +671,8 @@
    "2.39",
    "0.04"
   ],
-  "why": "Read from the column of the latest year. A model says 2.39 or 0.04"
+  "why": "Read from the column of the latest year. A model says 2.39 or 0.04",
+  "seconds": 51.5
  },
  {
   "file": "dependencia-logistics-19",
@@ -641,7 +686,8 @@
    "Dependencia Logistics Private Limited",
    "Dependencia Logistics Private Limited"
   ],
-  "why": null
+  "why": null,
+  "seconds": 46.68
  },
  {
   "file": "dependencia-logistics-19",
@@ -655,7 +701,8 @@
    "16",
    "2.96"
   ],
-  "why": "The page prints a dash for this year"
+  "why": "The page prints a dash for this year",
+  "seconds": 46.68
  },
  {
   "file": "dependencia-logistics-19",
@@ -669,7 +716,8 @@
    "2.45",
    "2.45"
   ],
-  "why": "Readers agree, but an added line could fool them all. Look at the page"
+  "why": "Readers agree, but an added line could fool them all. Look at the page",
+  "seconds": 46.68
  },
  {
   "file": "dependencia-logistics-19",
@@ -683,7 +731,8 @@
    "0.51",
    "3.97"
   ],
-  "why": "Readers disagree: 0.51 or 3.97"
+  "why": "Readers disagree: 0.51 or 3.97",
+  "seconds": 46.68
  },
  {
   "file": "dependencia-logistics-19",
@@ -697,6 +746,7 @@
    "0.41",
    "0.51"
   ],
-  "why": "Read from the column of the latest year. A model says 0.41 or 0.51"
+  "why": "Read from the column of the latest year. A model says 0.41 or 0.51",
+  "seconds": 46.68
  }
 ]

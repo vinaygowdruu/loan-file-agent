@@ -8,11 +8,12 @@ from loan_file_agent.fields import well_formed
 from loan_file_agent.reading import Doc, Word, lines
 
 _HEAD = {  # scans often join two words: "Unitprice"
-    "text": re.compile(r"^(description|particulars|goods|item|items|details)$", re.I),
+    "text": re.compile(r"^(description|particulars|goods|item|items|details|maal|saman|vastu)$", re.I),
     "hsn": re.compile(r"^(hsn|sac|hsn/sac)$", re.I),
-    "qty": re.compile(r"^(qty|quantity|nos)\.?$", re.I),
-    "rate": re.compile(r"^(?:unit)?(rate|price)$", re.I),
-    "amount": re.compile(r"^(?:line|taxable|net)?(amount|value|total)$", re.I),
+    "qty": re.compile(r"^(qty|quantity|nos|nag|matra)\.?$", re.I),
+    "rate": re.compile(r"^(?:unit)?(rate|price|bhav|dar)$", re.I),
+    "amount": re.compile(r"^(?:line|taxable|net)?(amount|value|total|rakam)$", re.I),
+    "other": re.compile(r"^(?:disc(?:ount)?|gst|tax)\.?\s*%?$", re.I),  # known, so its figures do not land in the text
 }
 _NUMBER = re.compile(r"^\d[\d,]*(?:\.\d+)?$")
 _MEASURE = re.compile(
@@ -42,6 +43,9 @@ def _header(row: list[Word]) -> dict[str, tuple[float, float]] | None:
         for name, rx in _HEAD.items():
             if rx.match(w[0]) and (name not in found or name == "amount"):
                 found[name] = (w[1], w[3])
+                break
+            if rx.match(w[0]) and w[1] - found[name][1] < 0.03:
+                found[name] = (found[name][0], w[3])  # one heading in two languages: "Nag / Qty"
                 break
     return found if {"text", "qty", "rate", "amount"} <= set(found) else None
 

@@ -66,6 +66,40 @@ def is_issuer(kind: str, doc: Doc, name: str) -> bool:
     return kind in ISSUED and bool(plain_name(name)) and plain_name(name) == plain_name(top)
 
 
+_AUDITOR = re.compile(r"\bchartered accountants?\b|\bstatutory auditors?\b|\bfirm (?:reg|registration)\b|\bFRN\b", re.I)
+
+
+def _places(row: list[Word], want: str) -> list[tuple[float, float]]:
+    """Left and right edge of every place in this line that prints the name."""
+    out = []
+    for start in range(len(row)):
+        got = ""
+        for w in row[start:]:
+            got = plain_name(got + w[0])
+            if got == want:
+                out.append((row[start][1], w[3]))
+                break
+            if len(got) > len(want) + 12:
+                break
+    return out
+
+
+def signs_as_auditor(doc: Doc, name: str) -> bool:
+    """The auditor signs the accounts: 'For A B & Associates', and below it 'Chartered Accountants'.
+    True when the name is printed only there. The directors sign beside the auditor, so only the same column counts."""
+    want, seen = plain_name(name), 0
+    for page in doc.pages if want else []:
+        rows = lines(page.words)
+        for i, row in enumerate(rows):
+            for left, right in _places(row, want):
+                seen += 1  # "For" stands before the name, so the next lines start a little to the left
+                after = [w[0] for w in row if right <= w[1] < right + 0.25]
+                below = [w[0] for r in rows[i + 1 : i + 3] for w in r if w[1] < right and w[3] > left - 0.06]
+                if not (_AUDITOR.search(" ".join(after)) or _AUDITOR.search(" ".join(below))):
+                    return False
+    return seen > 0
+
+
 def _goes_on(a: Word, b: Word) -> bool:
     """Do two neighbouring words look like parts of one name? 'Trial' 'Wholesale' yes, 'by' 'Kaveri' no."""
     return b[1] - a[3] < 0.012 and a[0][-1].isalnum() and a[0][0].isupper() and b[0][0].isupper()
@@ -274,8 +308,6 @@ def nothing_printed(kind: str, name: str, options: list[dict[str, Any]]) -> dict
 def prove_names(docs: dict[str, dict[str, Any]]) -> None:
     """A letter from an adviser has the adviser's name at the top. So a name needs a second document that shows it."""
     names = {k: d["fields"]["business_name"] for k, d in docs.items() if "business_name" in d.get("fields", {})}
-    if len(names) < 2:
-        return
     for key, f in names.items():
         others = [x["value"] for k, o in names.items() if k != key for x in o.get("options") or [o] if x["value"]]
         if f["status"] == "agreed" and not any(same("text", f["value"], o) for o in others):
